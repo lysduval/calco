@@ -1,6 +1,17 @@
 window.CALCO = {
-"updated": "2026-11-28T10:24:06Z",
+"updated": "2026-11-28T18:55:35Z",
 "tops": [
+{
+"d": "2026-11-28T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La Quadrature du steak",
+"u": "https://aoc.media/fiction/2026/11/28/la-quadrature-du-steak/"
+},
 {
 "d": "2026-11-28T07:00:06Z",
 "s": "Seúl",
@@ -11,129 +22,260 @@ window.CALCO = {
 ],
 "h": "La Sole: una Argentina posible",
 "u": "https://seul.ar/la-sole-una-argentina-posible/"
-},
-{
-"d": "2026-11-28T06:01:13Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Los objetos en el espejo están más cerca de lo que aparentan",
-"u": "https://cultura.nexos.com.mx/los-objetos-en-el-espejo-estan-mas-cerca-de-lo-que-aparentan/"
 }
 ],
 "links": [
 {
-"d": "2026-11-28T10:19:07Z",
+"d": "2026-11-28T18:54:58Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+"u": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+},
+{
+"d": "2026-11-28T18:46:50Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Rentenreform: Thorsten Frei stellt Finanzierbarkeit von SPD-Rentenplänen infrage",
-"u": "https://www.zeit.de/politik/deutschland/2026-11/rentenreform-alexander-schweitzer-spd-rente-mit-63-cdu-thorsten-frei-gxe"
+"h": "Israel: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
+"u": "https://www.zeit.de/politik/ausland/2026-11/einheitsregierung-israel-benjamin-netanjahu-gadi-eisenkot-gxe"
 },
 {
-"d": "2026-11-28T10:04:23Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "José Sanchis Sinisterra: «Hace tiempo que me prohibí hacer demagogia»",
-"u": "https://www.abc.es/cultura/cultural/jose-sanchis-sinisterra-tiempo-prohibi-demagogia-20261126174145-nt.html"
-},
-{
-"d": "2026-11-28T10:00:08Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Le lac Trasimène, en Italie, chronique en images d’une disparition annoncée",
-"u": "https://www.lemonde.fr/m-le-mag/article/2026/11/28/le-lac-trasimene-en-italie-chronique-en-images-d-une-disparition-annoncee_6816094_4500055.html"
-},
-{
-"d": "2026-11-28T10:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Blake et Mortimer, Gotlib, Bourgeon : des bandes dessinées à (re)découvrir",
-"u": "https://www.lefigaro.fr/livres/blake-et-mortimer-gotlib-bourgeon-des-bandes-dessinees-a-re-decouvrir-20261128"
-},
-{
-"d": "2026-11-28T09:52:56Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Ni calladita, ni fácil: Marlene Monteiro irrumpe con exceso y talento contra todo tipo de violencia",
-"u": "https://elpais.com/cultura/2026-11-28/ni-calladita-ni-facil-marlene-monteiro-irrumpe-con-exceso-y-talento-contra-todo-tipo-de-violencia.html"
-},
-{
-"d": "2026-11-28T09:00:35Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
-"u": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing"
-},
-{
-"d": "2026-11-28T08:41:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La RAE celebra elecciones el 3 de diciembre sin garantía de continuidad para Santiago Muñoz Machado",
-"u": "https://www.elconfidencial.com/cultura/2026-11-28/rae-munoz-machado-tercer-mandato-1tps_4474675/"
-},
-{
-"d": "2026-11-28T08:38:54Z",
+"d": "2026-11-28T18:38:20Z",
 "s": "FAZ",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "KI und ÖRR: Unser gutes Recht",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/bundesregierung-kaempft-fuer-urheberrecht-im-ki-zeitalter-201724087.html"
+"h": "Männerliteratur: Geht’s dir auch manchmal so … komisch?",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sechs-buecher-ueber-maennlichkeit-accg-201606606.html"
 },
 {
-"d": "2026-11-28T08:29:00Z",
-"s": "taz",
-"l": "de",
+"d": "2026-11-28T18:23:42Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "'You Can See Everything (Puedes verlo todo)': La verdad es otra cosa y huele raro (*****)",
+"u": "https://www.elmundo.es/cultura/cine/2026/11/24/6b05d611e4d4d84f5d8b458b.html"
+},
+{
+"d": "2026-11-28T18:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Avec « La Ballade du dernier client », Peter Handke revisite le récit familial à l’origine de sa vocation dans une histoire de deuil et de dérive",
+"u": "https://www.lemonde.fr/livres/article/2026/11/28/avec-la-ballade-du-dernier-client-peter-handke-revisite-le-recit-familial-a-l-origine-de-sa-vocation-dans-une-histoire-de-deuil-et-de-derive_6816136_3260.html"
+},
+{
+"d": "2026-11-28T17:49:01Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pourquoi l’Espagne pourrait basculer à droite",
+"u": "https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/"
+},
+{
+"d": "2026-11-28T17:45:42Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Liudmila Ulítskaya, una escritora en el exilio: «Mantenerse alejada del poder es una buena receta para sobrevivir»",
+"u": "https://www.abc.es/cultura/liudmila-ulitskaya-literatura-creado-humanidad-mejor-juego-20261120184542-nt.html"
+},
+{
+"d": "2026-11-28T17:45:40Z",
+"s": "Simon Willison",
+"l": "en",
+"t": [
+"tech"
+],
+"h": "Code-driven AI illustrations are more useful than images from dedicated image models",
+"u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+},
+{
+"d": "2026-11-28T17:39:35Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Hasta donde llegará la remontada",
+"u": "https://elpais.com/opinion/2026-11-28/hasta-donde-llegara-la-remontada.html"
+},
+{
+"d": "2026-11-28T17:30:07Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Philippe Brun : « Le budget 2027 ne sera pas adopté cette année. Plutôt que d’entretenir une fiction, il faut nommer le blocage et organiser la sortie de crise »",
+"u": "https://www.lemonde.fr/idees/article/2026/11/28/philippe-brun-le-budget-2027-ne-sera-pas-adopte-cette-annee-plutot-que-d-entretenir-une-fiction-il-faut-nommer-le-blocage-et-organiser-la-sortie-de-crise_6816133_3232.html"
+},
+{
+"d": "2026-11-28T17:00:00Z",
+"s": "New Statesman",
+"l": "en",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Kulturgeschichte einer Figur: Die Tochter, eine Kopfgeburt",
-"u": "https://taz.de/Kulturgeschichte-einer-Figur/!6232882/"
+"h": "Andy Burnham’s influencer backlash",
+"u": "https://www.newstatesman.com/podcasts/sketch-podcast/2026/11/andy-burnhams-influencer-backlash"
 },
 {
-"d": "2026-11-28T08:00:00Z",
+"d": "2026-11-28T16:45:52Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "La Première Gorgée de bière et autres plaisirs minuscules : l’histoire d’un succès d’édition phénoménal que personne n’avait vu venir",
+"u": "https://www.lefigaro.fr/livres/la-premiere-gorgee-de-biere-et-autres-plaisirs-minuscules-l-histoire-d-un-succes-d-edition-phenomenal-que-personne-n-avait-vu-venir-20261128"
+},
+{
+"d": "2026-11-28T16:06:12Z",
 "s": "La Vanguardia",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "'Castigo divino', de Sergio Ramírez",
-"u": "https://www.lavanguardia.com/cultura/20261128/11694784/castigo-divino-sergio-ramirez.html"
+"h": "'L’hostal de les tres Camèlies' de Rodoreda, entre pasado y presente (★★★✩✩)",
+"u": "https://www.lavanguardia.com/cultura/20261128/11695828/l-hostal-les-tres-camelies-rodoreda-pasado-presente.html"
+},
+{
+"d": "2026-11-28T15:39:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The Tabi diehards of Seoul",
+"u": "https://www.ssense.com/en-us/editorial/fashion/margiela-tabi-collectors"
+},
+{
+"d": "2026-11-28T14:48:20Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Der langjährige Tele-Züri-Chefredaktor Markus Gilli war einer der besten Talkmaster der Schweiz. Als Privatmensch blieb er ein Rätsel",
+"u": "https://www.nzz.ch/feuilleton/medien/der-langjaehrige-tele-zueri-chefredaktor-markus-gilli-stirbt-im-alter-von-71-jahren-ld.10076744"
+},
+{
+"d": "2026-11-28T14:08:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Joachim Fest und die Bürgerlichkeit: Das vergessene Erbe von Schwarz-Rot-Gold",
+"u": "https://taz.de/Joachim-Fest-und-die-Buergerlichkeit/!6227876/"
+},
+{
+"d": "2026-11-28T13:50:15Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Report: Inside the Horror of Saudi Arabia’s Kafala System",
+"u": "https://jacobin.com/2026/11/kenyan-migrant-workers-kafala"
+},
+{
+"d": "2026-11-28T13:00:00Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Scientists Discovered a Mysterious Lost Human Species",
+"u": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
+},
+{
+"d": "2026-11-28T12:17:52Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Si deve preservare New York?",
+"u": "https://www.ilpost.it/2026/11/28/new-york-tutela-passenger/"
+},
+{
+"d": "2026-11-28T12:00:20Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+"u": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+},
+{
+"d": "2026-11-28T11:30:32Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Lit Hub Weekly: November 23 – 27, 2026",
+"u": "https://lithub.com/lit-hub-weekly-november-23-27-2026/"
+},
+{
+"d": "2026-11-28T11:00:39Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "‘It reminds me of a bright star in the night sky’: Sophia Dom’s best phone picture",
+"u": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sophia-dom-best-phone-picture-flower-ivanova-russia"
+},
+{
+"d": "2026-11-28T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Your Mouth Is a Disaster",
+"u": "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster"
 },
 {
 "d": "2026-11-28T07:00:35Z",
@@ -147,37 +289,15 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/11/derek-bentley-cancion-karl-dallas/"
 },
 {
-"d": "2026-11-28T06:14:00Z",
-"s": "New Statesman",
-"l": "en",
+"d": "2026-11-28T06:01:13Z",
+"s": "Nexos",
+"l": "es",
 "t": [
-"europa",
+"latam",
 "arte"
 ],
-"h": "The Hunger Games dream is dead",
-"u": "https://www.newstatesman.com/culture/film/2026/11/the-hunger-games-dream-is-dead"
-},
-{
-"d": "2026-11-28T06:00:24Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Marquée par la guerre au Proche-Orient, l’écrivaine Elisa Shua Dusapin raconte comment elle a renoncé au roman pour « Sauf la frontière »",
-"u": "https://www.lemonde.fr/livres/article/2026/11/28/marquee-par-la-guerre-au-proche-orient-l-ecrivaine-elisa-shua-dusapin-raconte-comment-elle-a-renonce-au-roman-pour-sauf-la-frontiere_6816077_3260.html"
-},
-{
-"d": "2026-11-28T05:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Que pense vraiment Vox ?",
-"u": "https://legrandcontinent.eu/fr/2026/11/28/que-pense-vraiment-vox/"
+"h": "Los objetos en el espejo están más cerca de lo que aparentan",
+"u": "https://cultura.nexos.com.mx/los-objetos-en-el-espejo-estan-mas-cerca-de-lo-que-aparentan/"
 },
 {
 "d": "2026-11-28T04:30:01Z",
@@ -235,17 +355,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-11-28/nosotras-de-vicente-luis-mora-una-satira-del-mundillo-literario-y-una-fiesta-para-los-lectores.html"
 },
 {
-"d": "2026-11-28T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Zirkuselefant erzählt Automobilgeschichte: Eine Kühlerfigur des Bugatti Royale wird in Zürich versteigert",
-"u": "https://www.nzz.ch/feuilleton/kunst_architektur/zirkus-elefant-als-rare-trophaee-eine-kuehlerfigur-des-bugatti-royale-wird-in-zuerich-versteigert-ld.10076296"
-},
-{
 "d": "2026-11-28T04:25:00Z",
 "s": "The Objective",
 "l": "es",
@@ -266,17 +375,6 @@ window.CALCO = {
 ],
 "h": "Zenda recomienda: A mis mejores amigos no los he visto nunca, de Raymond Chandler",
 "u": "https://www.zendalibros.com/zenda-recomienda-a-mis-mejores-amigos-no-los-he-visto-nunca-de-raymond-chandler/"
-},
-{
-"d": "2026-11-28T03:30:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-"u": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale"
 },
 {
 "d": "2026-11-28T02:43:58Z",
@@ -363,7 +461,7 @@ window.CALCO = {
 "europa",
 "ideas"
 ],
-"h": "In defense of Man City",
+"h": "In defense of Manchester City",
 "u": "https://unherd.com/2026/11/in-defence-of-man-city/?edition=us"
 },
 {
@@ -411,17 +509,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/11/28/entretien-avec-jacek-dukaj-jaime-ce-genre-denigmes-ontologiques/"
 },
 {
-"d": "2026-11-27T22:59:34Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "In Europe, Too, Amazon’s Warehouses Are a Dystopia",
-"u": "https://jacobin.com/2026/11/amazon-warehouses-europe-worker-surveillance"
-},
-{
 "d": "2026-11-27T21:53:49Z",
 "s": "Nexos",
 "l": "es",
@@ -431,50 +518,6 @@ window.CALCO = {
 ],
 "h": "México: Mentiras mayores",
 "u": "https://www.nexos.com.mx/mexico-mentiras-mayores-2/"
-},
-{
-"d": "2026-11-27T20:28:12Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Pornografía, propaganda y pagafantismo",
-"u": "https://www.elmundo.es/cultura/2026/11/27/6b09ac70fdddff3e058b4585.html"
-},
-{
-"d": "2026-11-27T19:58:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "“Do we actually fuck with failure? Are we willing to see it through?”",
-"u": "https://dirt.fyi/article/2026/11/endurance-art"
-},
-{
-"d": "2026-11-27T19:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "John Goodman on “Roseanne,” the Coen Brothers, and “Digger”",
-"u": "https://www.newyorker.com/podcast/the-new-yorker-radio-hour/john-goodman-on-roseanne-the-coen-brothers-and-digger"
-},
-{
-"d": "2026-11-27T17:05:37Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The best Black Friday deals Ars could find",
-"u": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
 },
 {
 "d": "2026-11-27T17:00:00Z",
@@ -533,17 +576,6 @@ window.CALCO = {
 ],
 "h": "Del comedor al museo",
 "u": "https://letraslibres.com/arte/del-comedor-al-museo/27/11/2026/"
-},
-{
-"d": "2026-11-27T15:31:38Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il film di Quentin Tarantino e David Fincher",
-"u": "https://www.ilpost.it/2026/11/27/tarantino-fincher-disavventure-cliff-booth/"
 },
 {
 "d": "2026-11-27T15:00:00Z",
@@ -727,94 +759,6 @@ window.CALCO = {
 ],
 "h": "ANANTA ANANDA. LA ESPIRITUALIDAD EN ERNESTO NETO",
 "u": "https://artishockrevista.com/2026/11/26/ananta-ananda-la-espiritualidad-en-ernesto-neto/"
-},
-{
-"d": "2026-11-26T17:37:58Z",
-"s": "lundimatin",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Arts et politiques de la désertion",
-"u": "https://lundi.am/Arts-et-politiques-de-la-desertion-7928"
-},
-{
-"d": "2026-11-26T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Le rugby, TF1 et la mêlée des mots",
-"u": "https://aoc.media/opinion/2026/11/26/le-rugby-tf1-et-la-melee-des-mots/"
-},
-{
-"d": "2026-11-26T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Les péripéties d’un écrivain – sur Minotaure de Boris Bergmann",
-"u": "https://aoc.media/critique/2026/11/26/les-peripeties-dun-ecrivain-sur-minotaure-de-boris-bergmann/"
-},
-{
-"d": "2026-11-26T16:04:01Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Gordon y el mal de la banalidad",
-"u": "https://www.revistaotraparte.com/discusion/gordon-y-el-mal-de-la-banalidad/?utm_source=rss&utm_medium=rss&utm_campaign=gordon-y-el-mal-de-la-banalidad"
-},
-{
-"d": "2026-11-26T16:03:44Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Servicios secretos",
-"u": "https://www.revistaotraparte.com/arte/servicios-secretos/?utm_source=rss&utm_medium=rss&utm_campaign=servicios-secretos"
-},
-{
-"d": "2026-11-26T16:02:42Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Una belleza insoportable",
-"u": "https://www.revistaotraparte.com/otras-literaturas/una-belleza-insoportable/?utm_source=rss&utm_medium=rss&utm_campaign=una-belleza-insoportable"
-},
-{
-"d": "2026-11-26T14:19:35Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "London Museum’s emptiness",
-"u": "https://engelsbergideas.com/notebook/london-museums-emptiness/"
-},
-{
-"d": "2026-11-26T13:00:00Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Grand Thanksgiving Autumn",
-"u": "https://www.404media.co/grand-thanksgiving-autumn/"
 }
 ]
 };
