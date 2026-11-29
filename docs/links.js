@@ -1,6 +1,17 @@
 window.CALCO = {
-"updated": "2026-11-29T00:36:07Z",
+"updated": "2026-11-29T08:44:24Z",
 "tops": [
+{
+"d": "2026-11-29T07:00:57Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Levantemos la mirada",
+"u": "https://seul.ar/levantemos-la-mirada/"
+},
 {
 "d": "2026-11-28T23:14:06Z",
 "s": "Artishock",
@@ -11,21 +22,207 @@ window.CALCO = {
 ],
 "h": "TERRITORIOS. ESPLENDOR/RÉQUIEM/FUTURO. OBRAS DE LA COLECCIÓN CHOCOLATE CORTÉS",
 "u": "https://artishockrevista.com/2026/11/28/territorios-esplendor-requiem-futuro-obras-de-la-coleccion-chocolate-cortes/"
-},
-{
-"d": "2026-11-28T20:03:59Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Por una España de concordia",
-"u": "https://letraslibres.com/ideas/por-una-espana-de-concordia/28/11/2026/"
 }
 ],
 "links": [
+{
+"d": "2026-11-29T08:33:25Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kontrolle verloren: Zwei Schwerverletzte nach Autounfall in Unna",
+"u": "https://www.zeit.de/news/2026-11/29/zwei-schwerverletzte-nach-autounfall-in-unna"
+},
+{
+"d": "2026-11-29T08:24:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kinder- und Jugendbücher: Elefanten im Schnee, Brillenbären im Wolkenwald",
+"u": "https://taz.de/Kinder--und-Jugendbuecher/!6227853/"
+},
+{
+"d": "2026-11-29T08:00:08Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Vincent Delecroix : « La philosophie, en un sens, est un genre littéraire »",
+"u": "https://www.lemonde.fr/livres/article/2026/11/29/vincent-delecroix-la-philosophie-en-un-sens-est-un-genre-litteraire_6816323_3260.html"
+},
+{
+"d": "2026-11-29T08:00:05Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Le peintre Adrien Fregosi célébré par deux expositions poignantes, à Grenoble et à Sète",
+"u": "https://www.lemonde.fr/culture/article/2026/11/29/le-peintre-adrien-fregosi-celebre-par-deux-expositions-poignantes-a-grenoble-et-a-sete_6816322_3246.html"
+},
+{
+"d": "2026-11-29T07:19:52Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Polizeiruf 110»: Das deutsch-polnische Kommissariat sucht einen Stalker",
+"u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/polizeiruf-110-das-deutsch-polnische-kommissariat-sucht-einen-stalker-ld.10073293"
+},
+{
+"d": "2026-11-29T07:19:27Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Holzinger-Performerinnen: „Nackt zu sein, macht dich mächtiger“",
+"u": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/nach-seaworld-venice-holzingers-performerinnen-ueber-ihre-koerper-accg-201709172.html"
+},
+{
+"d": "2026-11-29T07:16:03Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Sordo y estreñido",
+"u": "https://www.abc.es/cultura/sordo-estrenido-20261129015704-nt.html"
+},
+{
+"d": "2026-11-29T07:00:46Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Jahel Queralt",
+"u": "https://seul.ar/jahel-queralt-meritocracia/"
+},
+{
+"d": "2026-11-29T07:00:38Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "El error de suspender las PASO",
+"u": "https://seul.ar/el-error-de-suspender-las-paso/"
+},
+{
+"d": "2026-11-29T06:15:29Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere Mike Love, cofundador de Beach Boys y voz de \"California Girls\", a los 85 años",
+"u": "https://www.elmundo.es/cultura/musica/2026/11/29/6b0bc12521efa0f5038b4591.html"
+},
+{
+"d": "2026-11-29T06:05:55Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere Mike Love, legendario vocalista de los Beach Boys, a los 85 años",
+"u": "https://www.lavanguardia.com/cultura/20261129/11696183/muere-mike-love-legendario-vocalista-beach-boys-85-anos.html"
+},
+{
+"d": "2026-11-29T06:00:33Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Las mujeres que tejieron la memoria del Apolo",
+"u": "https://www.jotdown.es/2026/11/mujeres-tejieron-memoria-apolo/"
+},
+{
+"d": "2026-11-29T05:24:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "What Nathan Fielder knows about love",
+"u": "https://www.newstatesman.com/culture/tv/2026/11/what-nathan-fielder-knows-about-love"
+},
+{
+"d": "2026-11-29T04:45:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El Roto: luz que guía",
+"u": "https://elpais.com/opinion/2026-11-29/el-roto-luz-que-guia.html"
+},
+{
+"d": "2026-11-29T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Jiménez Losantos: «Me quedo con el mote de Satánchez, que es contra lo que votamos»",
+"u": "https://theobjective.com/cultura/2026-11-29/jimenez-losantos-mote-satanchez-contra-votamos/"
+},
+{
+"d": "2026-11-29T04:00:56Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La semana en Zenda, en 10 tuits",
+"u": "https://www.zendalibros.com/la-semana-en-zenda-en-10-tuits-noviembre-2026-5/"
+},
+{
+"d": "2026-11-29T04:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La gran falacia del genio precoz: cuando Giorgio Vasari se inventó el mito del talento innato",
+"u": "https://www.elconfidencial.com/cultura/2026-11-29/el-mito-del-genio-eugenia-tenenbaum_4470700/"
+},
+{
+"d": "2026-11-29T00:55:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Cecilia Bartoli y Lang Lang llevan al Auditorio Nacional su virtuoso viaje del Barroco al siglo XX",
+"u": "https://www.elespanol.com/el-cultural/escenarios/musica/20261129/cecilia-bartoli-lang-llevan-auditorio-nacional-virtuoso-viaje-barroco-siglo-xx/1003744472324_0.html"
+},
 {
 "d": "2026-11-29T00:29:18Z",
 "s": "The Verge",
@@ -36,39 +233,6 @@ window.CALCO = {
 ],
 "h": "Almost every great Black Friday deal is still available",
 "u": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
-},
-{
-"d": "2026-11-29T00:17:07Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Insel Usedom: 300.000 Euro Schaden bei Brand von Kulturscheune",
-"u": "https://www.zeit.de/news/2026-11/29/300-000-euro-schaden-bei-brand-von-kulturscheune"
-},
-{
-"d": "2026-11-29T00:10:45Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Liudmila Ulítskaya, una escritora en el exilio: «Mantenerse alejada del poder es una buena receta para sobrevivir»",
-"u": "https://www.abc.es/cultura/liudmila-ulitskaya-literatura-creado-humanidad-mejor-juego-20261120184542-nt.html"
-},
-{
-"d": "2026-11-28T23:11:20Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "29 de noviembre de 1936: La máquina de coser",
-"u": "https://www.zendalibros.com/29-de-noviembre-de-1936-la-maquina-de-coser/"
 },
 {
 "d": "2026-11-28T23:05:17Z",
@@ -82,81 +246,16 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/la-sicurezza-e-lindipendenza"
 },
 {
-"d": "2026-11-28T23:00:00Z",
-"s": "La Vanguardia",
+"d": "2026-11-28T20:03:59Z",
+"s": "Letras Libres",
 "l": "es",
 "t": [
 "es",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "Razones para no abandonar el Raval a su suerte",
-"u": "https://www.lavanguardia.com/cultura/20261129/11695844/raval-paloma-jazzsi-flamenco-jazz-gentrificacion-barcelona.html"
-},
-{
-"d": "2026-11-28T22:02:11Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "La mort de Jean-Claude Vannier, un des plus imaginatifs arrangeurs et compositeurs des années 1960 et 1970",
-"u": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html"
-},
-{
-"d": "2026-11-28T19:12:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "100 Jahre Komponist Hans Otte: Den Klängen nachspüren",
-"u": "https://taz.de/100-Jahre-Komponist-Hans-Otte/!6227927/"
-},
-{
-"d": "2026-11-28T19:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "De un cadáver en un río a las partidas con Bogart: las historias más sorprendentes del ajedrez",
-"u": "https://www.elconfidencial.com/cultura/2026-11-28/las-historias-mas-sorprendentes-del-ajedrez_4465941/"
-},
-{
-"d": "2026-11-28T18:38:20Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Männerliteratur: Geht’s dir auch manchmal so … komisch?",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/sechs-buecher-ueber-maennlichkeit-accg-201606606.html"
-},
-{
-"d": "2026-11-28T18:23:42Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "'You Can See Everything (Puedes verlo todo)': La verdad es otra cosa y huele raro (*****)",
-"u": "https://www.elmundo.es/cultura/cine/2026/11/24/6b05d611e4d4d84f5d8b458b.html"
-},
-{
-"d": "2026-11-28T18:00:09Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Avec « La Ballade du dernier client », Peter Handke revisite le récit familial à l’origine de sa vocation dans une histoire de deuil et de dérive",
-"u": "https://www.lemonde.fr/livres/article/2026/11/28/avec-la-ballade-du-dernier-client-peter-handke-revisite-le-recit-familial-a-l-origine-de-sa-vocation-dans-une-histoire-de-deuil-et-de-derive_6816136_3260.html"
+"h": "Por una España de concordia",
+"u": "https://letraslibres.com/ideas/por-una-espana-de-concordia/28/11/2026/"
 },
 {
 "d": "2026-11-28T17:49:01Z",
@@ -180,17 +279,6 @@ window.CALCO = {
 "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
 },
 {
-"d": "2026-11-28T17:39:35Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Hasta donde llegará la remontada",
-"u": "https://elpais.com/opinion/2026-11-28/hasta-donde-llegara-la-remontada.html"
-},
-{
 "d": "2026-11-28T17:00:00Z",
 "s": "AOC",
 "l": "fr",
@@ -200,17 +288,6 @@ window.CALCO = {
 ],
 "h": "La Quadrature du steak",
 "u": "https://aoc.media/fiction/2026/11/28/la-quadrature-du-steak/"
-},
-{
-"d": "2026-11-28T17:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Andy Burnham’s influencer backlash",
-"u": "https://www.newstatesman.com/podcasts/sketch-podcast/2026/11/andy-burnhams-influencer-backlash"
 },
 {
 "d": "2026-11-28T16:45:52Z",
@@ -233,17 +310,6 @@ window.CALCO = {
 ],
 "h": "As energy prices climb, chimney sweep Mike Farnham sees rising demand",
 "u": "https://www.npr.org/2026/11/28/nx-s1-6054036/as-energy-prices-climb-chimney-sweep-mike-farnham-sees-rising-demand"
-},
-{
-"d": "2026-11-28T14:48:20Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Der langjährige Tele-Züri-Chefredaktor Markus Gilli war einer der besten Talkmaster der Schweiz. Als Privatmensch blieb er ein Rätsel",
-"u": "https://www.nzz.ch/feuilleton/medien/der-langjaehrige-tele-zueri-chefredaktor-markus-gilli-stirbt-im-alter-von-71-jahren-ld.10076744"
 },
 {
 "d": "2026-11-28T13:50:15Z",
@@ -301,17 +367,6 @@ window.CALCO = {
 "u": "https://lithub.com/lit-hub-weekly-november-23-27-2026/"
 },
 {
-"d": "2026-11-28T11:22:58Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Los niños que también fuimos",
-"u": "https://www.jotdown.es/2026/11/los-ninos-que-tambien-fuimos/"
-},
-{
 "d": "2026-11-28T11:00:39Z",
 "s": "The Guardian",
 "l": "en",
@@ -332,17 +387,6 @@ window.CALCO = {
 ],
 "h": "Your Mouth Is a Disaster",
 "u": "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster"
-},
-{
-"d": "2026-11-28T07:00:06Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "La Sole: una Argentina posible",
-"u": "https://seul.ar/la-sole-una-argentina-posible/"
 },
 {
 "d": "2026-11-28T06:01:13Z",
@@ -411,17 +455,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-11-28/nosotras-de-vicente-luis-mora-una-satira-del-mundillo-literario-y-una-fiesta-para-los-lectores.html"
 },
 {
-"d": "2026-11-28T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Mariana de Austria: la reina gobernadora",
-"u": "https://theobjective.com/cultura/2026-11-28/mariana-austria-reina-gobernadora/"
-},
-{
 "d": "2026-11-28T02:43:58Z",
 "s": "Revista Crisis",
 "l": "es",
@@ -488,26 +521,15 @@ window.CALCO = {
 "u": "https://www.doppiozero.com/silvia-ballestra-milano-non-e-piu-un-modello"
 },
 {
-"d": "2026-11-28T00:55:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "'Blade Runner 2099': ¿sueñan las plataformas de 'streaming' con series idénticas?",
-"u": "https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20261128/blade-runner-suenan-plataformas-streaming-series-identicas/1003744474891_12.html"
-},
-{
-"d": "2026-11-28T00:03:16Z",
+"d": "2026-11-28T00:03:25Z",
 "s": "UnHerd",
 "l": "en",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "In defense of Manchester City",
-"u": "https://unherd.com/2026/11/in-defence-of-man-city/?edition=us"
+"h": "The phony war for Trump’s crown",
+"u": "https://unherd.com/2026/11/the-phoney-war-for-trumps-crown/?edition=us"
 },
 {
 "d": "2026-11-27T23:32:40Z",
@@ -674,17 +696,6 @@ window.CALCO = {
 "u": "https://engelsbergideas.com/reviews/who-has-heard-of-gustave-fayet/"
 },
 {
-"d": "2026-11-27T10:00:47Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Un Banco Central in the pendiente",
-"u": "https://seul.ar/un-banco-central-in-the-pendiente/"
-},
-{
 "d": "2026-11-27T09:00:00Z",
 "s": "Revista Anfibia",
 "l": "es",
@@ -694,39 +705,6 @@ window.CALCO = {
 ],
 "h": "Los apocalipsis también fallan",
 "u": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/"
-},
-{
-"d": "2026-11-27T06:01:40Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Historia mínima del rock mexicano en 150 rolas (100-51)",
-"u": "https://cultura.nexos.com.mx/historia-minima-del-rock-mexicano-en-150-rolas-100-51/"
-},
-{
-"d": "2026-11-27T06:00:47Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Conversation sur le temps avec Carlo Ossola",
-"u": "https://diacritik.com/2026/11/27/conversation-sur-le-temps-avec-carlo-ossola/"
-},
-{
-"d": "2026-11-27T06:00:04Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "La bonne pointure (Saleh Diab)",
-"u": "https://diacritik.com/2026/11/27/__trashed-6/"
 }
 ]
 };
