@@ -1,6 +1,229 @@
 window.CALCO = {
-"updated": "2026-11-29T08:44:24Z",
+"updated": "2026-11-29T17:47:48Z",
 "tops": [
+{
+"d": "2026-11-29T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Iran : la prison, fabrique des (contre)-révolutionnaires",
+"u": "https://aoc.media/opinion/2026/11/29/iran-la-prison-fabrique-des-contre-revolutionnaires/"
+},
+{
+"d": "2026-11-29T10:30:30Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "La reduplicación: repetir y repetir para transmitir",
+"u": "https://letraslibres.com/ciencia-y-tecnologia/la-reduplicacion-repetir-y-repetir-para-transmitir/29/11/2026/"
+}
+],
+"links": [
+{
+"d": "2026-11-29T17:39:41Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kinobrand: Feuer im Keller: Dingolfinger Kino geräumt",
+"u": "https://www.zeit.de/news/2026-11/29/feuer-im-keller-dingolfinger-kino-geraeumt"
+},
+{
+"d": "2026-11-29T17:24:42Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday",
+"u": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale"
+},
+{
+"d": "2026-11-29T17:00:08Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Assistance médicale à la procréation : « Empêcher le recours au diagnostic préimplantatoire crée une médecine à deux vitesses »",
+"u": "https://www.lemonde.fr/idees/article/2026/11/29/assistance-medicale-a-la-procreation-empecher-le-recours-au-diagnostic-preimplantatoire-cree-une-medecine-a-deux-vitesses_6816370_3232.html"
+},
+{
+"d": "2026-11-29T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Le corps menstrué mis à l’épreuve de l’EPS",
+"u": "https://aoc.media/analyse/2026/11/29/le-corps-menstrue-mis-a-lepreuve-de-leps/"
+},
+{
+"d": "2026-11-29T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Stand up, c’est être debout – sur Celle qui doute d’Isabelle Lafon",
+"u": "https://aoc.media/critique/2026/11/29/stand-up-cest-etre-debout-sur-celle-qui-doute-disabelle-lafon/"
+},
+{
+"d": "2026-11-29T16:05:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Bergsteigen im Hörspiel: Echte Kletterer sterben am Berg",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/das-hoerspiel-der-unendliche-gipfel-mit-jens-wawrczeck-201716931.html"
+},
+{
+"d": "2026-11-29T16:00:13Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Tom Gauld on the 2026 Booker prize – cartoon",
+"u": "https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon"
+},
+{
+"d": "2026-11-29T16:00:05Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "L’écrivaine Miriam Toews, élevée dans une communauté chrétienne ultraconservatrice, use de l’humour du désespoir contre la honte et le silence",
+"u": "https://www.lemonde.fr/livres/article/2026/11/29/l-ecrivaine-miriam-toews-elevee-dans-une-communaute-chretienne-ultraconservatrice-use-de-l-humour-du-desespoir-contre-la-honte-et-le-silence_6816358_3260.html"
+},
+{
+"d": "2026-11-29T15:39:19Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Un castillo para Netrebko y un naufragio para Liszt",
+"u": "https://www.abc.es/cultura/musica/castillo-netrebko-naufragio-liszt-20261129163541-nt.html"
+},
+{
+"d": "2026-11-29T15:22:58Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Céline Malraux, gardienne d’un héritage hors du commun",
+"u": "https://www.lefigaro.fr/livres/celine-malraux-l-heritiere-des-deux-vies-de-la-famille-malraux-20261129"
+},
+{
+"d": "2026-11-29T15:18:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "De la teta de María Antonieta a la ropa interior de la reina Victoria: las reliquias más excéntricas de la realeza en subasta",
+"u": "https://www.elconfidencial.com/cultura/2026-11-29/subastas-objetos-realeza-maria-antonieta-isabel_4474094/"
+},
+{
+"d": "2026-11-29T13:45:18Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "A New World Order of Minilateralism Is Emerging",
+"u": "https://jacobin.com/2026/11/un-eu-trump-international-order"
+},
+{
+"d": "2026-11-29T13:27:53Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Nachruf auf Mike Love: Die tiefe Stimme der Beach Boys",
+"u": "https://www.nzz.ch/feuilleton/musik/nachruf-auf-mike-love-die-tiefe-stimme-der-beach-boys-ld.10077761"
+},
+{
+"d": "2026-11-29T13:00:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La province qui gouverne la Chine",
+"u": "https://legrandcontinent.eu/fr/2026/11/29/la-province-qui-gouverne-la-chine/"
+},
+{
+"d": "2026-11-29T12:38:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Mélenchon auf Buch-Promo in Berlin: Standing Ovations für einen Polit-Prediger",
+"u": "https://taz.de/Melenchon-auf-Buch-Promo-in-Berlin/!6234088/"
+},
+{
+"d": "2026-11-29T12:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Mike Love, Beach Boys co-founder, dies at 85",
+"u": "https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/"
+},
+{
+"d": "2026-11-29T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "How Tony Gilroy Wrote “Behemoth!”",
+"u": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
+},
+{
+"d": "2026-11-29T10:31:34Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Anna Netrebko hace suyo el húngaro de Bartók y deslumbra como Judit en el Teatro Real",
+"u": "https://elpais.com/cultura/2026-11-29/anna-netrebko-hace-suyo-el-hungaro-de-bartok-y-deslumbra-como-judit-en-el-teatro-real.html"
+},
 {
 "d": "2026-11-29T07:00:57Z",
 "s": "Seúl",
@@ -11,96 +234,6 @@ window.CALCO = {
 ],
 "h": "Levantemos la mirada",
 "u": "https://seul.ar/levantemos-la-mirada/"
-},
-{
-"d": "2026-11-28T23:14:06Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "TERRITORIOS. ESPLENDOR/RÉQUIEM/FUTURO. OBRAS DE LA COLECCIÓN CHOCOLATE CORTÉS",
-"u": "https://artishockrevista.com/2026/11/28/territorios-esplendor-requiem-futuro-obras-de-la-coleccion-chocolate-cortes/"
-}
-],
-"links": [
-{
-"d": "2026-11-29T08:33:25Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Kontrolle verloren: Zwei Schwerverletzte nach Autounfall in Unna",
-"u": "https://www.zeit.de/news/2026-11/29/zwei-schwerverletzte-nach-autounfall-in-unna"
-},
-{
-"d": "2026-11-29T08:24:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Kinder- und Jugendbücher: Elefanten im Schnee, Brillenbären im Wolkenwald",
-"u": "https://taz.de/Kinder--und-Jugendbuecher/!6227853/"
-},
-{
-"d": "2026-11-29T08:00:08Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Vincent Delecroix : « La philosophie, en un sens, est un genre littéraire »",
-"u": "https://www.lemonde.fr/livres/article/2026/11/29/vincent-delecroix-la-philosophie-en-un-sens-est-un-genre-litteraire_6816323_3260.html"
-},
-{
-"d": "2026-11-29T08:00:05Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Le peintre Adrien Fregosi célébré par deux expositions poignantes, à Grenoble et à Sète",
-"u": "https://www.lemonde.fr/culture/article/2026/11/29/le-peintre-adrien-fregosi-celebre-par-deux-expositions-poignantes-a-grenoble-et-a-sete_6816322_3246.html"
-},
-{
-"d": "2026-11-29T07:19:52Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "«Polizeiruf 110»: Das deutsch-polnische Kommissariat sucht einen Stalker",
-"u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/polizeiruf-110-das-deutsch-polnische-kommissariat-sucht-einen-stalker-ld.10073293"
-},
-{
-"d": "2026-11-29T07:19:27Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Holzinger-Performerinnen: „Nackt zu sein, macht dich mächtiger“",
-"u": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/nach-seaworld-venice-holzingers-performerinnen-ueber-ihre-koerper-accg-201709172.html"
-},
-{
-"d": "2026-11-29T07:16:03Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Sordo y estreñido",
-"u": "https://www.abc.es/cultura/sordo-estrenido-20261129015704-nt.html"
 },
 {
 "d": "2026-11-29T07:00:46Z",
@@ -169,17 +302,6 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/culture/tv/2026/11/what-nathan-fielder-knows-about-love"
 },
 {
-"d": "2026-11-29T04:45:01Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "El Roto: luz que guía",
-"u": "https://elpais.com/opinion/2026-11-29/el-roto-luz-que-guia.html"
-},
-{
 "d": "2026-11-29T04:25:00Z",
 "s": "The Objective",
 "l": "es",
@@ -202,17 +324,6 @@ window.CALCO = {
 "u": "https://www.zendalibros.com/la-semana-en-zenda-en-10-tuits-noviembre-2026-5/"
 },
 {
-"d": "2026-11-29T04:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La gran falacia del genio precoz: cuando Giorgio Vasari se inventó el mito del talento innato",
-"u": "https://www.elconfidencial.com/cultura/2026-11-29/el-mito-del-genio-eugenia-tenenbaum_4470700/"
-},
-{
 "d": "2026-11-29T00:55:00Z",
 "s": "El Cultural",
 "l": "es",
@@ -224,15 +335,15 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/escenarios/musica/20261129/cecilia-bartoli-lang-llevan-auditorio-nacional-virtuoso-viaje-barroco-siglo-xx/1003744472324_0.html"
 },
 {
-"d": "2026-11-29T00:29:18Z",
-"s": "The Verge",
-"l": "en",
+"d": "2026-11-28T23:14:06Z",
+"s": "Artishock",
+"l": "es",
 "t": [
-"eeuu",
-"tech"
+"latam",
+"arte"
 ],
-"h": "Almost every great Black Friday deal is still available",
-"u": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+"h": "TERRITORIOS. ESPLENDOR/RÉQUIEM/FUTURO. OBRAS DE LA COLECCIÓN CHOCOLATE CORTÉS",
+"u": "https://artishockrevista.com/2026/11/28/territorios-esplendor-requiem-futuro-obras-de-la-coleccion-chocolate-cortes/"
 },
 {
 "d": "2026-11-28T23:05:17Z",
@@ -258,17 +369,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/ideas/por-una-espana-de-concordia/28/11/2026/"
 },
 {
-"d": "2026-11-28T17:49:01Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "L’Espagne de Sanchez va-t-elle basculer à droite ?",
-"u": "https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/"
-},
-{
 "d": "2026-11-28T17:45:40Z",
 "s": "Simon Willison",
 "l": "en",
@@ -277,50 +377,6 @@ window.CALCO = {
 ],
 "h": "Code-driven AI illustrations are more useful than images from dedicated image models",
 "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-},
-{
-"d": "2026-11-28T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La Quadrature du steak",
-"u": "https://aoc.media/fiction/2026/11/28/la-quadrature-du-steak/"
-},
-{
-"d": "2026-11-28T16:45:52Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "La Première Gorgée de bière et autres plaisirs minuscules : l’histoire d’un succès d’édition phénoménal que personne n’avait vu venir",
-"u": "https://www.lefigaro.fr/livres/la-premiere-gorgee-de-biere-et-autres-plaisirs-minuscules-l-histoire-d-un-succes-d-edition-phenomenal-que-personne-n-avait-vu-venir-20261128"
-},
-{
-"d": "2026-11-28T16:41:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "As energy prices climb, chimney sweep Mike Farnham sees rising demand",
-"u": "https://www.npr.org/2026/11/28/nx-s1-6054036/as-energy-prices-climb-chimney-sweep-mike-farnham-sees-rising-demand"
-},
-{
-"d": "2026-11-28T13:50:15Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Report: Inside the Horror of Saudi Arabia’s Kafala System",
-"u": "https://jacobin.com/2026/11/kenyan-migrant-workers-kafala"
 },
 {
 "d": "2026-11-28T13:00:00Z",
@@ -365,28 +421,6 @@ window.CALCO = {
 ],
 "h": "Lit Hub Weekly: November 23 – 27, 2026",
 "u": "https://lithub.com/lit-hub-weekly-november-23-27-2026/"
-},
-{
-"d": "2026-11-28T11:00:39Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "‘It reminds me of a bright star in the night sky’: Sophia Dom’s best phone picture",
-"u": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sophia-dom-best-phone-picture-flower-ivanova-russia"
-},
-{
-"d": "2026-11-28T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Your Mouth Is a Disaster",
-"u": "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster"
 },
 {
 "d": "2026-11-28T06:01:13Z",
@@ -574,137 +608,6 @@ window.CALCO = {
 ],
 "h": "México: Mentiras mayores",
 "u": "https://www.nexos.com.mx/mexico-mentiras-mayores-2/"
-},
-{
-"d": "2026-11-27T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Lisandro Alonso : « Contrairement à ce que dit Milei, la liberté n’avance pas en Argentine »",
-"u": "https://aoc.media/entretien/2026/11/27/lisandro-alonso-contrairement-a-ce-que-dit-milei-la-liberte-navance-pas-en-argentine/"
-},
-{
-"d": "2026-11-27T16:00:41Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Reaparece el fantasma de Pasolini",
-"u": "https://letraslibres.com/cultura/reaparece-el-fantasma-de-pasolini/27/11/2026/"
-},
-{
-"d": "2026-11-27T16:00:00Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Xavier Nueno: “Una tecnología no es más que el trabajo de mucha gente estandarizado”",
-"u": "https://www.lamarea.com/2026/11/27/xavier-nueno-entrevista/"
-},
-{
-"d": "2026-11-27T15:58:00Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "¿Quién heredará el chavismo?",
-"u": "https://letraslibres.com/politica/quien-heredara-el-chavismo/27/11/2026/"
-},
-{
-"d": "2026-11-27T15:00:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "Calling all Sofia Coppola stans! You can now buy the director’s hoodie",
-"u": "https://www.dazeddigital.com/fashion/article/71424/1/sofia-coppola-stans-buy-the-director-hoodie-christmas-gift-jw-anderson-valentino?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=calling-all-sofia-coppola-stans-you-can-now-buy-the-director-s-hoodie"
-},
-{
-"d": "2026-11-27T13:54:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "AnOther Loves: A Shearling Sac",
-"u": "https://www.anothermag.com/fashion-beauty/17662/another-loves-a-shearling-sac-givenchy"
-},
-{
-"d": "2026-11-27T13:00:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-"u": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
-},
-{
-"d": "2026-11-27T11:00:00Z",
-"s": "Aeon",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "The energy of thought",
-"u": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
-},
-{
-"d": "2026-11-27T10:58:25Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "Welcome to venture feudalism",
-"u": "https://sifted.eu/articles/welcome-to-venture-feudalism/"
-},
-{
-"d": "2026-11-27T10:48:20Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Spain’s spectres of civil strife",
-"u": "https://engelsbergideas.com/notebook/spains-spectres-of-civil-strife/"
-},
-{
-"d": "2026-11-27T10:17:05Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Who has heard of Gustave Fayet?",
-"u": "https://engelsbergideas.com/reviews/who-has-heard-of-gustave-fayet/"
-},
-{
-"d": "2026-11-27T09:00:00Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Los apocalipsis también fallan",
-"u": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/"
 }
 ]
 };
