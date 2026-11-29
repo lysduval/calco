@@ -1,51 +1,129 @@
 window.CALCO = {
-"updated": "2026-11-28T18:55:35Z",
+"updated": "2026-11-29T00:36:07Z",
 "tops": [
 {
-"d": "2026-11-28T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La Quadrature du steak",
-"u": "https://aoc.media/fiction/2026/11/28/la-quadrature-du-steak/"
-},
-{
-"d": "2026-11-28T07:00:06Z",
-"s": "Seúl",
+"d": "2026-11-28T23:14:06Z",
+"s": "Artishock",
 "l": "es",
 "t": [
 "latam",
+"arte"
+],
+"h": "TERRITORIOS. ESPLENDOR/RÉQUIEM/FUTURO. OBRAS DE LA COLECCIÓN CHOCOLATE CORTÉS",
+"u": "https://artishockrevista.com/2026/11/28/territorios-esplendor-requiem-futuro-obras-de-la-coleccion-chocolate-cortes/"
+},
+{
+"d": "2026-11-28T20:03:59Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
 "ideas"
 ],
-"h": "La Sole: una Argentina posible",
-"u": "https://seul.ar/la-sole-una-argentina-posible/"
+"h": "Por una España de concordia",
+"u": "https://letraslibres.com/ideas/por-una-espana-de-concordia/28/11/2026/"
 }
 ],
 "links": [
 {
-"d": "2026-11-28T18:54:58Z",
+"d": "2026-11-29T00:29:18Z",
 "s": "The Verge",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-"u": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+"h": "Almost every great Black Friday deal is still available",
+"u": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
 },
 {
-"d": "2026-11-28T18:46:50Z",
+"d": "2026-11-29T00:17:07Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Israel: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
-"u": "https://www.zeit.de/politik/ausland/2026-11/einheitsregierung-israel-benjamin-netanjahu-gadi-eisenkot-gxe"
+"h": "Insel Usedom: 300.000 Euro Schaden bei Brand von Kulturscheune",
+"u": "https://www.zeit.de/news/2026-11/29/300-000-euro-schaden-bei-brand-von-kulturscheune"
+},
+{
+"d": "2026-11-29T00:10:45Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Liudmila Ulítskaya, una escritora en el exilio: «Mantenerse alejada del poder es una buena receta para sobrevivir»",
+"u": "https://www.abc.es/cultura/liudmila-ulitskaya-literatura-creado-humanidad-mejor-juego-20261120184542-nt.html"
+},
+{
+"d": "2026-11-28T23:11:20Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "29 de noviembre de 1936: La máquina de coser",
+"u": "https://www.zendalibros.com/29-de-noviembre-de-1936-la-maquina-de-coser/"
+},
+{
+"d": "2026-11-28T23:05:17Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "La sicurezza è l’indipendenza",
+"u": "https://ilmanifesto.it/la-sicurezza-e-lindipendenza"
+},
+{
+"d": "2026-11-28T23:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Razones para no abandonar el Raval a su suerte",
+"u": "https://www.lavanguardia.com/cultura/20261129/11695844/raval-paloma-jazzsi-flamenco-jazz-gentrificacion-barcelona.html"
+},
+{
+"d": "2026-11-28T22:02:11Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "La mort de Jean-Claude Vannier, un des plus imaginatifs arrangeurs et compositeurs des années 1960 et 1970",
+"u": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html"
+},
+{
+"d": "2026-11-28T19:12:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "100 Jahre Komponist Hans Otte: Den Klängen nachspüren",
+"u": "https://taz.de/100-Jahre-Komponist-Hans-Otte/!6227927/"
+},
+{
+"d": "2026-11-28T19:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "De un cadáver en un río a las partidas con Bogart: las historias más sorprendentes del ajedrez",
+"u": "https://www.elconfidencial.com/cultura/2026-11-28/las-historias-mas-sorprendentes-del-ajedrez_4465941/"
 },
 {
 "d": "2026-11-28T18:38:20Z",
@@ -88,19 +166,8 @@ window.CALCO = {
 "europa",
 "ideas"
 ],
-"h": "Pourquoi l’Espagne pourrait basculer à droite",
+"h": "L’Espagne de Sanchez va-t-elle basculer à droite ?",
 "u": "https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/"
-},
-{
-"d": "2026-11-28T17:45:42Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Liudmila Ulítskaya, una escritora en el exilio: «Mantenerse alejada del poder es una buena receta para sobrevivir»",
-"u": "https://www.abc.es/cultura/liudmila-ulitskaya-literatura-creado-humanidad-mejor-juego-20261120184542-nt.html"
 },
 {
 "d": "2026-11-28T17:45:40Z",
@@ -124,15 +191,15 @@ window.CALCO = {
 "u": "https://elpais.com/opinion/2026-11-28/hasta-donde-llegara-la-remontada.html"
 },
 {
-"d": "2026-11-28T17:30:07Z",
-"s": "Le Monde",
+"d": "2026-11-28T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Philippe Brun : « Le budget 2027 ne sera pas adopté cette année. Plutôt que d’entretenir une fiction, il faut nommer le blocage et organiser la sortie de crise »",
-"u": "https://www.lemonde.fr/idees/article/2026/11/28/philippe-brun-le-budget-2027-ne-sera-pas-adopte-cette-annee-plutot-que-d-entretenir-une-fiction-il-faut-nommer-le-blocage-et-organiser-la-sortie-de-crise_6816133_3232.html"
+"h": "La Quadrature du steak",
+"u": "https://aoc.media/fiction/2026/11/28/la-quadrature-du-steak/"
 },
 {
 "d": "2026-11-28T17:00:00Z",
@@ -157,26 +224,15 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/la-premiere-gorgee-de-biere-et-autres-plaisirs-minuscules-l-histoire-d-un-succes-d-edition-phenomenal-que-personne-n-avait-vu-venir-20261128"
 },
 {
-"d": "2026-11-28T16:06:12Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "'L’hostal de les tres Camèlies' de Rodoreda, entre pasado y presente (★★★✩✩)",
-"u": "https://www.lavanguardia.com/cultura/20261128/11695828/l-hostal-les-tres-camelies-rodoreda-pasado-presente.html"
-},
-{
-"d": "2026-11-28T15:39:00Z",
+"d": "2026-11-28T16:41:00Z",
 "s": "Clone",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "The Tabi diehards of Seoul",
-"u": "https://www.ssense.com/en-us/editorial/fashion/margiela-tabi-collectors"
+"h": "As energy prices climb, chimney sweep Mike Farnham sees rising demand",
+"u": "https://www.npr.org/2026/11/28/nx-s1-6054036/as-energy-prices-climb-chimney-sweep-mike-farnham-sees-rising-demand"
 },
 {
 "d": "2026-11-28T14:48:20Z",
@@ -188,17 +244,6 @@ window.CALCO = {
 ],
 "h": "Der langjährige Tele-Züri-Chefredaktor Markus Gilli war einer der besten Talkmaster der Schweiz. Als Privatmensch blieb er ein Rätsel",
 "u": "https://www.nzz.ch/feuilleton/medien/der-langjaehrige-tele-zueri-chefredaktor-markus-gilli-stirbt-im-alter-von-71-jahren-ld.10076744"
-},
-{
-"d": "2026-11-28T14:08:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Joachim Fest und die Bürgerlichkeit: Das vergessene Erbe von Schwarz-Rot-Gold",
-"u": "https://taz.de/Joachim-Fest-und-die-Buergerlichkeit/!6227876/"
 },
 {
 "d": "2026-11-28T13:50:15Z",
@@ -256,6 +301,17 @@ window.CALCO = {
 "u": "https://lithub.com/lit-hub-weekly-november-23-27-2026/"
 },
 {
+"d": "2026-11-28T11:22:58Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Los niños que también fuimos",
+"u": "https://www.jotdown.es/2026/11/los-ninos-que-tambien-fuimos/"
+},
+{
 "d": "2026-11-28T11:00:39Z",
 "s": "The Guardian",
 "l": "en",
@@ -278,15 +334,15 @@ window.CALCO = {
 "u": "https://www.newyorker.com/culture/the-weekend-essay/your-mouth-is-a-disaster"
 },
 {
-"d": "2026-11-28T07:00:35Z",
-"s": "Jot Down",
+"d": "2026-11-28T07:00:06Z",
+"s": "Seúl",
 "l": "es",
 "t": [
-"es",
+"latam",
 "ideas"
 ],
-"h": "Le Parolier: «Derek Bentley»",
-"u": "https://www.jotdown.es/2026/11/derek-bentley-cancion-karl-dallas/"
+"h": "La Sole: una Argentina posible",
+"u": "https://seul.ar/la-sole-una-argentina-posible/"
 },
 {
 "d": "2026-11-28T06:01:13Z",
@@ -364,17 +420,6 @@ window.CALCO = {
 ],
 "h": "Mariana de Austria: la reina gobernadora",
 "u": "https://theobjective.com/cultura/2026-11-28/mariana-austria-reina-gobernadora/"
-},
-{
-"d": "2026-11-28T04:00:49Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Zenda recomienda: A mis mejores amigos no los he visto nunca, de Raymond Chandler",
-"u": "https://www.zendalibros.com/zenda-recomienda-a-mis-mejores-amigos-no-los-he-visto-nunca-de-raymond-chandler/"
 },
 {
 "d": "2026-11-28T02:43:58Z",
@@ -476,17 +521,6 @@ window.CALCO = {
 "u": "https://artishockrevista.com/2026/11/27/amefrica-conexiones-diasporicas-entre-africa-y-america/"
 },
 {
-"d": "2026-11-27T23:08:30Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Affinità e divergenze tra Rita Pavone e noi",
-"u": "https://ilmanifesto.it/affinita-e-divergenze-tra-rita-pavone-e-noi"
-},
-{
 "d": "2026-11-27T23:00:00Z",
 "s": "En attendant Nadeau",
 "l": "fr",
@@ -564,18 +598,6 @@ window.CALCO = {
 ],
 "h": "¿Quién heredará el chavismo?",
 "u": "https://letraslibres.com/politica/quien-heredara-el-chavismo/27/11/2026/"
-},
-{
-"d": "2026-11-27T15:33:00Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Del comedor al museo",
-"u": "https://letraslibres.com/arte/del-comedor-al-museo/27/11/2026/"
 },
 {
 "d": "2026-11-27T15:00:00Z",
@@ -705,60 +727,6 @@ window.CALCO = {
 ],
 "h": "La bonne pointure (Saleh Diab)",
 "u": "https://diacritik.com/2026/11/27/__trashed-6/"
-},
-{
-"d": "2026-11-27T00:00:00Z",
-"s": "Sidecar (New Left Review)",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Nasser Elamine: “Merchant State”",
-"u": "https://newleftreview.org/sidecar/posts/merchant-state"
-},
-{
-"d": "2026-11-27T00:00:00Z",
-"s": "Sidecar (New Left Review)",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Frédéric Lordon: “French Leave?”",
-"u": "https://newleftreview.org/sidecar/posts/french-leave"
-},
-{
-"d": "2026-11-27T00:00:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "News From Home",
-"u": "https://www.equator.org/articles/news-from-home-rohingya-genocide-hague"
-},
-{
-"d": "2026-11-26T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Jean Sénac ou le mouvement perpétuel",
-"u": "https://www.en-attendant-nadeau.fr/2026/11/27/jean-senac-ou-le-mouvement-perpetuel/"
-},
-{
-"d": "2026-11-26T21:55:46Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "ANANTA ANANDA. LA ESPIRITUALIDAD EN ERNESTO NETO",
-"u": "https://artishockrevista.com/2026/11/26/ananta-ananda-la-espiritualidad-en-ernesto-neto/"
 }
 ]
 };
