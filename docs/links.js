@@ -1,6 +1,546 @@
 window.CALCO = {
-"updated": "2026-11-30T08:17:05Z",
+"updated": "2026-11-30T21:29:44Z",
 "tops": [
+{
+"d": "2026-11-30T19:34:07Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Destruir",
+"u": "https://letraslibres.com/politica/destruir/30/11/2026/"
+},
+{
+"d": "2026-11-30T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pour en finir avec les obligations d’État, cette relique barbare",
+"u": "https://aoc.media/opinion/2026/11/30/pour-en-finir-avec-les-obligations-detat-cette-relique-barbare/"
+}
+],
+"links": [
+{
+"d": "2026-11-30T21:21:39Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El clasicismo de Diego Urdiales recoge la Oreja de Oro en «un día especial para España»",
+"u": "https://www.abc.es/cultura/toros/clasicismo-diego-urdiales-recoge-oreja-oro-dia-20261130221716-nt.html"
+},
+{
+"d": "2026-11-30T21:11:53Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Künstliche Intelligenz: Wildberger hält europäische KI-Aufholjagd für möglich",
+"u": "https://www.zeit.de/news/2026-11/30/wildberger-haelt-europaeische-ki-aufholjagd-fuer-moeglich"
+},
+{
+"d": "2026-11-30T20:38:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+"u": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+},
+{
+"d": "2026-11-30T20:33:53Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Puedes verlo todo, un documental sobre si Elizabeth Holmes es sincera o la persona más manipuladora que ha existido jamás",
+"u": "https://www.elmundo.es/cultura/cine/2026/11/30/6b0dbc4efdddffbf628b4575.html"
+},
+{
+"d": "2026-11-30T20:30:21Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest",
+"u": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/"
+},
+{
+"d": "2026-11-30T20:13:36Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Amazon takes another shot at productivity software, this time with AI agents",
+"u": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+},
+{
+"d": "2026-11-30T20:05:47Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Netflix contrata a antiguos directivos de Warner para crear un nuevo sello cinematográfico",
+"u": "https://theobjective.com/cultura/cine/2026-11-30/netflix-contrata-a-antiguos-directivos-de-warner-para-crear-un-nuevo-sello-cinematografico/"
+},
+{
+"d": "2026-11-30T19:45:02Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Luke Kennard wins pig named after his novel Black Bag in Wodehouse prize",
+"u": "https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag"
+},
+{
+"d": "2026-11-30T19:31:05Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Auflösung von Unternehmenssammlungen: Kunst im Büro? Nicht mehr zeitgemäß!",
+"u": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/auktionen-in-koeln-warum-stossen-unternehmen-wie-bayer-oder-evonik-ihre-kunstsammlungen-ab-201708586.html"
+},
+{
+"d": "2026-11-30T19:19:35Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La partida que Mesopotamia dejó sin terminar",
+"u": "https://www.jotdown.es/2026/11/la-partida-que-mesopotamia-dejo-sin-terminar/"
+},
+{
+"d": "2026-11-30T19:19:30Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "We Can Win a Real Right to Housing",
+"u": "https://jacobin.com/2026/11/social-housing-right-policy-stein"
+},
+{
+"d": "2026-11-30T19:17:31Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El Ateneo recupera el espíritu de su histórica sala de exposiciones",
+"u": "https://elpais.com/cultura/2026-11-30/el-ateneo-recupera-el-espiritu-de-su-historica-sala-de-exposiciones.html"
+},
+{
+"d": "2026-11-30T19:04:30Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Ideas para los ciudadanos",
+"u": "https://letraslibres.com/politica/ideas-para-los-ciudadanos/30/11/2026/"
+},
+{
+"d": "2026-11-30T18:46:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Neuordnung der Kulturszene in Georgien: Das Zentrum ist entpolitisiert, die Kunst ist am Rande",
+"u": "https://taz.de/Kulturszene-in-Georgien-Das-Zentrum-ist-entpolitisiert-die-Kunst-ist-am-Rande/!6233421/"
+},
+{
+"d": "2026-11-30T18:45:34Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Las promesas de la IA no son para todos | Anna Lagos",
+"u": "https://letraslibres.com/videos/las-promesas-de-la-ia-no-son-para-todos-anna-lagos/30/11/2026/"
+},
+{
+"d": "2026-11-30T18:30:06Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Elections en Espagne : « Pedro Sanchez a fini par sous-estimer l’impact moral et politique d’une certaine manière d’exercer le pouvoir »",
+"u": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-pedro-sanchez-a-fini-par-sous-estimer-l-impact-moral-et-politique-d-une-certaine-maniere-d-exercer-le-pouvoir_6816677_3232.html"
+},
+{
+"d": "2026-11-30T18:19:07Z",
+"s": "MIT Technology Review",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "AI has helped crack the No. 1 problem in math. What now?",
+"u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+},
+{
+"d": "2026-11-30T18:00:14Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »",
+"u": "https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html"
+},
+{
+"d": "2026-11-30T17:31:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Our Legacy celebrates Stockholm’s experimental music scene",
+"u": "https://www.dazeddigital.com/music/article/71435/1/our-legacy-celebrates-stockholm-experimental-music-scene-sweden?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=our-legacy-celebrates-stockholm-s-experimental-music-scene"
+},
+{
+"d": "2026-11-30T17:30:00Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Government Malware Was Just Sitting on the Apple App Store for Months",
+"u": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/"
+},
+{
+"d": "2026-11-30T17:25:16Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Spain’s warning to Andy Burnham",
+"u": "https://www.newstatesman.com/international-politics/2026/11/spains-warning-to-andy-burnham-2"
+},
+{
+"d": "2026-11-30T17:23:00Z",
+"s": "AnOther",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Brilliant Things to See This December",
+"u": "https://www.anothermag.com/design-living/17659/brilliant-things-to-see-this-december"
+},
+{
+"d": "2026-11-30T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Toucher au vrai : une épure – sur L’Éléphant de Patrick Modiano",
+"u": "https://aoc.media/critique/2026/11/30/toucher-au-vrai-une-epure-sur-lelephant-de-patrick-modiano/"
+},
+{
+"d": "2026-11-30T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Des loups et des justiciers dans les Alpes franco-italiennes",
+"u": "https://aoc.media/analyse/2026/11/30/des-loups-et-des-justiciers-dans-les-alpes-franco-italiennes/"
+},
+{
+"d": "2026-11-30T16:51:02Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La música en piedra de Lluís Cera resuena en el Palau",
+"u": "https://www.lavanguardia.com/cultura/20261130/11697336/escultura-musica-piedra-lluis-cera-resuena-palau.html"
+},
+{
+"d": "2026-11-30T16:25:45Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Daily Cartoon: Monday, November 30th",
+"u": "https://www.newyorker.com/cartoons/daily-cartoon/monday-november-30th-thanksgiving-leftovers"
+},
+{
+"d": "2026-11-30T16:11:21Z",
+"s": "Noema",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "The Road To Modernity Leads West From China",
+"u": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china"
+},
+{
+"d": "2026-11-30T15:41:31Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Hoor Al Qasimi Appointed Curator of 2028 Venice Biennale",
+"u": "https://www.artforum.com/news/hoor-al-qasimi-named-curator-of-2028-venice-biennale-1234764745/"
+},
+{
+"d": "2026-11-30T15:35:27Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Wolf, es kann nicht alles Intime und Verletzende raus»: wie es zum Zerwürfnis zwischen dem Liedermacher Biermann und dem Historiker Kowalczuk kam",
+"u": "https://www.nzz.ch/feuilleton/wolf-es-kann-nicht-alles-intime-und-verletzende-raus-wie-es-zum-zerwuerfnis-zwischen-dem-liedermacher-biermann-und-dem-historiker-kowalczuk-kam-ld.10078819"
+},
+{
+"d": "2026-11-30T15:32:24Z",
+"s": "Revista Anfibia",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Las voces de la crónica",
+"u": "https://www.revistaanfibia.com/las-voces-de-la-cronica/"
+},
+{
+"d": "2026-11-30T15:27:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Karla Sofía Gascón vuelve como villana de la peli española más cara del año: \"Soy una mezcla de Heidi, Darth Vader y Cersei\"",
+"u": "https://www.elconfidencial.com/cultura/2026-11-30/karla-sofia-gascon-vuelve-como-la-villana-de-este-western_4472076/"
+},
+{
+"d": "2026-11-30T15:10:03Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Che orologio indosserà il prossimo James Bond?",
+"u": "https://www.ilpost.it/2026/11/30/orologio-james-bond/"
+},
+{
+"d": "2026-11-30T14:30:03Z",
+"s": "The Paris Review",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Awfully Glam: Elizabeth Jane Howard and the Cazalet Chronicles",
+"u": "https://www.theparisreview.org/blog/2026/11/30/cazalet-chronicles-elizabeth-jane-howard-jia-tolentino/"
+},
+{
+"d": "2026-11-30T14:12:13Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Un diario mobile e brulicante, tra sociologia e letteratura documentaria",
+"u": "https://ilmanifesto.it/un-diario-mobile-e-brulicante-tra-sociologia-e-letteratura-documentaria"
+},
+{
+"d": "2026-11-30T14:09:07Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "America’s Pacific destiny",
+"u": "https://engelsbergideas.com/notebook/americas-pacific-destiny/"
+},
+{
+"d": "2026-11-30T13:34:53Z",
+"s": "Nexos",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "Borges, por Adolfo Bioy Casares",
+"u": "https://cultura.nexos.com.mx/borges-por-adolfo-bioy-casares/"
+},
+{
+"d": "2026-11-30T12:06:00Z",
+"s": "Caimán Cuadernos de Cine",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "52º Festival de Cine Iberoamericano de Huelva",
+"u": "https://www.caimanediciones.es/52o-festival-de-cine-iberoamericano-de-huelva/"
+},
+{
+"d": "2026-11-30T12:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Le testament en images du photographe Antoni Lallican, tué en Ukraine",
+"u": "https://www.lefigaro.fr/livres/le-testament-en-images-du-photographe-antoni-lallican-tue-en-ukraine-20261130"
+},
+{
+"d": "2026-11-30T12:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+"u": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+},
+{
+"d": "2026-11-30T11:53:15Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
+"u": "https://sifted.eu/articles/exclusive-aria-legal-battle/"
+},
+{
+"d": "2026-11-30T11:45:39Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "The biographer’s revenge on Mario Vargas Llosa",
+"u": "https://engelsbergideas.com/reviews/the-biographers-revenge-on-mario-vargas-llosa/"
+},
+{
+"d": "2026-11-30T11:30:33Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Lit Hub Daily: November 30, 2026",
+"u": "https://lithub.com/lit-hub-daily-november-30-2026/"
+},
+{
+"d": "2026-11-30T11:29:43Z",
+"s": "lundimatin",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Naza, non",
+"u": "https://lundi.am/Naza-non"
+},
+{
+"d": "2026-11-30T11:01:00Z",
+"s": "Aeon",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Cricket, grasshopper and beetle jumps",
+"u": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty"
+},
+{
+"d": "2026-11-30T11:00:00Z",
+"s": "Rest of World",
+"l": "en",
+"t": [
+"tech"
+],
+"h": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
+"u": "https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+},
+{
+"d": "2026-11-30T11:00:00Z",
+"s": "Stratechery",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Agentic Commerce and Cart Construction",
+"u": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/"
+},
+{
+"d": "2026-11-30T08:18:20Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La mirada | ‘Lo que quiere España’",
+"u": "https://www.lamarea.com/2026/11/30/lo-que-quiere-espana/"
+},
 {
 "d": "2026-11-30T07:00:57Z",
 "s": "Seúl",
@@ -22,106 +562,6 @@ window.CALCO = {
 ],
 "h": "GTA VI : le fantasme de toute-puissance dans une société de l’impuissance",
 "u": "https://diacritik.com/2026/11/30/gta-vi-le-fantasme-de-toute-puissance-dans-une-societe-de-limpuissance/"
-}
-],
-"links": [
-{
-"d": "2026-11-30T08:14:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "¿Qué tienen en común Galileo, Newton y Curie? Ninguno escribía en su lengua materna",
-"u": "https://www.elconfidencial.com/cultura/2026-11-30/lenguas-sabias-historia-del-saber-_4463374/"
-},
-{
-"d": "2026-11-30T08:11:34Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Protest: Studierende an Humboldt-Universität streiken",
-"u": "https://www.zeit.de/news/2026-11/30/studierende-an-humboldt-universitaet-streiken"
-},
-{
-"d": "2026-11-30T08:11:17Z",
-"s": "Literary Hub",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
-"u": "https://lithub.com/julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-paperback-this-december/"
-},
-{
-"d": "2026-11-30T07:40:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Premiere im Münchner Volkstheater: Und der Faschist sagt Faschistensachen",
-"u": "https://taz.de/Premiere-im-Muenchner-Volkstheater/!6234090/"
-},
-{
-"d": "2026-11-30T07:00:06Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La sombra de Narciso (tres reflexiones en un pozo sin fondo y una fábula)",
-"u": "https://www.jotdown.es/2026/11/la-sombra-de-narciso/"
-},
-{
-"d": "2026-11-30T07:00:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "Valentino’s DeVain Bag Gets a Painterly Makeover",
-"u": "https://www.anothermag.com/fashion-beauty/17663/valentino-devain-bag-holiday-campaign-eloise-labarbe-lafon"
-},
-{
-"d": "2026-11-30T06:47:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "marina AbramoviĆ 80: Amazone der Körperbeherrschung",
-"u": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/seelenklempnerin-der-kunst-marina-abramovi-80-accg-201723385.html"
-},
-{
-"d": "2026-11-30T06:39:01Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Por qué somos hijos culturales de Malraux",
-"u": "https://www.lavanguardia.com/cultura/20261130/11694263/hijos-culturales-malraux.html"
-},
-{
-"d": "2026-11-30T06:36:26Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La era del 'post-streaming': así ha enamorado el lobby de la IA a la industria discográfica",
-"u": "https://www.abc.es/cultura/musica/era-poststreaming-enamorado-lobby-ia-industria-discografica-20261129015918-nt.html"
 },
 {
 "d": "2026-11-30T06:00:12Z",
@@ -135,70 +575,15 @@ window.CALCO = {
 "u": "https://diacritik.com/2026/11/30/malraux-enivrant/"
 },
 {
-"d": "2026-11-30T06:00:03Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Dans un livre d’entretiens, le philosophe Philippe Raynaud revient sur son itinéraire intellectuel et politique",
-"u": "https://www.lemonde.fr/livres/article/2026/11/30/dans-un-livre-d-entretiens-le-philosophe-philippe-raynaud-revient-sur-son-itineraire-intellectuel-et-politique_6816602_3260.html"
-},
-{
-"d": "2026-11-30T05:30:12Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Beata Umubyeyi Mairesse, romancière : « Act Up a été pour moi un foyer de la marginalité heureuse »",
-"u": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html"
-},
-{
-"d": "2026-11-30T05:08:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Even Green voters want more prisons",
-"u": "https://www.newstatesman.com/politics/uk-politics/2026/11/even-green-voters-want-more-prisons"
-},
-{
-"d": "2026-11-30T05:00:30Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "From Richard E Grant Traitors goblets to Tracey Emin cat bowls: it’s the world’s artsiest Christmas gift guide!",
-"u": "https://www.theguardian.com/culture/2026/nov/30/richard-e-grant-traitors-tracey-emin-christmas-gift-guide"
-},
-{
-"d": "2026-11-30T05:00:18Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "AI has solved maths' greatest problem. What next?",
-"u": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/"
-},
-{
-"d": "2026-11-30T04:45:01Z",
-"s": "El País",
+"d": "2026-11-30T06:00:00Z",
+"s": "A*Desk",
 "l": "es",
 "t": [
 "es",
-"ideas"
+"arte"
 ],
-"h": "El Roto: a cubierto",
-"u": "https://elpais.com/opinion/2026-11-30/el-roto-a-cubierto.html"
+"h": "La potencia de las comunidades deseantes",
+"u": "https://a-desk.org/magazine/la-potencia-de-las-comunidades-deseantes/"
 },
 {
 "d": "2026-11-30T04:30:00Z",
@@ -221,28 +606,6 @@ window.CALCO = {
 ],
 "h": "‘La guardia infinita’: memoria y factura de una ‘sucia’ que salvó el mundo un poquito",
 "u": "https://elpais.com/babelia/2026-11-30/la-guardia-infinita-memoria-y-factura-de-una-sucia-que-salvo-el-mundo-un-poquito.html"
-},
-{
-"d": "2026-11-30T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Disneys neuer Animationsfilm «Hexed» verspricht viel Zauber, bietet aber wenig eigene Magie",
-"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/disneys-neuer-animationsfilm-hexed-verspricht-viel-zauber-bietet-aber-wenig-eigene-magie-ld.10075760"
-},
-{
-"d": "2026-11-30T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Pérez Galdós, escritor español, sobre la buena vida: «Las personas felices son las que tienen comida y casa, las que no mienten y las que tienen esperanza en que en el futuro les irá bien»",
-"u": "https://theobjective.com/lifestyle/2026-11-30/perez-galdos-escritor-espanol-sobre-la-buena-vida-las-personas-felices-son-las-que-tienen-comida-y-casa-las-que-no-mienten-y-las-que-tienen-esperanza-en-que-en-el-futuro-les-ira-bien/"
 },
 {
 "d": "2026-11-30T04:00:46Z",
@@ -311,28 +674,6 @@ window.CALCO = {
 "u": "https://unherd.com/2026/11/how-evangelicals-crashed-the-gop/?edition=us"
 },
 {
-"d": "2026-11-29T23:57:13Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Vox promet à l’Espagne « un changement serein, mais profond et total »",
-"u": "https://legrandcontinent.eu/fr/2026/11/30/vox-promet-a-lespagne-un-changement-profond-et-total/"
-},
-{
-"d": "2026-11-29T23:01:38Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "L’onda nera nera travolge anche la Spagna, Pp e Vox conquistano la maggioranza assoluta",
-"u": "https://ilmanifesto.it/londa-nera-nera-travolge-anche-la-spagna-pp-e-vox-conquistano-la-maggioranza-assoluta"
-},
-{
 "d": "2026-11-29T23:00:00Z",
 "s": "En attendant Nadeau",
 "l": "fr",
@@ -342,150 +683,6 @@ window.CALCO = {
 ],
 "h": "Ernst-Eluard, les secrets du visible",
 "u": "https://www.en-attendant-nadeau.fr/2026/11/30/ernst-eluard-les-secrets-du-visible/"
-},
-{
-"d": "2026-11-29T22:21:43Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The best Cyber Monday deals you can already shop",
-"u": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
-},
-{
-"d": "2026-11-29T22:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Leonard Baby paints Anna Nicole Smith",
-"u": "https://www.wallpaper.com/art/exhibitions-shows/leonard-baby-paints-anna-nicole-smith-miami-art-week"
-},
-{
-"d": "2026-11-29T21:44:19Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "El PP gana las elecciones y la ultraderecha entrará por primera vez en el Gobierno desde Franco",
-"u": "https://www.lamarea.com/2026/11/29/elecciones-29-n/"
-},
-{
-"d": "2026-11-29T20:31:38Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Todo es mejor cuando no existe",
-"u": "https://www.elmundo.es/cultura/2026/11/29/6b0b2a23fdddff21578b45a7.html"
-},
-{
-"d": "2026-11-29T18:23:27Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-"u": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
-},
-{
-"d": "2026-11-29T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Iran : la prison, fabrique des (contre)-révolutionnaires",
-"u": "https://aoc.media/opinion/2026/11/29/iran-la-prison-fabrique-des-contre-revolutionnaires/"
-},
-{
-"d": "2026-11-29T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Le corps menstrué mis à l’épreuve de l’EPS",
-"u": "https://aoc.media/analyse/2026/11/29/le-corps-menstrue-mis-a-lepreuve-de-leps/"
-},
-{
-"d": "2026-11-29T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Stand up, c’est être debout – sur Celle qui doute d’Isabelle Lafon",
-"u": "https://aoc.media/critique/2026/11/29/stand-up-cest-etre-debout-sur-celle-qui-doute-disabelle-lafon/"
-},
-{
-"d": "2026-11-29T15:22:58Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Céline Malraux, gardienne d’un héritage hors du commun",
-"u": "https://www.lefigaro.fr/livres/celine-malraux-l-heritiere-des-deux-vies-de-la-famille-malraux-20261129"
-},
-{
-"d": "2026-11-29T13:45:18Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "A New World Order of Minilateralism Is Emerging",
-"u": "https://jacobin.com/2026/11/un-eu-trump-international-order"
-},
-{
-"d": "2026-11-29T11:06:47Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Cary Grant, pioniere dell’LSD",
-"u": "https://www.ilpost.it/2026/11/29/cary-grant-lsd/"
-},
-{
-"d": "2026-11-29T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "How Tony Gilroy Wrote “Behemoth!”",
-"u": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
-},
-{
-"d": "2026-11-29T10:30:30Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "La reduplicación: repetir y repetir para transmitir",
-"u": "https://letraslibres.com/ciencia-y-tecnologia/la-reduplicacion-repetir-y-repetir-para-transmitir/29/11/2026/"
 },
 {
 "d": "2026-11-29T07:00:57Z",
@@ -519,50 +716,6 @@ window.CALCO = {
 ],
 "h": "TERRITORIOS. ESPLENDOR/RÉQUIEM/FUTURO. OBRAS DE LA COLECCIÓN CHOCOLATE CORTÉS",
 "u": "https://artishockrevista.com/2026/11/28/territorios-esplendor-requiem-futuro-obras-de-la-coleccion-chocolate-cortes/"
-},
-{
-"d": "2026-11-28T20:03:59Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Por una España de concordia",
-"u": "https://letraslibres.com/ideas/por-una-espana-de-concordia/28/11/2026/"
-},
-{
-"d": "2026-11-28T17:45:40Z",
-"s": "Simon Willison",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "Code-driven AI illustrations are more useful than images from dedicated image models",
-"u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-},
-{
-"d": "2026-11-28T14:31:02Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "decorating this year’s digital advent calendar",
-"u": "https://embedded.substack.com/p/decorating-this-years-digital-advent"
-},
-{
-"d": "2026-11-28T13:00:00Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Scientists Discovered a Mysterious Lost Human Species",
-"u": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
 }
 ]
 };
