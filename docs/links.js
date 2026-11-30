@@ -1,40 +1,314 @@
 window.CALCO = {
-"updated": "2026-11-30T00:10:38Z",
+"updated": "2026-11-30T08:17:05Z",
 "tops": [
 {
-"d": "2026-11-29T23:00:00Z",
-"s": "En attendant Nadeau",
+"d": "2026-11-30T07:00:57Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Salimos bien (por ahora) de la montaña rusa",
+"u": "https://seul.ar/salimos-bien-por-ahora-de-la-montana-rusa/"
+},
+{
+"d": "2026-11-30T06:00:59Z",
+"s": "Diacritik",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "Ernst-Eluard, les secrets du visible",
-"u": "https://www.en-attendant-nadeau.fr/2026/11/30/ernst-eluard-les-secrets-du-visible/"
+"h": "GTA VI : le fantasme de toute-puissance dans une société de l’impuissance",
+"u": "https://diacritik.com/2026/11/30/gta-vi-le-fantasme-de-toute-puissance-dans-une-societe-de-limpuissance/"
+}
+],
+"links": [
+{
+"d": "2026-11-30T08:14:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "¿Qué tienen en común Galileo, Newton y Curie? Ninguno escribía en su lengua materna",
+"u": "https://www.elconfidencial.com/cultura/2026-11-30/lenguas-sabias-historia-del-saber-_4463374/"
 },
 {
-"d": "2026-11-29T17:00:00Z",
-"s": "AOC",
+"d": "2026-11-30T08:11:34Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Protest: Studierende an Humboldt-Universität streiken",
+"u": "https://www.zeit.de/news/2026-11/30/studierende-an-humboldt-universitaet-streiken"
+},
+{
+"d": "2026-11-30T08:11:17Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Julian Barnes and Poets on Taylor Swift: 13 new books out in paperback this December.",
+"u": "https://lithub.com/julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-paperback-this-december/"
+},
+{
+"d": "2026-11-30T07:40:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Premiere im Münchner Volkstheater: Und der Faschist sagt Faschistensachen",
+"u": "https://taz.de/Premiere-im-Muenchner-Volkstheater/!6234090/"
+},
+{
+"d": "2026-11-30T07:00:06Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La sombra de Narciso (tres reflexiones en un pozo sin fondo y una fábula)",
+"u": "https://www.jotdown.es/2026/11/la-sombra-de-narciso/"
+},
+{
+"d": "2026-11-30T07:00:00Z",
+"s": "AnOther",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Valentino’s DeVain Bag Gets a Painterly Makeover",
+"u": "https://www.anothermag.com/fashion-beauty/17663/valentino-devain-bag-holiday-campaign-eloise-labarbe-lafon"
+},
+{
+"d": "2026-11-30T06:47:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "marina AbramoviĆ 80: Amazone der Körperbeherrschung",
+"u": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/seelenklempnerin-der-kunst-marina-abramovi-80-accg-201723385.html"
+},
+{
+"d": "2026-11-30T06:39:01Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Por qué somos hijos culturales de Malraux",
+"u": "https://www.lavanguardia.com/cultura/20261130/11694263/hijos-culturales-malraux.html"
+},
+{
+"d": "2026-11-30T06:36:26Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La era del 'post-streaming': así ha enamorado el lobby de la IA a la industria discográfica",
+"u": "https://www.abc.es/cultura/musica/era-poststreaming-enamorado-lobby-ia-industria-discografica-20261129015918-nt.html"
+},
+{
+"d": "2026-11-30T06:00:12Z",
+"s": "Diacritik",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Malraux enivrant",
+"u": "https://diacritik.com/2026/11/30/malraux-enivrant/"
+},
+{
+"d": "2026-11-30T06:00:03Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Dans un livre d’entretiens, le philosophe Philippe Raynaud revient sur son itinéraire intellectuel et politique",
+"u": "https://www.lemonde.fr/livres/article/2026/11/30/dans-un-livre-d-entretiens-le-philosophe-philippe-raynaud-revient-sur-son-itineraire-intellectuel-et-politique_6816602_3260.html"
+},
+{
+"d": "2026-11-30T05:30:12Z",
+"s": "Le Monde",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Iran : la prison, fabrique des (contre)-révolutionnaires",
-"u": "https://aoc.media/opinion/2026/11/29/iran-la-prison-fabrique-des-contre-revolutionnaires/"
-}
-],
-"links": [
+"h": "Beata Umubyeyi Mairesse, romancière : « Act Up a été pour moi un foyer de la marginalité heureuse »",
+"u": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html"
+},
 {
-"d": "2026-11-30T00:03:29Z",
+"d": "2026-11-30T05:08:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Even Green voters want more prisons",
+"u": "https://www.newstatesman.com/politics/uk-politics/2026/11/even-green-voters-want-more-prisons"
+},
+{
+"d": "2026-11-30T05:00:30Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "From Richard E Grant Traitors goblets to Tracey Emin cat bowls: it’s the world’s artsiest Christmas gift guide!",
+"u": "https://www.theguardian.com/culture/2026/nov/30/richard-e-grant-traitors-tracey-emin-christmas-gift-guide"
+},
+{
+"d": "2026-11-30T05:00:18Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "AI has solved maths' greatest problem. What next?",
+"u": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/"
+},
+{
+"d": "2026-11-30T04:45:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El Roto: a cubierto",
+"u": "https://elpais.com/opinion/2026-11-30/el-roto-a-cubierto.html"
+},
+{
+"d": "2026-11-30T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Pablo Genovés, artista: “Una vez pinté una iglesia por dentro y no encontré a Dios”",
+"u": "https://elpais.com/babelia/en-pocas-palabras/2026-11-30/pablo-genoves-artista-una-vez-pinte-una-iglesia-por-dentro-y-no-encontre-a-dios.html"
+},
+{
+"d": "2026-11-30T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘La guardia infinita’: memoria y factura de una ‘sucia’ que salvó el mundo un poquito",
+"u": "https://elpais.com/babelia/2026-11-30/la-guardia-infinita-memoria-y-factura-de-una-sucia-que-salvo-el-mundo-un-poquito.html"
+},
+{
+"d": "2026-11-30T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Disneys neuer Animationsfilm «Hexed» verspricht viel Zauber, bietet aber wenig eigene Magie",
+"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/disneys-neuer-animationsfilm-hexed-verspricht-viel-zauber-bietet-aber-wenig-eigene-magie-ld.10075760"
+},
+{
+"d": "2026-11-30T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Pérez Galdós, escritor español, sobre la buena vida: «Las personas felices son las que tienen comida y casa, las que no mienten y las que tienen esperanza en que en el futuro les irá bien»",
+"u": "https://theobjective.com/lifestyle/2026-11-30/perez-galdos-escritor-espanol-sobre-la-buena-vida-las-personas-felices-son-las-que-tienen-comida-y-casa-las-que-no-mienten-y-las-que-tienen-esperanza-en-que-en-el-futuro-les-ira-bien/"
+},
+{
+"d": "2026-11-30T04:00:46Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El Barón Rampante, de Italo Calvino y Sara Colaone",
+"u": "https://www.zendalibros.com/el-baron-rampante-de-italo-calvino-y-sara-colaone/"
+},
+{
+"d": "2026-11-30T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Parole d’oro all’ADI Design Museum",
+"u": "https://www.doppiozero.com/parole-doro-alladi-design-museum"
+},
+{
+"d": "2026-11-30T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Valerio Magrelli centravanti di manovra",
+"u": "https://www.doppiozero.com/valerio-magrelli-centravanti-di-manovra"
+},
+{
+"d": "2026-11-30T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Sophie Ko testimone senza volto",
+"u": "https://www.doppiozero.com/sophie-ko-testimone-senza-volto"
+},
+{
+"d": "2026-11-30T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Un encuentro en Ucrania con la mujer de tus sueños: Maria Reva desarma los prejuicios occidentales en su novela",
+"u": "https://www.elespanol.com/el-cultural/letras/20261130/encuentro-ucrania-mujer-suenos-maria-reva-desarma-prejuicios-occidentales-novela/1003744474020_0.html"
+},
+{
+"d": "2026-11-30T00:15:24Z",
 "s": "UnHerd",
 "l": "en",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "If AI can crack Riemann, it can do your job",
-"u": "https://unherd.com/2026/11/if-ai-can-crack-riemann-it-can-do-your-job/?edition=us"
+"h": "How evangelicals crashed the GOP",
+"u": "https://unherd.com/2026/11/how-evangelicals-crashed-the-gop/?edition=us"
 },
 {
 "d": "2026-11-29T23:57:13Z",
@@ -48,39 +322,6 @@ window.CALCO = {
 "u": "https://legrandcontinent.eu/fr/2026/11/30/vox-promet-a-lespagne-un-changement-profond-et-total/"
 },
 {
-"d": "2026-11-29T23:37:48Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Proteste in Albanien: Erneute Zusammenstöße bei Protesten von Regierungsgegnern in Albanien",
-"u": "https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-hotelprojekt-ivanka-trump-jared-kushner"
-},
-{
-"d": "2026-11-29T23:12:39Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Alatriste, historia de un mito (I): La génesis de un personaje (1995-96)",
-"u": "https://www.zendalibros.com/alatriste-mito-genesis-personaje-1996/"
-},
-{
-"d": "2026-11-29T23:07:43Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Y ahora qué",
-"u": "https://elpais.com/opinion/2026-11-29/y-ahora-que.html"
-},
-{
 "d": "2026-11-29T23:01:38Z",
 "s": "il manifesto",
 "l": "it",
@@ -90,6 +331,17 @@ window.CALCO = {
 ],
 "h": "L’onda nera nera travolge anche la Spagna, Pp e Vox conquistano la maggioranza assoluta",
 "u": "https://ilmanifesto.it/londa-nera-nera-travolge-anche-la-spagna-pp-e-vox-conquistano-la-maggioranza-assoluta"
+},
+{
+"d": "2026-11-29T23:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Ernst-Eluard, les secrets du visible",
+"u": "https://www.en-attendant-nadeau.fr/2026/11/30/ernst-eluard-les-secrets-du-visible/"
 },
 {
 "d": "2026-11-29T22:21:43Z",
@@ -136,39 +388,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/2026/11/29/6b0b2a23fdddff21578b45a7.html"
 },
 {
-"d": "2026-11-29T20:00:04Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Avec « Eugénie sous les bombes », Anne Percin rend un hommage sensible à ses arrière-grands-parents vosgiens",
-"u": "https://www.lemonde.fr/livres/article/2026/11/29/avec-eugenie-sous-les-bombes-anne-percin-rend-un-hommage-sensible-a-ses-arriere-grands-parents-vosgiens_6816384_3260.html"
-},
-{
-"d": "2026-11-29T19:54:12Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Theater Berlin: Gockelei mit Absolutheitsanspruch",
-"u": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/lena-brasch-adaptiert-ein-drehbuch-ihres-onkels-thomas-brasch-201718830.html"
-},
-{
-"d": "2026-11-29T19:05:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Pussy Riot im Interview: „Was in Russland passiert, kann sich überall wiederholen“",
-"u": "https://taz.de/Pussy-Riot-im-Interview/!6234057/"
-},
-{
 "d": "2026-11-29T18:23:27Z",
 "s": "Ars Technica",
 "l": "en",
@@ -180,26 +399,15 @@ window.CALCO = {
 "u": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
 },
 {
-"d": "2026-11-29T18:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Dakota Johnson, sobre Antonio Banderas: \"Ya no están casados, pero yo diría que sigue siendo mi padrastro. Es extremadamente disciplinado a la hora de preparar las películas y sus personajes\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-11-29/dakota-johnson-antonio-banderas-padrastro-1qrt_4471387/"
-},
-{
-"d": "2026-11-29T17:00:08Z",
-"s": "Le Monde",
+"d": "2026-11-29T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Assistance médicale à la procréation : « Empêcher le recours au diagnostic préimplantatoire crée une médecine à deux vitesses »",
-"u": "https://www.lemonde.fr/idees/article/2026/11/29/assistance-medicale-a-la-procreation-empecher-le-recours-au-diagnostic-preimplantatoire-cree-une-medecine-a-deux-vitesses_6816370_3232.html"
+"h": "Iran : la prison, fabrique des (contre)-révolutionnaires",
+"u": "https://aoc.media/opinion/2026/11/29/iran-la-prison-fabrique-des-contre-revolutionnaires/"
 },
 {
 "d": "2026-11-29T17:00:00Z",
@@ -224,28 +432,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/11/29/stand-up-cest-etre-debout-sur-celle-qui-doute-disabelle-lafon/"
 },
 {
-"d": "2026-11-29T16:00:13Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Tom Gauld on the 2026 Booker prize – cartoon",
-"u": "https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon"
-},
-{
-"d": "2026-11-29T15:39:19Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Un castillo para Netrebko y un naufragio para Liszt",
-"u": "https://www.abc.es/cultura/musica/castillo-netrebko-naufragio-liszt-20261129163541-nt.html"
-},
-{
 "d": "2026-11-29T15:22:58Z",
 "s": "Le Figaro",
 "l": "fr",
@@ -266,17 +452,6 @@ window.CALCO = {
 ],
 "h": "A New World Order of Minilateralism Is Emerging",
 "u": "https://jacobin.com/2026/11/un-eu-trump-international-order"
-},
-{
-"d": "2026-11-29T13:27:53Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Nachruf auf Mike Love: Die tiefe Stimme der Beach Boys",
-"u": "https://www.nzz.ch/feuilleton/musik/nachruf-auf-mike-love-die-tiefe-stimme-der-beach-boys-ld.10077761"
 },
 {
 "d": "2026-11-29T11:06:47Z",
@@ -335,72 +510,6 @@ window.CALCO = {
 "u": "https://seul.ar/jahel-queralt-meritocracia/"
 },
 {
-"d": "2026-11-29T07:00:38Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "El error de suspender las PASO",
-"u": "https://seul.ar/el-error-de-suspender-las-paso/"
-},
-{
-"d": "2026-11-29T06:05:55Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere Mike Love, legendario vocalista de los Beach Boys, a los 85 años",
-"u": "https://www.lavanguardia.com/cultura/20261129/11696183/muere-mike-love-legendario-vocalista-beach-boys-85-anos.html"
-},
-{
-"d": "2026-11-29T06:00:33Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Las mujeres que tejieron la memoria del Apolo",
-"u": "https://www.jotdown.es/2026/11/mujeres-tejieron-memoria-apolo/"
-},
-{
-"d": "2026-11-29T05:24:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "What Nathan Fielder knows about love",
-"u": "https://www.newstatesman.com/culture/tv/2026/11/what-nathan-fielder-knows-about-love"
-},
-{
-"d": "2026-11-29T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Jiménez Losantos: «Me quedo con el mote de Satánchez, que es contra lo que votamos»",
-"u": "https://theobjective.com/cultura/2026-11-29/jimenez-losantos-mote-satanchez-contra-votamos/"
-},
-{
-"d": "2026-11-29T00:55:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Cecilia Bartoli y Lang Lang llevan al Auditorio Nacional su virtuoso viaje del Barroco al siglo XX",
-"u": "https://www.elespanol.com/el-cultural/escenarios/musica/20261129/cecilia-bartoli-lang-llevan-auditorio-nacional-virtuoso-viaje-barroco-siglo-xx/1003744472324_0.html"
-},
-{
 "d": "2026-11-28T23:14:06Z",
 "s": "Artishock",
 "l": "es",
@@ -434,6 +543,17 @@ window.CALCO = {
 "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
 },
 {
+"d": "2026-11-28T14:31:02Z",
+"s": "Embedded",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "decorating this year’s digital advent calendar",
+"u": "https://embedded.substack.com/p/decorating-this-years-digital-advent"
+},
+{
 "d": "2026-11-28T13:00:00Z",
 "s": "404 Media",
 "l": "en",
@@ -443,149 +563,6 @@ window.CALCO = {
 ],
 "h": "Scientists Discovered a Mysterious Lost Human Species",
 "u": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
-},
-{
-"d": "2026-11-28T11:30:32Z",
-"s": "Literary Hub",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Lit Hub Weekly: November 23 – 27, 2026",
-"u": "https://lithub.com/lit-hub-weekly-november-23-27-2026/"
-},
-{
-"d": "2026-11-28T06:01:13Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Los objetos en el espejo están más cerca de lo que aparentan",
-"u": "https://cultura.nexos.com.mx/los-objetos-en-el-espejo-estan-mas-cerca-de-lo-que-aparentan/"
-},
-{
-"d": "2026-11-28T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los 12 discos de pop y rock que hay que escuchar hoy (noviembre 2026)",
-"u": "https://elpais.com/babelia/2026-11-28/los-12-discos-de-pop-y-rock-que-hay-que-escuchar-hoy-noviembre-2026.html"
-},
-{
-"d": "2026-11-28T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Trampantojo: Reflexión",
-"u": "https://elpais.com/babelia/2026-11-28/trampantojo-reflexion.html"
-},
-{
-"d": "2026-11-28T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los mejores libros infantiles y juveniles de noviembre 2026",
-"u": "https://elpais.com/babelia/2026-11-28/los-mejores-libros-infantiles-y-juveniles-de-noviembre-2026.html"
-},
-{
-"d": "2026-11-28T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Remi Wolf se sube a la noria",
-"u": "https://elpais.com/babelia/2026-11-28/remi-wolf-se-sube-a-la-noria.html"
-},
-{
-"d": "2026-11-28T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Nosotras’, de Vicente Luis Mora: una sátira del mundillo literario y una fiesta para los lectores",
-"u": "https://elpais.com/babelia/2026-11-28/nosotras-de-vicente-luis-mora-una-satira-del-mundillo-literario-y-una-fiesta-para-los-lectores.html"
-},
-{
-"d": "2026-11-28T02:43:58Z",
-"s": "Revista Crisis",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "la tangente | gordon: cuando el monstruo tiene la última palabra",
-"u": "https://revistacrisis.com.ar/notas/la-tangente-gordon-cuando-el-monstruo-tiene-la-ultima-palabra/"
-},
-{
-"d": "2026-11-28T02:43:52Z",
-"s": "Revista Crisis",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "crisis internacional | españa al borde de la ultraderecha",
-"u": "https://revistacrisis.com.ar/notas/crisis-internacional-espana-al-borde-de-la-ultraderecha/"
-},
-{
-"d": "2026-11-28T02:43:26Z",
-"s": "Revista Crisis",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "crisis en el aire #271 | el homenaje a santucho se hace y la fiebre del cobre sanjuanina",
-"u": "https://revistacrisis.com.ar/notas/crisis-en-el-aire-271-el-homenaje-a-santucho-se-hace-y-la-fiebre-del-cobre-sanjuanina/"
-},
-{
-"d": "2026-11-28T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Le inquietudini di Pontormo a Roma",
-"u": "https://www.doppiozero.com/le-inquietudini-di-pontormo-roma"
-},
-{
-"d": "2026-11-28T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Simenon, il romanziere che non sapeva contare",
-"u": "https://www.doppiozero.com/simenon-il-romanziere-che-non-sapeva-contare"
-},
-{
-"d": "2026-11-28T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Silvia Ballestra, Milano non è più un modello",
-"u": "https://www.doppiozero.com/silvia-ballestra-milano-non-e-piu-un-modello"
 }
 ]
 };
