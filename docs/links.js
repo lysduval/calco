@@ -1,6 +1,17 @@
 window.CALCO = {
-"updated": "2026-11-29T17:47:48Z",
+"updated": "2026-11-30T00:10:38Z",
 "tops": [
+{
+"d": "2026-11-29T23:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Ernst-Eluard, les secrets du visible",
+"u": "https://www.en-attendant-nadeau.fr/2026/11/30/ernst-eluard-les-secrets-du-visible/"
+},
 {
 "d": "2026-11-29T17:00:00Z",
 "s": "AOC",
@@ -11,42 +22,173 @@ window.CALCO = {
 ],
 "h": "Iran : la prison, fabrique des (contre)-révolutionnaires",
 "u": "https://aoc.media/opinion/2026/11/29/iran-la-prison-fabrique-des-contre-revolutionnaires/"
-},
-{
-"d": "2026-11-29T10:30:30Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "La reduplicación: repetir y repetir para transmitir",
-"u": "https://letraslibres.com/ciencia-y-tecnologia/la-reduplicacion-repetir-y-repetir-para-transmitir/29/11/2026/"
 }
 ],
 "links": [
 {
-"d": "2026-11-29T17:39:41Z",
+"d": "2026-11-30T00:03:29Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "If AI can crack Riemann, it can do your job",
+"u": "https://unherd.com/2026/11/if-ai-can-crack-riemann-it-can-do-your-job/?edition=us"
+},
+{
+"d": "2026-11-29T23:57:13Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Vox promet à l’Espagne « un changement serein, mais profond et total »",
+"u": "https://legrandcontinent.eu/fr/2026/11/30/vox-promet-a-lespagne-un-changement-profond-et-total/"
+},
+{
+"d": "2026-11-29T23:37:48Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Kinobrand: Feuer im Keller: Dingolfinger Kino geräumt",
-"u": "https://www.zeit.de/news/2026-11/29/feuer-im-keller-dingolfinger-kino-geraeumt"
+"h": "Proteste in Albanien: Erneute Zusammenstöße bei Protesten von Regierungsgegnern in Albanien",
+"u": "https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-hotelprojekt-ivanka-trump-jared-kushner"
 },
 {
-"d": "2026-11-29T17:24:42Z",
+"d": "2026-11-29T23:12:39Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Alatriste, historia de un mito (I): La génesis de un personaje (1995-96)",
+"u": "https://www.zendalibros.com/alatriste-mito-genesis-personaje-1996/"
+},
+{
+"d": "2026-11-29T23:07:43Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Y ahora qué",
+"u": "https://elpais.com/opinion/2026-11-29/y-ahora-que.html"
+},
+{
+"d": "2026-11-29T23:01:38Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "L’onda nera nera travolge anche la Spagna, Pp e Vox conquistano la maggioranza assoluta",
+"u": "https://ilmanifesto.it/londa-nera-nera-travolge-anche-la-spagna-pp-e-vox-conquistano-la-maggioranza-assoluta"
+},
+{
+"d": "2026-11-29T22:21:43Z",
 "s": "The Verge",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday",
-"u": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale"
+"h": "The best Cyber Monday deals you can already shop",
+"u": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+},
+{
+"d": "2026-11-29T22:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Leonard Baby paints Anna Nicole Smith",
+"u": "https://www.wallpaper.com/art/exhibitions-shows/leonard-baby-paints-anna-nicole-smith-miami-art-week"
+},
+{
+"d": "2026-11-29T21:44:19Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El PP gana las elecciones y la ultraderecha entrará por primera vez en el Gobierno desde Franco",
+"u": "https://www.lamarea.com/2026/11/29/elecciones-29-n/"
+},
+{
+"d": "2026-11-29T20:31:38Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Todo es mejor cuando no existe",
+"u": "https://www.elmundo.es/cultura/2026/11/29/6b0b2a23fdddff21578b45a7.html"
+},
+{
+"d": "2026-11-29T20:00:04Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Avec « Eugénie sous les bombes », Anne Percin rend un hommage sensible à ses arrière-grands-parents vosgiens",
+"u": "https://www.lemonde.fr/livres/article/2026/11/29/avec-eugenie-sous-les-bombes-anne-percin-rend-un-hommage-sensible-a-ses-arriere-grands-parents-vosgiens_6816384_3260.html"
+},
+{
+"d": "2026-11-29T19:54:12Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Theater Berlin: Gockelei mit Absolutheitsanspruch",
+"u": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/lena-brasch-adaptiert-ein-drehbuch-ihres-onkels-thomas-brasch-201718830.html"
+},
+{
+"d": "2026-11-29T19:05:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Pussy Riot im Interview: „Was in Russland passiert, kann sich überall wiederholen“",
+"u": "https://taz.de/Pussy-Riot-im-Interview/!6234057/"
+},
+{
+"d": "2026-11-29T18:23:27Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+"u": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+},
+{
+"d": "2026-11-29T18:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Dakota Johnson, sobre Antonio Banderas: \"Ya no están casados, pero yo diría que sigue siendo mi padrastro. Es extremadamente disciplinado a la hora de preparar las películas y sus personajes\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-11-29/dakota-johnson-antonio-banderas-padrastro-1qrt_4471387/"
 },
 {
 "d": "2026-11-29T17:00:08Z",
@@ -82,17 +224,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/11/29/stand-up-cest-etre-debout-sur-celle-qui-doute-disabelle-lafon/"
 },
 {
-"d": "2026-11-29T16:05:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Bergsteigen im Hörspiel: Echte Kletterer sterben am Berg",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/das-hoerspiel-der-unendliche-gipfel-mit-jens-wawrczeck-201716931.html"
-},
-{
 "d": "2026-11-29T16:00:13Z",
 "s": "The Guardian",
 "l": "en",
@@ -102,17 +233,6 @@ window.CALCO = {
 ],
 "h": "Tom Gauld on the 2026 Booker prize – cartoon",
 "u": "https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon"
-},
-{
-"d": "2026-11-29T16:00:05Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "L’écrivaine Miriam Toews, élevée dans une communauté chrétienne ultraconservatrice, use de l’humour du désespoir contre la honte et le silence",
-"u": "https://www.lemonde.fr/livres/article/2026/11/29/l-ecrivaine-miriam-toews-elevee-dans-une-communaute-chretienne-ultraconservatrice-use-de-l-humour-du-desespoir-contre-la-honte-et-le-silence_6816358_3260.html"
 },
 {
 "d": "2026-11-29T15:39:19Z",
@@ -137,17 +257,6 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/celine-malraux-l-heritiere-des-deux-vies-de-la-famille-malraux-20261129"
 },
 {
-"d": "2026-11-29T15:18:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "De la teta de María Antonieta a la ropa interior de la reina Victoria: las reliquias más excéntricas de la realeza en subasta",
-"u": "https://www.elconfidencial.com/cultura/2026-11-29/subastas-objetos-realeza-maria-antonieta-isabel_4474094/"
-},
-{
 "d": "2026-11-29T13:45:18Z",
 "s": "Jacobin",
 "l": "en",
@@ -170,37 +279,15 @@ window.CALCO = {
 "u": "https://www.nzz.ch/feuilleton/musik/nachruf-auf-mike-love-die-tiefe-stimme-der-beach-boys-ld.10077761"
 },
 {
-"d": "2026-11-29T13:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La province qui gouverne la Chine",
-"u": "https://legrandcontinent.eu/fr/2026/11/29/la-province-qui-gouverne-la-chine/"
-},
-{
-"d": "2026-11-29T12:38:00Z",
-"s": "taz",
-"l": "de",
+"d": "2026-11-29T11:06:47Z",
+"s": "Il Post",
+"l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Mélenchon auf Buch-Promo in Berlin: Standing Ovations für einen Polit-Prediger",
-"u": "https://taz.de/Melenchon-auf-Buch-Promo-in-Berlin/!6234088/"
-},
-{
-"d": "2026-11-29T12:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Mike Love, Beach Boys co-founder, dies at 85",
-"u": "https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/"
+"h": "Cary Grant, pioniere dell’LSD",
+"u": "https://www.ilpost.it/2026/11/29/cary-grant-lsd/"
 },
 {
 "d": "2026-11-29T11:00:00Z",
@@ -214,15 +301,16 @@ window.CALCO = {
 "u": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
 },
 {
-"d": "2026-11-29T10:31:34Z",
-"s": "El País",
+"d": "2026-11-29T10:30:30Z",
+"s": "Letras Libres",
 "l": "es",
 "t": [
 "es",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "Anna Netrebko hace suyo el húngaro de Bartók y deslumbra como Judit en el Teatro Real",
-"u": "https://elpais.com/cultura/2026-11-29/anna-netrebko-hace-suyo-el-hungaro-de-bartok-y-deslumbra-como-judit-en-el-teatro-real.html"
+"h": "La reduplicación: repetir y repetir para transmitir",
+"u": "https://letraslibres.com/ciencia-y-tecnologia/la-reduplicacion-repetir-y-repetir-para-transmitir/29/11/2026/"
 },
 {
 "d": "2026-11-29T07:00:57Z",
@@ -256,17 +344,6 @@ window.CALCO = {
 ],
 "h": "El error de suspender las PASO",
 "u": "https://seul.ar/el-error-de-suspender-las-paso/"
-},
-{
-"d": "2026-11-29T06:15:29Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere Mike Love, cofundador de Beach Boys y voz de \"California Girls\", a los 85 años",
-"u": "https://www.elmundo.es/cultura/musica/2026/11/29/6b0bc12521efa0f5038b4591.html"
 },
 {
 "d": "2026-11-29T06:05:55Z",
@@ -313,17 +390,6 @@ window.CALCO = {
 "u": "https://theobjective.com/cultura/2026-11-29/jimenez-losantos-mote-satanchez-contra-votamos/"
 },
 {
-"d": "2026-11-29T04:00:56Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La semana en Zenda, en 10 tuits",
-"u": "https://www.zendalibros.com/la-semana-en-zenda-en-10-tuits-noviembre-2026-5/"
-},
-{
 "d": "2026-11-29T00:55:00Z",
 "s": "El Cultural",
 "l": "es",
@@ -344,17 +410,6 @@ window.CALCO = {
 ],
 "h": "TERRITORIOS. ESPLENDOR/RÉQUIEM/FUTURO. OBRAS DE LA COLECCIÓN CHOCOLATE CORTÉS",
 "u": "https://artishockrevista.com/2026/11/28/territorios-esplendor-requiem-futuro-obras-de-la-coleccion-chocolate-cortes/"
-},
-{
-"d": "2026-11-28T23:05:17Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "La sicurezza è l’indipendenza",
-"u": "https://ilmanifesto.it/la-sicurezza-e-lindipendenza"
 },
 {
 "d": "2026-11-28T20:03:59Z",
@@ -388,28 +443,6 @@ window.CALCO = {
 ],
 "h": "Scientists Discovered a Mysterious Lost Human Species",
 "u": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
-},
-{
-"d": "2026-11-28T12:17:52Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Si deve preservare New York?",
-"u": "https://www.ilpost.it/2026/11/28/new-york-tutela-passenger/"
-},
-{
-"d": "2026-11-28T12:00:20Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-"u": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
 },
 {
 "d": "2026-11-28T11:30:32Z",
@@ -553,61 +586,6 @@ window.CALCO = {
 ],
 "h": "Silvia Ballestra, Milano non è più un modello",
 "u": "https://www.doppiozero.com/silvia-ballestra-milano-non-e-piu-un-modello"
-},
-{
-"d": "2026-11-28T00:03:25Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The phony war for Trump’s crown",
-"u": "https://unherd.com/2026/11/the-phoney-war-for-trumps-crown/?edition=us"
-},
-{
-"d": "2026-11-27T23:32:40Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "AMÉFRICA: CONEXIONES DIASPÓRICAS ENTRE ÁFRICA Y AMÉRICA",
-"u": "https://artishockrevista.com/2026/11/27/amefrica-conexiones-diasporicas-entre-africa-y-america/"
-},
-{
-"d": "2026-11-27T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Un week-end à Cracovie",
-"u": "https://www.en-attendant-nadeau.fr/2026/11/28/un-week-end-a-cracovie/"
-},
-{
-"d": "2026-11-27T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Entretien avec Jacek Dukaj : « J’aime ce genre d’énigmes ontologiques »",
-"u": "https://www.en-attendant-nadeau.fr/2026/11/28/entretien-avec-jacek-dukaj-jaime-ce-genre-denigmes-ontologiques/"
-},
-{
-"d": "2026-11-27T21:53:49Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "México: Mentiras mayores",
-"u": "https://www.nexos.com.mx/mexico-mentiras-mayores-2/"
 }
 ]
 };
