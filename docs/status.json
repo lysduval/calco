@@ -13,7 +13,7 @@
   "ok": true,
   "error": null,
   "entradas": 39,
-  "recientes": 22
+  "recientes": 20
  },
  {
   "n": "El País",
@@ -21,7 +21,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 20
+  "recientes": 21
  },
  {
   "n": "El País",
@@ -29,7 +29,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 0
+  "recientes": 1
  },
  {
   "n": "Kaminker",
@@ -37,7 +37,7 @@
   "ok": true,
   "error": null,
   "entradas": 16,
-  "recientes": 0
+  "recientes": 1
  },
  {
   "n": "A*Desk",
@@ -45,7 +45,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Caimán Cuadernos de Cine",
@@ -53,7 +53,7 @@
   "ok": true,
   "error": null,
   "entradas": 2,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "Zenda",
@@ -77,7 +77,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 20
+  "recientes": 8
  },
  {
   "n": "Jot Down",
@@ -108,8 +108,8 @@
   "u": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
   "ok": true,
   "error": null,
-  "entradas": 54,
-  "recientes": 24
+  "entradas": 53,
+  "recientes": 27
  },
  {
   "n": "El Cultural",
@@ -125,7 +125,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 3
+  "recientes": 4
  },
  {
   "n": "Público",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 29
+  "recientes": 34
  },
  {
   "n": "El Confidencial",
@@ -149,7 +149,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 12
+  "recientes": 14
  },
  {
   "n": "Seúl",
@@ -157,7 +157,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "Panamá Revista",
@@ -181,7 +181,7 @@
   "ok": true,
   "error": null,
   "entradas": 1903,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Nexos",
@@ -189,7 +189,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 10
+  "recientes": 2
  },
  {
   "n": "Nexos",
@@ -205,7 +205,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 1
+  "recientes": 2
  },
  {
   "n": "Gatopardo",
@@ -277,7 +277,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 9
+  "recientes": 0
  },
  {
   "n": "Le Monde des livres",
@@ -285,7 +285,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 7
+  "recientes": 10
  },
  {
   "n": "Le Monde",
@@ -309,7 +309,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 1
+  "recientes": 5
  },
  {
   "n": "Perlentaucher",
@@ -325,7 +325,7 @@
   "ok": true,
   "error": null,
   "entradas": 46,
-  "recientes": 30
+  "recientes": 28
  },
  {
   "n": "NZZ",
@@ -333,7 +333,7 @@
   "ok": true,
   "error": null,
   "entradas": 59,
-  "recientes": 12
+  "recientes": 13
  },
  {
   "n": "Die Zeit",
@@ -348,8 +348,8 @@
   "u": "https://taz.de/!p4639;rss/",
   "ok": true,
   "error": null,
-  "entradas": 48,
-  "recientes": 19
+  "entradas": 49,
+  "recientes": 18
  },
  {
   "n": "Il Post",
@@ -365,7 +365,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 7
+  "recientes": 6
  },
  {
   "n": "Il Foglio",
@@ -388,7 +388,7 @@
   "u": "https://www.lrb.co.uk/feeds/rss",
   "ok": true,
   "error": null,
-  "entradas": 24,
+  "entradas": 22,
   "recientes": 0
  },
  {
@@ -404,8 +404,8 @@
   "u": "https://www.theguardian.com/books/rss",
   "ok": true,
   "error": null,
-  "entradas": 28,
-  "recientes": 7
+  "entradas": 29,
+  "recientes": 8
  },
  {
   "n": "The Guardian",
@@ -437,7 +437,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 1
+  "recientes": 4
  },
  {
   "n": "Equator",
@@ -445,7 +445,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Engelsberg Ideas",
@@ -461,7 +461,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 8
+  "recientes": 9
  },
  {
   "n": "The Critic",
@@ -517,7 +517,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 4
+  "recientes": 6
  },
  {
   "n": "Dazed",
@@ -525,7 +525,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 15
+  "recientes": 13
  },
  {
   "n": "032c",
@@ -546,10 +546,10 @@
  {
   "n": "n+1",
   "u": "https://www.nplusonemag.com/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 200,
-  "recientes": 1
+  "ok": false,
+  "error": "sin entradas",
+  "entradas": 0,
+  "recientes": 0
  },
  {
   "n": "The Paris Review",
@@ -581,7 +581,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 0
+  "recientes": 1
  },
  {
   "n": "Los Angeles Review of Books",
@@ -605,7 +605,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 12
+  "recientes": 19
  },
  {
   "n": "The New Yorker",
@@ -621,7 +621,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 12
+  "recientes": 11
  },
  {
   "n": "Hyperallergic",
@@ -637,7 +637,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 12
+  "recientes": 10
  },
  {
   "n": "Literary Hub",
@@ -693,7 +693,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 1
+  "recientes": 2
  },
  {
   "n": "Counter Craft",
@@ -716,8 +716,8 @@
   "u": "https://clone.fyi/rss.xml",
   "ok": true,
   "error": null,
-  "entradas": 15,
-  "recientes": 10
+  "entradas": 12,
+  "recientes": 9
  },
  {
   "n": "Ars Technica",
@@ -749,7 +749,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 10
+  "recientes": 7
  },
  {
   "n": "Simon Willison",
@@ -765,7 +765,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Stratechery",
@@ -789,6 +789,6 @@
   "ok": true,
   "error": null,
   "entradas": 24,
-  "recientes": 12
+  "recientes": 14
  }
 ]
