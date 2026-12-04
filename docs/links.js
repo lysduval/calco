@@ -1,8 +1,286 @@
 window.CALCO = {
-"updated": "2026-12-04T16:58:50Z",
+"updated": "2026-12-04T23:54:43Z",
 "tops": [
 {
-"d": "2026-12-04T16:23:59Z",
+"d": "2026-12-04T23:00:33Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Alain, le philosophe comme instituteur",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/05/alain-le-philosophe-comme-instituteur/"
+},
+{
+"d": "2026-12-04T21:51:22Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "GEGO / EUGENIO ESPINOZA: COMPLICIDAD ESTÉTICA Y CATÁSTROFE MODERNA",
+"u": "https://artishockrevista.com/2026/12/04/gego-eugenio-espinoza/"
+}
+],
+"links": [
+{
+"d": "2026-12-04T23:41:15Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Südamerika-Reise: Zweistellig: DFB-Team um Giulia Gwinn nimmt Peru auseinander",
+"u": "https://www.zeit.de/news/2026-12/05/zweistellig-dfb-team-um-giulia-gwinn-nimmt-peru-auseinander"
+},
+{
+"d": "2026-12-04T23:32:35Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+"u": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+},
+{
+"d": "2026-12-04T23:28:53Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism",
+"u": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/"
+},
+{
+"d": "2026-12-04T23:12:55Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "150 tuiteos sobre literatura (219): Las aventuras del capitán Alatriste (III)",
+"u": "https://www.zendalibros.com/tuiteos-sobre-literatura-219-las-aventuras-del-capitan-alatriste-iii/"
+},
+{
+"d": "2026-12-04T23:11:27Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Literatura de hospital",
+"u": "https://www.lavanguardia.com/cultura/20261205/11701539/literatura-hospital.html"
+},
+{
+"d": "2026-12-04T23:06:54Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Gli organizzatori negano la sala, salta l’incontro con Eshkol Nevo a Roma",
+"u": "https://ilmanifesto.it/gli-organizzatori-negano-la-sala-salta-lincontro-con-eshkol-nevo-a-roma"
+},
+{
+"d": "2026-12-04T23:01:00Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La vida bajo el talón de Aquiles de la OTAN",
+"u": "https://www.lamarea.com/2026/12/05/lituania-otan/"
+},
+{
+"d": "2026-12-04T23:00:29Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Sartre au lycée",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/05/sartre-au-lycee/"
+},
+{
+"d": "2026-12-04T23:00:09Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Ethereal figures: the photography of Lilli Waters – in pictures",
+"u": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures"
+},
+{
+"d": "2026-12-04T23:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Combien de temps pour se remettre du Salon du livre à Alger ?",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/05/le-salon-international-du-livre-dalger/"
+},
+{
+"d": "2026-12-04T22:52:03Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+"u": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+},
+{
+"d": "2026-12-04T22:33:45Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Francisco de Vitoria: un fraile del siglo XVI frente a los pecados del siglo XXI",
+"u": "https://www.abc.es/cultura/cultural/francisco-vitoria-fraile-siglo-xvi-frente-pecados-20261204111231-nt.html"
+},
+{
+"d": "2026-12-04T22:30:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Fue la segunda película más taquillera de 1980, y puedes verla en Movistar Plus+: \"Tiene algunas de las mejores escenas de la historia del cine\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-04/movistarplus-segunda-pelicula-mas-taquillera-1980-1qrt_4380989/"
+},
+{
+"d": "2026-12-04T21:33:02Z",
+"s": "The Honest Broker",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "The 100 Best Recordings of 2026 (Part 2)",
+"u": "https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part-4ce"
+},
+{
+"d": "2026-12-04T20:33:20Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Anatomía de un instante",
+"u": "https://www.elmundo.es/cultura/2026/12/04/6b12f3adfdddff1b308b459a.html"
+},
+{
+"d": "2026-12-04T20:28:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Identitätssuche: Europa wird zum Zuschauer der Weltgeschichte",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/europa-als-weltgeschichtliche-provinz-auf-der-suche-nach-neuer-identitaet-201681795.html"
+},
+{
+"d": "2026-12-04T20:16:37Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Nidal Hasan wird erschossen: Es ist die erste Hinrichtung durch die amerikanische Armee seit mehr als sechs Jahrzehnten",
+"u": "https://www.nzz.ch/feuilleton/die-mehrheit-der-staaten-hat-die-todesstrafe-abgeschafft-eine-minderheit-wendet-sie-noch-an-mit-wachsender-haerte-ld.10079014"
+},
+{
+"d": "2026-12-04T19:51:05Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Anti-Billionaire Rhetoric Isn’t Enough",
+"u": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy"
+},
+{
+"d": "2026-12-04T19:08:56Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "“Behemoth!” Plays the World’s Smallest Cello",
+"u": "https://www.newyorker.com/culture/the-front-row/behemoth-plays-the-worlds-smallest-cello"
+},
+{
+"d": "2026-12-04T18:12:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+"u": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+},
+{
+"d": "2026-12-04T18:00:15Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "La chronique « poches » de François Angelier : Jean de Saint-Cheron, Pierre Déléage et Victor Hugo",
+"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/04/la-chronique-poches-de-francois-angelier-jean-de-saint-cheron-pierre-deleage-et-victor-hugo_6818292_5473203.html"
+},
+{
+"d": "2026-12-04T18:00:00Z",
+"s": "Stratechery",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "2026.49: Agent Questions",
+"u": "https://stratechery.com/2026/agent-questions/"
+},
+{
+"d": "2026-12-04T17:54:56Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "El ruido y la furia",
+"u": "https://letraslibres.com/cultura/el-ruido-y-la-furia/04/12/2026/"
+},
+{
+"d": "2026-12-04T17:50:59Z",
 "s": "Letras Libres",
 "l": "es",
 "t": [
@@ -14,18 +292,94 @@ window.CALCO = {
 "u": "https://letraslibres.com/politica/el-dano/04/12/2026/"
 },
 {
-"d": "2026-12-04T16:13:44Z",
-"s": "Revista Anfibia",
+"d": "2026-12-04T17:44:46Z",
+"s": "Letras Libres",
 "l": "es",
 "t": [
+"es",
 "latam",
 "ideas"
 ],
-"h": "Nadie escuchó a Denisse",
-"u": "https://www.revistaanfibia.com/bullynig-acoso-escolar-denisse-aguero/"
-}
+"h": "La conversación hace lectores",
+"u": "https://letraslibres.com/cultura/la-conversacion-hace-lectores/04/12/2026/"
+},
+{
+"d": "2026-12-04T17:43:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
 ],
-"links": [
+"h": "Buch über Aids: Nicht nur Freddy Mercury, Keith Haring und Michel Foucault",
+"u": "https://taz.de/Buch-ueber-Aids/!6234619/"
+},
+{
+"d": "2026-12-04T17:40:02Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
+"u": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html"
+},
+{
+"d": "2026-12-04T17:11:49Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "À partir d’un faux grossier, Moscou accuse la France et le Royaume-Uni de vouloir prolonger la guerre en Ukraine",
+"u": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/"
+},
+{
+"d": "2026-12-04T17:11:30Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La hora de los monstruos: conocer la verdad no garantiza que se haga justicia",
+"u": "https://www.jotdown.es/2026/12/la-hora-de-los-monstruos-conocer-la-verdad-no-garantiza-que-se-haga-justicia/"
+},
+{
+"d": "2026-12-04T17:08:04Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Après dix ans dans la Silicon Valley, Sarah Tadlaoui raconte dans un roman saisissant comment l’IA dévore peu à peu la parole humaine",
+"u": "https://www.lefigaro.fr/livres/apres-dix-ans-dans-la-silicon-valley-sarah-tadlaoui-raconte-dans-un-roman-troublant-comment-l-ia-devore-peu-a-peu-la-parole-humaine-20261204"
+},
+{
+"d": "2026-12-04T17:08:03Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "¿Es este el mausoleo de Alejandro Magno? 20 años de excavaciones en Egipto desvelan la tumba del rey",
+"u": "https://www.elespanol.com/el-cultural/historia/arqueologia/20261204/mausoleo-alejandro-magno-anos-excavaciones-egipto-desvelan-tumba-rey-macedonio/1003744484593_0.html"
+},
+{
+"d": "2026-12-04T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Céleste Richard Zimmermann : « Les conflits sociaux forment une trame intemporelle dans l’histoire »",
+"u": "https://aoc.media/entretien/2026/12/04/celeste-richard-zimmermann-les-conflits-sociaux-forment-une-trame-intemporelle-dans-lhistoire/"
+},
 {
 "d": "2026-12-04T16:50:41Z",
 "s": "Noema",
@@ -36,50 +390,6 @@ window.CALCO = {
 ],
 "h": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
 "u": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel"
-},
-{
-"d": "2026-12-04T16:48:42Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Krieg gegen die Ukraine: Bundeswehr-General warnt vor Ausweitung des Ukrainekriegs",
-"u": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
-},
-{
-"d": "2026-12-04T16:40:54Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "BILDSTRECKE - Zum Tod von Michael Caine – sein Leben in Bildern",
-"u": "https://www.nzz.ch/fotografie/zum-tod-von-michael-caine-sein-leben-in-bildern-ld.10080738"
-},
-{
-"d": "2026-12-04T16:35:09Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "F.A.Z.-Leser schreiben: Noch mehr Abschiede vom Deutschlandfunk",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/f-a-z-leser-verabschieden-sich-vom-deutschlandfunk-201742978.html"
-},
-{
-"d": "2026-12-04T16:30:08Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "« Téléthon, tout pour la vie » sur France.tv : retour sur quarante ans d’un marathon caritatif exceptionnel",
-"u": "https://www.lemonde.fr/culture/article/2026/12/04/telethon-tout-pour-la-vie-sur-france-tv-retour-sur-quarante-ans-d-un-marathon-caritatif-exceptionnel_6818272_3246.html"
 },
 {
 "d": "2026-12-04T16:29:13Z",
@@ -93,37 +403,15 @@ window.CALCO = {
 "u": "https://www.404media.co/behind-the-blog-you-can-hear-everything/"
 },
 {
-"d": "2026-12-04T16:19:28Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Sarah Suzuki Named Next Director of MCA Chicago",
-"u": "https://www.artforum.com/news/sarah-suzuki-named-director-of-mca-chicago-1234765130/"
-},
-{
-"d": "2026-12-04T16:16:49Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-"u": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
-},
-{
-"d": "2026-12-04T16:15:00Z",
-"s": "El Confidencial",
+"d": "2026-12-04T16:13:44Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
-"es",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "La Comunidad de Madrid compra el archivo de María Lejárraga: escritora en la sombra de las obras de su marido, diputada de la II República y feminista",
-"u": "https://www.elconfidencial.com/cultura/2026-12-04/madrid-compra-archivo-maria-lejarraga-escritora-feminista-diputada-1qrt_4479188/"
+"h": "Nadie escuchó a Denisse",
+"u": "https://www.revistaanfibia.com/bullying-acoso-escolar-denisse-aguero/"
 },
 {
 "d": "2026-12-04T16:00:53Z",
@@ -137,61 +425,6 @@ window.CALCO = {
 "u": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/"
 },
 {
-"d": "2026-12-04T16:00:12Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Sonos adds iPhone home screen widgets to its iOS app",
-"u": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
-},
-{
-"d": "2026-12-04T16:00:01Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "The best crime and thrillers of 2026",
-"u": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026"
-},
-{
-"d": "2026-12-04T15:57:50Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "The New Congress Can End Campus Attacks on Palestine Activism",
-"u": "https://jacobin.com/2026/12/congress-palestine-universities-civil-liberties"
-},
-{
-"d": "2026-12-04T15:56:54Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Catalunya eleva al Constitucional el litigio por las pinturas de la sala capitular de Sijena",
-"u": "https://www.lavanguardia.com/cultura/20261204/11701154/catalunya-eleva-constitucional-litigio-pinturas-sala-capitular-sijena.html"
-},
-{
-"d": "2026-12-04T15:44:47Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Javier Cercas, el hijo literario de Gonzalo Suárez: «Fue un pionero que se adelantó a la literatura posmoderna»",
-"u": "https://www.abc.es/cultura/libros/javier-cercas-encuentra-padre-literario-gonzalo-suarez-20261204164446-nt.html"
-},
-{
 "d": "2026-12-04T15:27:00Z",
 "s": "AnOther",
 "l": "en",
@@ -200,17 +433,6 @@ window.CALCO = {
 ],
 "h": "AnOther Loves: Eartha Kitt-worthy Earrings",
 "u": "https://www.anothermag.com/fashion-beauty/17675/another-loves-eartha-kitt-worthy-earrings-tiffany-and-co-hardwear"
-},
-{
-"d": "2026-12-04T15:17:16Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El MNAC certifica que las pinturas de Sijena han llegado al monasterio \"en el mismo estado\" que se encontraban",
-"u": "https://www.elespanol.com/el-cultural/arte/20261204/mnac-certifica-pinturas-sijena-llegado-monasterio-mismo-barcelona/1003744484406_0.html"
 },
 {
 "d": "2026-12-04T15:00:09Z",
@@ -222,50 +444,6 @@ window.CALCO = {
 ],
 "h": "You Monsters Named Hans: Our Favorite Passages from December Books",
 "u": "https://www.theparisreview.org/blog/2026/12/04/bookmarks-december-new-releases/"
-},
-{
-"d": "2026-12-04T14:50:48Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Barcelona reunirá a periodistas palestinos e internacionales para repensar la cobertura informativa de Gaza",
-"u": "https://www.lamarea.com/2026/12/04/barcelona-jornadas-periodismo-gaza/"
-},
-{
-"d": "2026-12-04T14:43:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "„Das Hörrohr“ am Gorki Theater: Versandet in einer Traumwelt",
-"u": "https://taz.de/Das-Hoerrohr-am-Gorki-Theater/!6236111/"
-},
-{
-"d": "2026-12-04T14:34:50Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Mozambico, la triade fossile che baratta Cabo Delgado",
-"u": "https://ilmanifesto.it/mozambico-la-triade-fossile-che-baratta-cabo-delgado"
-},
-{
-"d": "2026-12-04T14:28:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Jacques Greene on clubbing, movies, and the churn of the Montreal scene",
-"u": "https://last-donut-of-the-night.ghost.io/"
 },
 {
 "d": "2026-12-04T14:15:52Z",
@@ -287,17 +465,6 @@ window.CALCO = {
 ],
 "h": "7 documentaries to watch if you enjoyed You Can See Everything",
 "u": "https://www.dazeddigital.com/film-tv/article/71472/1/7-documentaries-to-watch-if-you-enjoyed-you-can-see-everything-nathan-fielder?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=7-documentaries-to-watch-if-you-enjoyed-you-can-see-everything"
-},
-{
-"d": "2026-12-04T13:22:25Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Une lecture passionnante à tous points de vue : Sur le cinéma, du romancier James Agee",
-"u": "https://www.lefigaro.fr/livres/une-lecture-passionnante-a-tous-points-de-vue-sur-le-cinema-du-romancier-james-agee-20261204"
 },
 {
 "d": "2026-12-04T13:10:00Z",
@@ -388,17 +555,6 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/sponsored/healthcare-sponsored/2026/12/hospital-to-home-needs-more-than-a-slogan"
 },
 {
-"d": "2026-12-04T11:34:51Z",
-"s": "Stratechery",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-"u": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/"
-},
-{
 "d": "2026-12-04T11:30:03Z",
 "s": "Literary Hub",
 "l": "en",
@@ -408,17 +564,6 @@ window.CALCO = {
 ],
 "h": "Lit Hub Daily: December 4, 2026",
 "u": "https://lithub.com/lit-hub-daily-december-4-2026/"
-},
-{
-"d": "2026-12-04T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Jannis Kounellis Made the Disposable Beautiful",
-"u": "https://www.newyorker.com/culture/goings-on/jannis-kounellis-made-the-disposable-beautiful"
 },
 {
 "d": "2026-12-04T11:00:00Z",
@@ -439,18 +584,6 @@ window.CALCO = {
 ],
 "h": "If Character.AI is sold, who protects the private chats of its global users?",
 "u": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-04T10:38:52Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Joan Silber: Vidas condensadas",
-"u": "https://letraslibres.com/literatura/joan-silber-vidas-condensadas/04/12/2026/"
 },
 {
 "d": "2026-12-04T10:00:46Z",
@@ -486,39 +619,6 @@ window.CALCO = {
 "u": "https://engelsbergideas.com/reviews/willem-de-koonings-refusal-to-stand-still/"
 },
 {
-"d": "2026-12-04T07:41:22Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La Maison-Blanche se prépare à une crise systémique du chiffrement",
-"u": "https://legrandcontinent.eu/fr/2026/12/04/la-maison-blanche-se-prepare-a-une-crise-systemique-du-chiffrement/"
-},
-{
-"d": "2026-12-04T07:19:00Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Japón disolverá un fondo para promocionar el anime y su cultura por pérdidas millonarias",
-"u": "https://www.elmundo.es/cultura/2026/12/04/6b126961e85ece89558b456d.html"
-},
-{
-"d": "2026-12-04T07:00:36Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Inencontrables, la escritura en el margen: Pierre Menard, autor de Cien años de soledad",
-"u": "https://www.jotdown.es/2026/12/pierre-menard-cien-anos-de-soledad/"
-},
-{
 "d": "2026-12-04T06:01:29Z",
 "s": "Nexos",
 "l": "es",
@@ -550,28 +650,6 @@ window.CALCO = {
 ],
 "h": "Alda Merini : Reine parmi les ombres (Vide d’amour)",
 "u": "https://diacritik.com/2026/12/04/alda-merini-reine-parmi-les-ombres-vide-damour/"
-},
-{
-"d": "2026-12-04T06:00:04Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Dans son nouveau roman, variation sur le trio amoureux, Robert Bober mêle à loisir sa propre vie à la fiction",
-"u": "https://www.lemonde.fr/livres/article/2026/12/04/dans-son-nouveau-roman-variation-sur-le-trio-amoureux-robert-bober-mele-a-loisir-sa-propre-vie-a-la-fiction_6818190_3260.html"
-},
-{
-"d": "2026-12-04T05:56:06Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Javier Cercas: “Gonzalo Suárez fue un pionero”",
-"u": "https://www.zendalibros.com/javier-cercas-gonzalo-suarez-fue-un-pionero/"
 },
 {
 "d": "2026-12-04T05:37:27Z",
@@ -636,7 +714,7 @@ window.CALCO = {
 "europa",
 "ideas"
 ],
-"h": "Spare me the Huw Edwards pity party",
+"h": "Spare me the pedo pity party",
 "u": "https://unherd.com/2026/12/spare-me-the-huw-edwards-pity-party/?edition=us"
 },
 {
@@ -651,17 +729,6 @@ window.CALCO = {
 "u": "https://newleftreview.org/sidecar/posts/asymptote"
 },
 {
-"d": "2026-12-03T23:00:11Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "L’invention de l’École de Francfort",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/04/linvention-de-lecole-de-francfort/"
-},
-{
 "d": "2026-12-03T21:25:16Z",
 "s": "Artishock",
 "l": "es",
@@ -671,18 +738,6 @@ window.CALCO = {
 ],
 "h": "EL ARTE ES SALUD",
 "u": "https://artishockrevista.com/2026/12/03/el-arte-es-salud/"
-},
-{
-"d": "2026-12-03T19:41:32Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "La poesía sopla donde quiere",
-"u": "https://letraslibres.com/libros/la-poesia-sopla-donde-quiere/03/12/2026/"
 },
 {
 "d": "2026-12-03T17:00:00Z",
@@ -705,17 +760,6 @@ window.CALCO = {
 ],
 "h": "Peut-on juger le monarque républicain ?",
 "u": "https://aoc.media/analyse/2026/12/03/peut-on-juger-le-monarque-republicain/"
-},
-{
-"d": "2026-12-03T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Une cave, huit voix – sur Ultrasensibles de Fanny de Chaillé",
-"u": "https://aoc.media/critique/2026/12/03/une-cave-huit-voix-sur-ultrasensibles-de-fanny-de-chaille/"
 },
 {
 "d": "2026-12-03T16:05:21Z",
@@ -806,26 +850,14 @@ window.CALCO = {
 "u": "https://diacritik.com/2026/12/03/femmes-sarah-kofman-jean-luc-douin-anne-simone-pierre-jean-dufief/"
 },
 {
-"d": "2026-12-02T23:00:29Z",
-"s": "En attendant Nadeau",
-"l": "fr",
+"d": "2026-12-03T00:00:00Z",
+"s": "Equator",
+"l": "en",
 "t": [
-"europa",
-"letras"
+"ideas"
 ],
-"h": "La duplicité",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/03/la-duplicite/"
-},
-{
-"d": "2026-12-02T21:38:20Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "LA(S) NOCHE(S) DE MIGUEL ÁNGEL ROJAS",
-"u": "https://artishockrevista.com/2026/12/02/las-noches-de-miguel-angel-rojas/"
+"h": "Riding the Tiger",
+"u": "https://www.equator.org/articles/spain-elections-vox-riding-the-tiger"
 }
 ]
 };
