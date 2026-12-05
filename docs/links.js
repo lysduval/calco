@@ -1,6 +1,228 @@
 window.CALCO = {
-"updated": "2026-12-05T07:42:16Z",
+"updated": "2026-12-05T17:12:34Z",
 "tops": [
+{
+"d": "2026-12-05T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Traversée de nuit",
+"u": "https://aoc.media/fiction/2026/12/05/traversee-de-nuit/"
+},
+{
+"d": "2026-12-05T16:57:16Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "GLOSARIO COMÚN PARA LAS PRÁCTICAS ARTÍSTICAS: NOMBRAR LO QUE HACEMOS",
+"u": "https://artishockrevista.com/2026/12/05/glosario-comun-para-las-practicas-artisticas/"
+}
+],
+"links": [
+{
+"d": "2026-12-05T17:09:17Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Autoindustrie: Mercedes-Benz will alle Werke in Deutschland erhalten",
+"u": "https://www.zeit.de/wirtschaft/2026-12/mercedes-benz-will-alle-werke-in-deutschland-erhalten"
+},
+{
+"d": "2026-12-05T17:02:18Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "The Path to Power in Israel",
+"u": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
+},
+{
+"d": "2026-12-05T16:48:48Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Manga Barcelona: un día en uno de los mayores salones de Europa",
+"u": "https://www.lavanguardia.com/cultura/20261205/11701779/un-dia-mayor-salon-europa-manga-barcelona.html"
+},
+{
+"d": "2026-12-05T16:36:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La cara más salvaje, espontánea y dolorosa de Bob Dylan (y también genial)",
+"u": "https://www.elconfidencial.com/cultura/2026-12-05/bob-dylan-rolling-thunder-revue-1976-1hms_4475487/"
+},
+{
+"d": "2026-12-05T16:30:03Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "« Filmer après Assad », sur Arte : la renaissance du cinéma syrien",
+"u": "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html"
+},
+{
+"d": "2026-12-05T16:12:39Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Club Kid: Un muy cálido paseo por la paternidad, la 'hijidad' y otros accidentes de las drogas euforizantes (****)",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/03/6b116b17fdddffbd748b4579.html"
+},
+{
+"d": "2026-12-05T16:06:07Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Bill Gates’s African Miracle That Wasn’t",
+"u": "https://jacobin.com/2026/12/philanthropy-tech-gates-africa-farming-hunger"
+},
+{
+"d": "2026-12-05T16:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Les meilleurs livres pour les tout-petits et les ados, selon les romanciers qui ont des enfants",
+"u": "https://www.lefigaro.fr/livres/les-meilleurs-livres-pour-les-tout-petits-et-les-ados-selon-les-romanciers-qui-ont-des-enfants-20261205"
+},
+{
+"d": "2026-12-05T15:58:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+"u": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale"
+},
+{
+"d": "2026-12-05T15:47:47Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Presencia, un sello discográfico para dar luz al 'catolipop': «Esto no es una moda, nace de comunidades que rezan juntas»",
+"u": "https://www.abc.es/cultura/musica/presencia-sello-discografico-dar-luz-catolipop-moda-20261130012452-nt.html"
+},
+{
+"d": "2026-12-05T15:34:48Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kolumne Geschmackssache: Ein Glückskind der Vorsehung",
+"u": "https://www.faz.net/aktuell/feuilleton/kolumnen/eines-der-besten-restaurants-der-welt-waldhotel-sonnora-in-der-eifel-accg-201251382.html"
+},
+{
+"d": "2026-12-05T14:16:31Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Dans la tête de l’économiste de la révolution Milei",
+"u": "https://legrandcontinent.eu/fr/2026/12/05/dans-la-tete-de-leconomiste-de-la-revolution-milei/"
+},
+{
+"d": "2026-12-05T13:00:19Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Les 40 meilleurs livres de 2026 sélectionnés par le « Monde des livres »",
+"u": "https://www.lemonde.fr/livres/article/2026/12/05/les-40-meilleurs-livres-de-2026-selectionnes-par-le-monde-des-livres_6818560_3260.html"
+},
+{
+"d": "2026-12-05T12:00:40Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+"u": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+},
+{
+"d": "2026-12-05T11:52:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Zum Tod von Ralph Siegel: Der vom ESC Besessene",
+"u": "https://taz.de/Zum-Tod-von-Ralph-Siegel/!6236408/"
+},
+{
+"d": "2026-12-05T11:30:52Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Lit Hub Weekly: November 30 – December 4, 2026",
+"u": "https://lithub.com/lit-hub-weekly-november-30-december-4-2026/"
+},
+{
+"d": "2026-12-05T11:16:12Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "BILDSTRECKE - Vom Zeichner zum Unterhaltungsimperium: Walt Disneys Vermächtnis zum 125. Geburtstag",
+"u": "https://www.nzz.ch/fotografie/vom-zeichner-zum-unterhaltungsimperium-walt-disneys-vermaechtnis-zum-125-geburtstag-ld.10069858"
+},
+{
+"d": "2026-12-05T11:00:25Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "‘I thought it would be cool to give form to the idea of breaking news’: Rufai Ismaila’s best phone picture",
+"u": "https://www.theguardian.com/lifeandstyle/2026/dec/05/rufai-ismaila-best-phone-picture-nigeria-newspaper"
+},
 {
 "d": "2026-12-05T07:00:36Z",
 "s": "Seúl",
@@ -11,41 +233,6 @@ window.CALCO = {
 ],
 "h": "¡Chau, Pedro!",
 "u": "https://seul.ar/chau-pedro/"
-},
-{
-"d": "2026-12-05T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Michelangelo Pistoletto, el casi centenario que es también el artista del momento",
-"u": "https://elpais.com/babelia/2026-12-05/michelangelo-pistoletto-el-casi-centenario-que-es-tambien-el-artista-del-momento.html"
-}
-],
-"links": [
-{
-"d": "2026-12-05T07:21:48Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Fußball-Bundesliga: Emotionaler Ulreich: «Wer meine Geschichte kennt...»",
-"u": "https://www.zeit.de/news/2026-12/05/emotionaler-ulreich-wer-meine-geschichte-kennt"
-},
-{
-"d": "2026-12-05T07:00:20Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "The Guide #272: Inside Nan Goldin’s visceral, emotionally-charged new exhibition",
-"u": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition"
 },
 {
 "d": "2026-12-05T07:00:05Z",
@@ -59,28 +246,6 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/cronica-de-la-exposicion-de-paris/"
 },
 {
-"d": "2026-12-05T06:30:10Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html"
-},
-{
-"d": "2026-12-05T06:00:12Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Rencontre avec Adèle Van Reeth à l’occasion de son livre « Une heure à soi », réflexion sur le déni et la nécessité de s’en libérer – si possible",
-"u": "https://www.lemonde.fr/livres/article/2026/12/05/rencontre-avec-adele-van-reeth-a-l-occasion-de-son-livre-une-heure-a-soi-reflexion-sur-le-deni-et-la-necessite-de-s-en-liberer-si-possible_6818521_3260.html"
-},
-{
 "d": "2026-12-05T05:46:28Z",
 "s": "The Common Reader",
 "l": "en",
@@ -90,17 +255,6 @@ window.CALCO = {
 ],
 "h": "The exam for Auden’s famous syllabus was to memorise six cantos of Dante",
 "u": "https://www.commonreader.co.uk/p/the-exam-for-audens-famous-syllabus"
-},
-{
-"d": "2026-12-05T05:30:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs",
-"u": "https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/"
 },
 {
 "d": "2026-12-05T05:29:00Z",
@@ -114,37 +268,15 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/politics/2026/12/britains-new-progressives-are-coming-for-westminster"
 },
 {
-"d": "2026-12-05T05:00:00Z",
-"s": "La Vanguardia",
+"d": "2026-12-05T04:30:01Z",
+"s": "Babelia",
 "l": "es",
 "t": [
 "es",
-"arte"
-],
-"h": "Espinas, mística y rumba catalana",
-"u": "https://www.lavanguardia.com/cultura/20261205/11701402/espinas-mistica-rumba-catalana.html"
-},
-{
-"d": "2026-12-05T04:59:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
 "letras"
 ],
-"h": "Jensen Huang’s Testimony and the New Era of Espionage",
-"u": "https://www.newyorker.com/podcast/political-scene/jensen-huangs-testimony-and-the-new-era-of-espionage"
-},
-{
-"d": "2026-12-05T04:45:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La obra maestra del cine de aventuras que ganó siete Oscar y dura 228 minutos: se rodó en Almería y Sevilla y está en Movistar Plus+",
-"u": "https://www.elconfidencial.com/cultura/2026-12-05/obra-maestra-cine-aventuras-siete-oscar-228-minutos-movistar-plus-1qrt_4478231/"
+"h": "Michelangelo Pistoletto, el casi centenario que es también el artista del momento",
+"u": "https://elpais.com/babelia/2026-12-05/michelangelo-pistoletto-el-casi-centenario-que-es-tambien-el-artista-del-momento.html"
 },
 {
 "d": "2026-12-05T04:30:01Z",
@@ -200,17 +332,6 @@ window.CALCO = {
 ],
 "h": "Vicente Luis Mora, escritor: “Con la IA me he convertido en un lector paranoico”",
 "u": "https://elpais.com/cultura/2026-12-05/vicente-luis-mora-escritor-con-la-ia-me-he-convertido-en-un-lector-paranoico.html"
-},
-{
-"d": "2026-12-05T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Ein Tenor der Höhen und Tiefen: José Carreras zum 80. Geburtstag",
-"u": "https://www.nzz.ch/feuilleton/buehne/ein-tenor-der-hoehen-und-tiefen-jose-carreras-zum-80-geburtstag-ld.10083041"
 },
 {
 "d": "2026-12-05T04:25:00Z",
@@ -301,17 +422,6 @@ window.CALCO = {
 "u": "https://revistacrisis.com.ar/notas/la-tangente-dinosaurios-el-tiempo-profundo-del-planeta/"
 },
 {
-"d": "2026-12-05T00:25:04Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Por qué Hollywood se ríe ahora de los actores del método",
-"u": "https://www.abc.es/cultura/hollywood-rie-actores-metodo-20261204012504-nt.html"
-},
-{
 "d": "2026-12-05T00:23:45Z",
 "s": "Revista Crisis",
 "l": "es",
@@ -334,17 +444,6 @@ window.CALCO = {
 "u": "https://unherd.com/2026/12/in-defence-of-the-leather-jacket/?edition=us"
 },
 {
-"d": "2026-12-04T23:32:35Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-"u": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-},
-{
 "d": "2026-12-04T23:28:53Z",
 "s": "Artforum",
 "l": "en",
@@ -352,7 +451,7 @@ window.CALCO = {
 "eeuu",
 "arte"
 ],
-"h": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism",
+"h": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism [updated]",
 "u": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/"
 },
 {
@@ -411,17 +510,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/05/le-salon-international-du-livre-dalger/"
 },
 {
-"d": "2026-12-04T22:52:03Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-"u": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-},
-{
 "d": "2026-12-04T21:51:22Z",
 "s": "Artishock",
 "l": "es",
@@ -442,50 +530,6 @@ window.CALCO = {
 ],
 "h": "The 100 Best Recordings of 2026 (Part 2)",
 "u": "https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part-4ce"
-},
-{
-"d": "2026-12-04T20:33:20Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Anatomía de un instante",
-"u": "https://www.elmundo.es/cultura/2026/12/04/6b12f3adfdddff1b308b459a.html"
-},
-{
-"d": "2026-12-04T20:28:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Identitätssuche: Europa wird zum Zuschauer der Weltgeschichte",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/europa-als-weltgeschichtliche-provinz-auf-der-suche-nach-neuer-identitaet-201681795.html"
-},
-{
-"d": "2026-12-04T19:51:05Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Anti-Billionaire Rhetoric Isn’t Enough",
-"u": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy"
-},
-{
-"d": "2026-12-04T18:17:02Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Is the Substack slowdown in the room with us now?",
-"u": "https://embedded.substack.com/p/is-the-substack-slowdown-in-the-room"
 },
 {
 "d": "2026-12-04T18:12:00Z",
@@ -544,28 +588,6 @@ window.CALCO = {
 ],
 "h": "La conversación hace lectores",
 "u": "https://letraslibres.com/cultura/la-conversacion-hace-lectores/04/12/2026/"
-},
-{
-"d": "2026-12-04T17:43:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Buch über Aids: Nicht nur Freddy Mercury, Keith Haring und Michel Foucault",
-"u": "https://taz.de/Buch-ueber-Aids/!6234619/"
-},
-{
-"d": "2026-12-04T17:08:04Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Après dix ans dans la Silicon Valley, Sarah Tadlaoui raconte dans un roman saisissant comment l’IA dévore peu à peu la parole humaine",
-"u": "https://www.lefigaro.fr/livres/apres-dix-ans-dans-la-silicon-valley-sarah-tadlaoui-raconte-dans-un-roman-troublant-comment-l-ia-devore-peu-a-peu-la-parole-humaine-20261204"
 },
 {
 "d": "2026-12-04T17:00:00Z",
@@ -676,17 +698,6 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
 },
 {
-"d": "2026-12-04T11:30:03Z",
-"s": "Literary Hub",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Lit Hub Daily: December 4, 2026",
-"u": "https://lithub.com/lit-hub-daily-december-4-2026/"
-},
-{
 "d": "2026-12-04T11:00:00Z",
 "s": "Aeon",
 "l": "en",
@@ -793,94 +804,6 @@ window.CALCO = {
 ],
 "h": "EL ARTE ES SALUD",
 "u": "https://artishockrevista.com/2026/12/03/el-arte-es-salud/"
-},
-{
-"d": "2026-12-03T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Que cachent les bâches des Monuments historiques ?",
-"u": "https://aoc.media/opinion/2026/12/03/que-cachent-les-baches-des-monuments-historiques/"
-},
-{
-"d": "2026-12-03T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Peut-on juger le monarque républicain ?",
-"u": "https://aoc.media/analyse/2026/12/03/peut-on-juger-le-monarque-republicain/"
-},
-{
-"d": "2026-12-03T16:05:21Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Esperando a Godot",
-"u": "https://www.revistaotraparte.com/teatro/esperando-a-godot/?utm_source=rss&utm_medium=rss&utm_campaign=esperando-a-godot"
-},
-{
-"d": "2026-12-03T16:03:26Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Un beso, adiós",
-"u": "https://www.revistaotraparte.com/otras-literaturas/un-beso-adios/?utm_source=rss&utm_medium=rss&utm_campaign=un-beso-adios"
-},
-{
-"d": "2026-12-03T16:02:02Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Invierno en la sangre",
-"u": "https://www.revistaotraparte.com/otras-literaturas/invierno-en-la-sangre/?utm_source=rss&utm_medium=rss&utm_campaign=invierno-en-la-sangre"
-},
-{
-"d": "2026-12-03T15:32:32Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Why India is shifting on Ukraine",
-"u": "https://engelsbergideas.com/notebook/why-india-is-shifting-on-ukraine/"
-},
-{
-"d": "2026-12-03T14:52:21Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Haciendo nexos. ¿Quién escribirá los libros del futuro?",
-"u": "https://cultura.nexos.com.mx/haciendo-nexos-quien-escribira-los-libros-del-futuro/"
-},
-{
-"d": "2026-12-03T12:59:00Z",
-"s": "The Baffler",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Nontransparent Things",
-"u": "https://thebaffler.com/latest/nontransparent-things-behrndt?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed"
 }
 ]
 };
