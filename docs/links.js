@@ -1,40 +1,337 @@
 window.CALCO = {
-"updated": "2026-12-04T23:54:43Z",
+"updated": "2026-12-05T07:42:16Z",
 "tops": [
 {
-"d": "2026-12-04T23:00:33Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Alain, le philosophe comme instituteur",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/05/alain-le-philosophe-comme-instituteur/"
-},
-{
-"d": "2026-12-04T21:51:22Z",
-"s": "Artishock",
+"d": "2026-12-05T07:00:36Z",
+"s": "Seúl",
 "l": "es",
 "t": [
 "latam",
-"arte"
+"ideas"
 ],
-"h": "GEGO / EUGENIO ESPINOZA: COMPLICIDAD ESTÉTICA Y CATÁSTROFE MODERNA",
-"u": "https://artishockrevista.com/2026/12/04/gego-eugenio-espinoza/"
+"h": "¡Chau, Pedro!",
+"u": "https://seul.ar/chau-pedro/"
+},
+{
+"d": "2026-12-05T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Michelangelo Pistoletto, el casi centenario que es también el artista del momento",
+"u": "https://elpais.com/babelia/2026-12-05/michelangelo-pistoletto-el-casi-centenario-que-es-tambien-el-artista-del-momento.html"
 }
 ],
 "links": [
 {
-"d": "2026-12-04T23:41:15Z",
+"d": "2026-12-05T07:21:48Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Südamerika-Reise: Zweistellig: DFB-Team um Giulia Gwinn nimmt Peru auseinander",
-"u": "https://www.zeit.de/news/2026-12/05/zweistellig-dfb-team-um-giulia-gwinn-nimmt-peru-auseinander"
+"h": "Fußball-Bundesliga: Emotionaler Ulreich: «Wer meine Geschichte kennt...»",
+"u": "https://www.zeit.de/news/2026-12/05/emotionaler-ulreich-wer-meine-geschichte-kennt"
+},
+{
+"d": "2026-12-05T07:00:20Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "The Guide #272: Inside Nan Goldin’s visceral, emotionally-charged new exhibition",
+"u": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition"
+},
+{
+"d": "2026-12-05T07:00:05Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Crónica de la exposición de París: La Rue de París",
+"u": "https://www.jotdown.es/2026/12/cronica-de-la-exposicion-de-paris/"
+},
+{
+"d": "2026-12-05T06:30:10Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html"
+},
+{
+"d": "2026-12-05T06:00:12Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Rencontre avec Adèle Van Reeth à l’occasion de son livre « Une heure à soi », réflexion sur le déni et la nécessité de s’en libérer – si possible",
+"u": "https://www.lemonde.fr/livres/article/2026/12/05/rencontre-avec-adele-van-reeth-a-l-occasion-de-son-livre-une-heure-a-soi-reflexion-sur-le-deni-et-la-necessite-de-s-en-liberer-si-possible_6818521_3260.html"
+},
+{
+"d": "2026-12-05T05:46:28Z",
+"s": "The Common Reader",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "The exam for Auden’s famous syllabus was to memorise six cantos of Dante",
+"u": "https://www.commonreader.co.uk/p/the-exam-for-audens-famous-syllabus"
+},
+{
+"d": "2026-12-05T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs",
+"u": "https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/"
+},
+{
+"d": "2026-12-05T05:29:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Britain’s new progressives are coming for Westminster",
+"u": "https://www.newstatesman.com/politics/2026/12/britains-new-progressives-are-coming-for-westminster"
+},
+{
+"d": "2026-12-05T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Espinas, mística y rumba catalana",
+"u": "https://www.lavanguardia.com/cultura/20261205/11701402/espinas-mistica-rumba-catalana.html"
+},
+{
+"d": "2026-12-05T04:59:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Jensen Huang’s Testimony and the New Era of Espionage",
+"u": "https://www.newyorker.com/podcast/political-scene/jensen-huangs-testimony-and-the-new-era-of-espionage"
+},
+{
+"d": "2026-12-05T04:45:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La obra maestra del cine de aventuras que ganó siete Oscar y dura 228 minutos: se rodó en Almería y Sevilla y está en Movistar Plus+",
+"u": "https://www.elconfidencial.com/cultura/2026-12-05/obra-maestra-cine-aventuras-siete-oscar-228-minutos-movistar-plus-1qrt_4478231/"
+},
+{
+"d": "2026-12-05T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El mal no solo es asunto de cuentos",
+"u": "https://elpais.com/babelia/2026-12-05/el-mal-no-solo-es-asunto-de-cuentos.html"
+},
+{
+"d": "2026-12-05T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Torrente ya es presidente, o la sátira política como radiografía de la realidad",
+"u": "https://elpais.com/babelia/2026-12-05/torrente-ya-es-presidente-o-la-satira-politica-como-radiografia-de-la-realidad.html"
+},
+{
+"d": "2026-12-05T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El abecedario de Álex Grijelmo: “Con el prestigio de la palabra van el prestigio de las ideas y la capacidad de convencer”",
+"u": "https://elpais.com/babelia/2026-12-05/el-abecedario-de-alex-grijelmo-con-el-prestigio-de-la-palabra-va-el-prestigio-de-las-ideas-y-la-capacidad-de-convencer.html"
+},
+{
+"d": "2026-12-05T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los ocho libros de la semana: el saqueo del saber humano, historias olfativas y los antihéroes de la trinchera sanitaria",
+"u": "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html"
+},
+{
+"d": "2026-12-05T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Vicente Luis Mora, escritor: “Con la IA me he convertido en un lector paranoico”",
+"u": "https://elpais.com/cultura/2026-12-05/vicente-luis-mora-escritor-con-la-ia-me-he-convertido-en-un-lector-paranoico.html"
+},
+{
+"d": "2026-12-05T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Ein Tenor der Höhen und Tiefen: José Carreras zum 80. Geburtstag",
+"u": "https://www.nzz.ch/feuilleton/buehne/ein-tenor-der-hoehen-und-tiefen-jose-carreras-zum-80-geburtstag-ld.10083041"
+},
+{
+"d": "2026-12-05T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "De ángeles que no mueren y de repúblicas platónicas y orwellianas",
+"u": "https://theobjective.com/cultura/2026-12-05/angeles-no-mueren-republicas-platonicas-orwellianas/"
+},
+{
+"d": "2026-12-05T04:00:59Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Zenda recomienda: Muerte a crédito, de Louis-Ferdinand Céline",
+"u": "https://www.zendalibros.com/zenda-recomienda-muerte-a-credito-de-louis-ferdinand-celine/"
+},
+{
+"d": "2026-12-05T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Matisse: opere tappeti e manufatti",
+"u": "https://www.doppiozero.com/matisse-opere-tappeti-e-manufatti"
+},
+{
+"d": "2026-12-05T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Otello, l'arte nuova di Verdi",
+"u": "https://www.doppiozero.com/otello-larte-nuova-di-verdi"
+},
+{
+"d": "2026-12-05T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Yiyun Li e il linguaggio quasi postumo",
+"u": "https://www.doppiozero.com/yiyun-li-e-il-linguaggio-quasi-postumo"
+},
+{
+"d": "2026-12-05T00:55:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La esperada serie de Harry Potter y otros estrenos destacados de diciembre",
+"u": "https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20261205/esperada-serie-harry-potter-estrenos-destacados-diciembre/1003744484525_12.html"
+},
+{
+"d": "2026-12-05T00:40:15Z",
+"s": "Revista Crisis",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "crisis internacional | ni vertical ni horizontal: entrevista a rodrigo nunes",
+"u": "https://revistacrisis.com.ar/notas/crisis-internacional-ni-vertical-ni-horizontal-entrevista-a-rodrigo-nunes/"
+},
+{
+"d": "2026-12-05T00:38:03Z",
+"s": "Revista Crisis",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "la tangente | dinosaurios: el tiempo profundo del planeta",
+"u": "https://revistacrisis.com.ar/notas/la-tangente-dinosaurios-el-tiempo-profundo-del-planeta/"
+},
+{
+"d": "2026-12-05T00:25:04Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Por qué Hollywood se ríe ahora de los actores del método",
+"u": "https://www.abc.es/cultura/hollywood-rie-actores-metodo-20261204012504-nt.html"
+},
+{
+"d": "2026-12-05T00:23:45Z",
+"s": "Revista Crisis",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "crisis en el aire #272 | el caso priscila romero y la ultraderecha usa un FAL contra los trabajadores",
+"u": "https://revistacrisis.com.ar/notas/crisis-en-el-aire-272-el-caso-priscila-romero-y-la-ultraderecha-usa-un-fal-contra-los-trabajadores/"
+},
+{
+"d": "2026-12-05T00:04:27Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "In defense of the leather jacket",
+"u": "https://unherd.com/2026/12/in-defence-of-the-leather-jacket/?edition=us"
 },
 {
 "d": "2026-12-04T23:32:35Z",
@@ -59,28 +356,6 @@ window.CALCO = {
 "u": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/"
 },
 {
-"d": "2026-12-04T23:12:55Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "150 tuiteos sobre literatura (219): Las aventuras del capitán Alatriste (III)",
-"u": "https://www.zendalibros.com/tuiteos-sobre-literatura-219-las-aventuras-del-capitan-alatriste-iii/"
-},
-{
-"d": "2026-12-04T23:11:27Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Literatura de hospital",
-"u": "https://www.lavanguardia.com/cultura/20261205/11701539/literatura-hospital.html"
-},
-{
 "d": "2026-12-04T23:06:54Z",
 "s": "il manifesto",
 "l": "it",
@@ -103,6 +378,17 @@ window.CALCO = {
 "u": "https://www.lamarea.com/2026/12/05/lituania-otan/"
 },
 {
+"d": "2026-12-04T23:00:33Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Alain, le philosophe comme instituteur",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/05/alain-le-philosophe-comme-instituteur/"
+},
+{
 "d": "2026-12-04T23:00:29Z",
 "s": "En attendant Nadeau",
 "l": "fr",
@@ -112,17 +398,6 @@ window.CALCO = {
 ],
 "h": "Sartre au lycée",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/05/sartre-au-lycee/"
-},
-{
-"d": "2026-12-04T23:00:09Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Ethereal figures: the photography of Lilli Waters – in pictures",
-"u": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures"
 },
 {
 "d": "2026-12-04T23:00:00Z",
@@ -147,26 +422,15 @@ window.CALCO = {
 "u": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
 },
 {
-"d": "2026-12-04T22:33:45Z",
-"s": "ABC Cultura",
+"d": "2026-12-04T21:51:22Z",
+"s": "Artishock",
 "l": "es",
 "t": [
-"es",
-"letras"
-],
-"h": "Francisco de Vitoria: un fraile del siglo XVI frente a los pecados del siglo XXI",
-"u": "https://www.abc.es/cultura/cultural/francisco-vitoria-fraile-siglo-xvi-frente-pecados-20261204111231-nt.html"
-},
-{
-"d": "2026-12-04T22:30:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
+"latam",
 "arte"
 ],
-"h": "Fue la segunda película más taquillera de 1980, y puedes verla en Movistar Plus+: \"Tiene algunas de las mejores escenas de la historia del cine\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-04/movistarplus-segunda-pelicula-mas-taquillera-1980-1qrt_4380989/"
+"h": "GEGO / EUGENIO ESPINOZA: COMPLICIDAD ESTÉTICA Y CATÁSTROFE MODERNA",
+"u": "https://artishockrevista.com/2026/12/04/gego-eugenio-espinoza/"
 },
 {
 "d": "2026-12-04T21:33:02Z",
@@ -202,17 +466,6 @@ window.CALCO = {
 "u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/europa-als-weltgeschichtliche-provinz-auf-der-suche-nach-neuer-identitaet-201681795.html"
 },
 {
-"d": "2026-12-04T20:16:37Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Nidal Hasan wird erschossen: Es ist die erste Hinrichtung durch die amerikanische Armee seit mehr als sechs Jahrzehnten",
-"u": "https://www.nzz.ch/feuilleton/die-mehrheit-der-staaten-hat-die-todesstrafe-abgeschafft-eine-minderheit-wendet-sie-noch-an-mit-wachsender-haerte-ld.10079014"
-},
-{
 "d": "2026-12-04T19:51:05Z",
 "s": "Jacobin",
 "l": "en",
@@ -224,15 +477,15 @@ window.CALCO = {
 "u": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy"
 },
 {
-"d": "2026-12-04T19:08:56Z",
-"s": "The New Yorker",
+"d": "2026-12-04T18:17:02Z",
+"s": "Embedded",
 "l": "en",
 "t": [
 "eeuu",
-"letras"
+"tech"
 ],
-"h": "“Behemoth!” Plays the World’s Smallest Cello",
-"u": "https://www.newyorker.com/culture/the-front-row/behemoth-plays-the-worlds-smallest-cello"
+"h": "Is the Substack slowdown in the room with us now?",
+"u": "https://embedded.substack.com/p/is-the-substack-slowdown-in-the-room"
 },
 {
 "d": "2026-12-04T18:12:00Z",
@@ -244,17 +497,6 @@ window.CALCO = {
 ],
 "h": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
 "u": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
-},
-{
-"d": "2026-12-04T18:00:15Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "La chronique « poches » de François Angelier : Jean de Saint-Cheron, Pierre Déléage et Victor Hugo",
-"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/04/la-chronique-poches-de-francois-angelier-jean-de-saint-cheron-pierre-deleage-et-victor-hugo_6818292_5473203.html"
 },
 {
 "d": "2026-12-04T18:00:00Z",
@@ -315,39 +557,6 @@ window.CALCO = {
 "u": "https://taz.de/Buch-ueber-Aids/!6234619/"
 },
 {
-"d": "2026-12-04T17:40:02Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
-"u": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html"
-},
-{
-"d": "2026-12-04T17:11:49Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "À partir d’un faux grossier, Moscou accuse la France et le Royaume-Uni de vouloir prolonger la guerre en Ukraine",
-"u": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/"
-},
-{
-"d": "2026-12-04T17:11:30Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La hora de los monstruos: conocer la verdad no garantiza que se haga justicia",
-"u": "https://www.jotdown.es/2026/12/la-hora-de-los-monstruos-conocer-la-verdad-no-garantiza-que-se-haga-justicia/"
-},
-{
 "d": "2026-12-04T17:08:04Z",
 "s": "Le Figaro",
 "l": "fr",
@@ -357,17 +566,6 @@ window.CALCO = {
 ],
 "h": "Après dix ans dans la Silicon Valley, Sarah Tadlaoui raconte dans un roman saisissant comment l’IA dévore peu à peu la parole humaine",
 "u": "https://www.lefigaro.fr/livres/apres-dix-ans-dans-la-silicon-valley-sarah-tadlaoui-raconte-dans-un-roman-troublant-comment-l-ia-devore-peu-a-peu-la-parole-humaine-20261204"
-},
-{
-"d": "2026-12-04T17:08:03Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "¿Es este el mausoleo de Alejandro Magno? 20 años de excavaciones en Egipto desvelan la tumba del rey",
-"u": "https://www.elespanol.com/el-cultural/historia/arqueologia/20261204/mausoleo-alejandro-magno-anos-excavaciones-egipto-desvelan-tumba-rey-macedonio/1003744484593_0.html"
 },
 {
 "d": "2026-12-04T17:00:00Z",
@@ -478,83 +676,6 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
 },
 {
-"d": "2026-12-04T13:07:47Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los estrenos de teatro y danza de la semana: una moral sin reglas, Rodoreda en tiempos de IA, la lucha de las agricultoras y el testimonio escénico de una era",
-"u": "https://elpais.com/babelia/2026-12-04/los-estrenos-de-teatro-y-danza-de-la-semana-una-moral-sin-reglas-rodoreda-en-tiempos-de-ia-la-lucha-de-las-agricultoras-y-el-testimonio-escenico-de-una-era.html"
-},
-{
-"d": "2026-12-04T13:06:23Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘La forma humana’: la moral también es un invento",
-"u": "https://elpais.com/babelia/2026-12-04/la-forma-humana-la-moral-tambien-es-un-invento.html"
-},
-{
-"d": "2026-12-04T13:05:43Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘L’hostal de les tres Camèlies’: Mercè Rodoreda con luces de neón",
-"u": "https://elpais.com/babelia/2026-12-04/lhostal-de-les-tres-camelies-merce-rodoreda-con-luces-de-neon.html"
-},
-{
-"d": "2026-12-04T13:05:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Yo nací en un surco de judías’: Pepi, Luci, Bum y la Política Agrícola Común",
-"u": "https://elpais.com/babelia/2026-12-04/yo-naci-en-un-surco-de-judias-pepi-luci-bum-y-la-politica-agricola-comun.html"
-},
-{
-"d": "2026-12-04T13:04:11Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Led Silhouette o la danza como testimonio político y social",
-"u": "https://elpais.com/babelia/2026-12-04/led-silhouette-o-la-danza-como-testimonio-politico-y-social.html"
-},
-{
-"d": "2026-12-04T12:20:23Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "‘Vengadores: Doomsday’ contra ‘Dune: parte 3’ y otros esperados estrenos de cine en diciembre",
-"u": "https://elpais.com/cultura/cine/2026-12-04/vengadores-doomsday-contra-dune-parte-3-y-otros-esperados-estrenos-de-cine-en-diciembre.html"
-},
-{
-"d": "2026-12-04T11:38:35Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Hospital-to-home needs more than a slogan",
-"u": "https://www.newstatesman.com/sponsored/healthcare-sponsored/2026/12/hospital-to-home-needs-more-than-a-slogan"
-},
-{
 "d": "2026-12-04T11:30:03Z",
 "s": "Literary Hub",
 "l": "en",
@@ -650,72 +771,6 @@ window.CALCO = {
 ],
 "h": "Alda Merini : Reine parmi les ombres (Vide d’amour)",
 "u": "https://diacritik.com/2026/12/04/alda-merini-reine-parmi-les-ombres-vide-damour/"
-},
-{
-"d": "2026-12-04T05:37:27Z",
-"s": "The Common Reader",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Paradise Lost, Bk. I, 1-65",
-"u": "https://www.commonreader.co.uk/p/paradise-lost-bk-i-1-65"
-},
-{
-"d": "2026-12-04T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Unamuno, escritor español: «Las personas felices son aquellas que ayudan a los demás siguiendo esta regla: no des a nadie lo que te pida, sino lo que creas que necesita, aunque nunca te lo vaya a agradecer»",
-"u": "https://theobjective.com/lifestyle/2026-12-04/unamuno-escritor-espanol-las-personas-felices-son-aquellas-que-ayudan-a-los-demas-siguiendo-esta-regla-no-des-a-nadie-lo-que-te-pida-sino-lo-que-creas-que-necesita-aunque-nunca-te-lo-vaya-a/"
-},
-{
-"d": "2026-12-04T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "L’Ipotesi di Riemann, l'IA e i matematici",
-"u": "https://www.doppiozero.com/lipotesi-di-riemann-lia-e-i-matematici"
-},
-{
-"d": "2026-12-04T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Diego Pleuteri: la nuova drammaturgia",
-"u": "https://www.doppiozero.com/diego-pleuteri-la-nuova-drammaturgia"
-},
-{
-"d": "2026-12-04T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Guido Morselli: un saggista che voleva scrivere romanzi",
-"u": "https://www.doppiozero.com/guido-morselli-un-saggista-che-voleva-scrivere-romanzi"
-},
-{
-"d": "2026-12-04T00:04:43Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Spare me the pedo pity party",
-"u": "https://unherd.com/2026/12/spare-me-the-huw-edwards-pity-party/?edition=us"
 },
 {
 "d": "2026-12-04T00:00:00Z",
@@ -826,38 +881,6 @@ window.CALCO = {
 ],
 "h": "Nontransparent Things",
 "u": "https://thebaffler.com/latest/nontransparent-things-behrndt?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed"
-},
-{
-"d": "2026-12-03T09:00:00Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Un programa hecho en las calles",
-"u": "https://www.revistaanfibia.com/un-programa-hecho-en-las-calles/"
-},
-{
-"d": "2026-12-03T06:00:55Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Femmes… (Sarah Kofman, Jean-Luc Douin, Anne-Simone & Pierre-Jean Dufief)",
-"u": "https://diacritik.com/2026/12/03/femmes-sarah-kofman-jean-luc-douin-anne-simone-pierre-jean-dufief/"
-},
-{
-"d": "2026-12-03T00:00:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Riding the Tiger",
-"u": "https://www.equator.org/articles/spain-elections-vox-riding-the-tiger"
 }
 ]
 };
