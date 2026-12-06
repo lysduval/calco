@@ -1,85 +1,282 @@
 window.CALCO = {
-"updated": "2026-12-06T13:27:16Z",
+"updated": "2026-12-06T21:51:33Z",
 "tops": [
 {
-"d": "2026-12-06T08:54:05Z",
-"s": "Letras Libres",
+"d": "2026-12-06T18:00:00Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
-"es",
 "latam",
 "ideas"
 ],
-"h": "Elecciones en España: menos Hemingway y más Orwell",
-"u": "https://letraslibres.com/politica/elecciones-en-espana-menos-hemingway-y-mas-orwell/06/12/2026/"
+"h": "La vida breve de las mujeres trans en Honduras",
+"u": "https://www.revistaanfibia.com/la-vida-breve-de-las-mujeres-trans-en-honduras/"
 },
 {
-"d": "2026-12-06T07:00:46Z",
-"s": "Seúl",
-"l": "es",
+"d": "2026-12-06T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"latam",
+"europa",
 "ideas"
 ],
-"h": "No se acaba la rabia",
-"u": "https://seul.ar/espana-elecciones-2026/"
+"h": "Les Antigone(s) face à Macron (Créon) : santé mentale et politique",
+"u": "https://aoc.media/opinion/2026/12/06/les-antigones-face-a-macron-creon-sante-mentale-et-politique/"
 }
 ],
 "links": [
 {
-"d": "2026-12-06T13:25:04Z",
+"d": "2026-12-06T21:48:06Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Parteien: CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt",
-"u": "https://www.zeit.de/news/2026-12/06/cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt"
+"h": "Iran-Krieg: USA: Kampfjet-Absturz durch eigene Streitkräfte verursacht",
+"u": "https://www.zeit.de/news/2026-12/06/usa-kampfjet-absturz-durch-eigene-streitkraeften-verursacht"
 },
 {
-"d": "2026-12-06T13:21:40Z",
+"d": "2026-12-06T21:37:09Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Do we really need a film about Peter Mandelson?",
+"u": "https://www.newstatesman.com/podcasts/2026/12/do-we-really-need-a-film-about-peter-mandelson-2"
+},
+{
+"d": "2026-12-06T21:30:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Jorge Sanz, actor, 57 años: \"Cuando era niño, trabajaba solamente si los estudios iban bien y no me volvía demasiado estúpido\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-06/jorge-sanz-actor-nino-trabajo-estudios-1qrt_4478934/"
+},
+{
+"d": "2026-12-06T20:36:20Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Club Kid es una y muchas",
+"u": "https://www.elmundo.es/cultura/2026/12/06/6b154b1ee4d4d83a4f8b4570.html"
+},
+{
+"d": "2026-12-06T20:00:00Z",
 "s": "Le Figaro",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "Les meilleurs livres pour les tout-petits et les ados, selon les romanciers qui ont des enfants",
-"u": "https://www.lefigaro.fr/livres/les-meilleurs-livres-pour-les-tout-petits-et-les-ados-selon-les-romanciers-qui-ont-des-enfants-20261205"
+"h": "Abusé à 13 ans, Adrien Borne a fait des mots ses armes",
+"u": "https://www.lefigaro.fr/livres/abuse-a-13-ans-adrien-borne-a-fait-des-mots-ses-armes-20261206"
 },
 {
-"d": "2026-12-06T13:04:00Z",
-"s": "taz",
-"l": "de",
+"d": "2026-12-06T19:57:08Z",
+"s": "La Vanguardia",
+"l": "es",
 "t": [
-"europa",
+"es",
 "arte"
 ],
-"h": "„Inter Alia“ am Berliner Ensemble: Zum Zerreißen einfühlsam",
-"u": "https://taz.de/Inter-Alia-am-Berliner-Ensemble/!6236445/"
+"h": "La FIL bate el récord de Barcelona con más de un millón de visitantes",
+"u": "https://www.lavanguardia.com/cultura/20261206/11702281/fil-guadalajara-asistentes-millon.html"
 },
 {
-"d": "2026-12-06T13:01:44Z",
-"s": "Le Monde",
-"l": "fr",
+"d": "2026-12-06T19:56:15Z",
+"s": "Nexos",
+"l": "es",
 "t": [
-"europa",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "Aux Transmusicales de Rennes, les traditions bretonnes, basques et marocaines s’offrent une nouvelle jeunesse",
-"u": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html"
+"h": "En defensa del voto, del INE autónomo y de la democracia",
+"u": "https://www.nexos.com.mx/en-defensa-del-voto-del-ine-autonomo-y-de-la-democracia/"
 },
 {
-"d": "2026-12-06T13:00:00Z",
+"d": "2026-12-06T19:11:59Z",
 "s": "The Verge",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "There are too many yearly app recaps",
-"u": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
+"h": "Apple could build an App Store for AI agents",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+},
+{
+"d": "2026-12-06T19:07:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "100. Geburtstag von Joachim Fest: In ihm sperrte sich alles dagegen",
+"u": "https://taz.de/100-Geburtstag-von-Joachim-Fest/!6231887/"
+},
+{
+"d": "2026-12-06T19:00:05Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html"
+},
+{
+"d": "2026-12-06T17:52:15Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Le pape Léon XIV est plus apprécié en France qu’en Italie ou en Pologne",
+"u": "https://legrandcontinent.eu/fr/2026/12/06/le-pape-leon-xiv-est-plus-apprecie-en-france-quen-italie-ou-en-pologne/"
+},
+{
+"d": "2026-12-06T17:42:08Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "¿Ha aparecido la tumba de Alejandro Magno? Una arqueóloga griega asegura haberla encontrado",
+"u": "https://www.abc.es/cultura/aparecido-tumba-alejandro-magno-arqueologa-griega-asegura-20261206183156-nt.html"
+},
+{
+"d": "2026-12-06T17:30:44Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Raubkunstfall: Die fraglichen Jahre um 1940",
+"u": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/pariser-gericht-ordnet-rueckgabe-von-ns-raubkunst-an-erben-an-201729903.html"
+},
+{
+"d": "2026-12-06T17:29:12Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+"u": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+},
+{
+"d": "2026-12-06T17:27:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "La Monte Young Dies at 91",
+"u": "https://pitchfork.com/story/la-monte-young-dies-at-91/"
+},
+{
+"d": "2026-12-06T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Tracer une ligne droite et la suivre – La Monte Young (1935-2026)",
+"u": "https://aoc.media/critique/2026/12/06/tracer-une-ligne-droite-et-la-suivre-la-monte-young-1935-2026/"
+},
+{
+"d": "2026-12-06T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Douze milliards pour reconstruire l’éducation",
+"u": "https://aoc.media/analyse/2026/12/06/douze-milliards-pour-reconstruire-leducation/"
+},
+{
+"d": "2026-12-06T16:30:04Z",
+"s": "Harper's",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Playing the Long Game",
+"u": "/2026/12/general-interest-playing-the-long-game-kent-russell-enhanced-health-parenting/"
+},
+{
+"d": "2026-12-06T16:01:42Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "LA VACUNA FRANCESA",
+"u": "https://artishockrevista.com/2026/12/06/la-vacuna-francesa/"
+},
+{
+"d": "2026-12-06T16:00:10Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Retour sur « La Roue rouge », roman-fleuve d’Alexandre Soljenitsyne sur la révolution d’Octobre, alors qu’en paraît la version condensée par l’auteur",
+"u": "https://www.lemonde.fr/livres/article/2026/12/06/retour-sur-la-roue-rouge-roman-fleuve-d-alexandre-soljenitsyne-sur-la-revolution-d-octobre-alors-qu-en-parait-la-version-condensee-par-l-auteur_6818835_3260.html"
+},
+{
+"d": "2026-12-06T16:00:00Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Tom Gauld on poetic vision – cartoon",
+"u": "https://www.theguardian.com/books/picture/2026/dec/06/tom-gauld-on-poetic-vision-cartoon"
+},
+{
+"d": "2026-12-06T14:38:29Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Bligg im ausverkauften Hallenstadion: ein Abend für die versammelte Schweiz",
+"u": "https://www.nzz.ch/feuilleton/musik/bligg-im-ausverkauften-hallenstadion-ein-abend-fuer-die-versammelte-schweiz-ld.10083014"
+},
+{
+"d": "2026-12-06T14:00:00Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Israeli Settlers Aren’t a Break From the Zionist Project",
+"u": "https://jacobin.com/2026/12/palestine-west-bank-israeli-settlements-zionism"
 },
 {
 "d": "2026-12-06T12:32:39Z",
@@ -93,83 +290,6 @@ window.CALCO = {
 "u": "https://www.newyorker.com/news/the-political-scene/chuck-schumers-exit-strategy"
 },
 {
-"d": "2026-12-06T12:15:42Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-"u": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
-},
-{
-"d": "2026-12-06T12:00:12Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Entre dystopie et utopie, « Ce qui se joue », roman de Caroline Hinault, célèbre la littérature et la transmission",
-"u": "https://www.lemonde.fr/livres/article/2026/12/06/entre-dystopie-et-utopie-ce-qui-se-joue-roman-de-caroline-hinault-celebre-la-litterature-et-la-transmission_6818807_3260.html"
-},
-{
-"d": "2026-12-06T12:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La gauche ou le déclin",
-"u": "https://legrandcontinent.eu/fr/2026/12/06/la-gauche-ou-le-declin/"
-},
-{
-"d": "2026-12-06T12:00:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Stuttgarter „Tatort“: Ein Gläschen Sekt kann doch nicht schaden",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/einsamkeit-und-mord-stuttgarter-tatort-lucys-geburtstag-201744813.html"
-},
-{
-"d": "2026-12-06T11:40:33Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Bligg im ausverkauften Hallenstadion: ein Abend für die versammelte Schweiz",
-"u": "https://www.nzz.ch/feuilleton/musik/bligg-im-ausverkauften-hallenstadion-ein-abend-fuer-die-versammelte-schweiz-ld.10083014"
-},
-{
-"d": "2026-12-06T11:12:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Isabel Coixet, directora de cine: \"No volvería a trabajar con este actor por yonqui\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-06/isabel-coixet-entrevista-3cat-actor-yonqui-1qrt_4297635/"
-},
-{
-"d": "2026-12-06T11:04:56Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Piedad Bonett estrenará la residencia literaria Narrar Barcelona del Ayuntamiento",
-"u": "https://www.lavanguardia.com/cultura/20261206/11702149/piedad-bonett-estrenara-residencia-literaria-narrar-barcelona-ayuntamiento.html"
-},
-{
 "d": "2026-12-06T09:09:29Z",
 "s": "Jot Down",
 "l": "es",
@@ -181,15 +301,16 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/dios-no-sabe-simular-el-universo/"
 },
 {
-"d": "2026-12-06T09:00:50Z",
-"s": "The Guardian",
-"l": "en",
+"d": "2026-12-06T08:54:05Z",
+"s": "Letras Libres",
+"l": "es",
 "t": [
-"europa",
-"arte"
+"es",
+"latam",
+"ideas"
 ],
-"h": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-"u": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna"
+"h": "Elecciones en España: menos Hemingway y más Orwell",
+"u": "https://letraslibres.com/politica/elecciones-en-espana-menos-hemingway-y-mas-orwell/06/12/2026/"
 },
 {
 "d": "2026-12-06T08:40:49Z",
@@ -203,26 +324,15 @@ window.CALCO = {
 "u": "https://www.ilpost.it/2026/12/06/elf-on-the-shelf/"
 },
 {
-"d": "2026-12-06T08:36:22Z",
-"s": "ABC Cultura",
+"d": "2026-12-06T07:00:46Z",
+"s": "Seúl",
 "l": "es",
 "t": [
-"es",
-"letras"
+"latam",
+"ideas"
 ],
-"h": "Mi madre y mis libros",
-"u": "https://www.abc.es/cultura/madre-libros-20261206003256-nt.html"
-},
-{
-"d": "2026-12-06T07:38:03Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Desaparece una obra de Picasso de un museo en Brasil",
-"u": "https://www.elmundo.es/cultura/arte/2026/12/06/6b150c88e9cf4a926d8b4570.html"
+"h": "No se acaba la rabia",
+"u": "https://seul.ar/espana-elecciones-2026/"
 },
 {
 "d": "2026-12-06T07:00:39Z",
@@ -256,17 +366,6 @@ window.CALCO = {
 ],
 "h": "Enterarse de lo que duele. Sobre esculcar",
 "u": "https://cultura.nexos.com.mx/enterarse-de-lo-que-duele-sobre-esculcar/"
-},
-{
-"d": "2026-12-06T05:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "What Ann Widdecombe left behind",
-"u": "https://www.newstatesman.com/politics/uk-politics/2026/12/what-ann-widdecombe-left-behind"
 },
 {
 "d": "2026-12-06T04:45:01Z",
@@ -324,17 +423,6 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/historia/20261206/crac-anatomia-mayor-crisis-capitalismo-siglo-xx/1003744483925_0.html"
 },
 {
-"d": "2026-12-06T00:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "“He wore a different perfume now, a weak citrus scent overpowered by the vinegar of his sun-dried sweat”",
-"u": "https://granta.com/besties/"
-},
-{
 "d": "2026-12-05T23:03:57Z",
 "s": "il manifesto",
 "l": "it",
@@ -367,17 +455,6 @@ window.CALCO = {
 "u": "https://www.anothermag.com/fashion-beauty/17676/dior-pre-fall-2027-jonathan-anderson-dublin-show-ireland"
 },
 {
-"d": "2026-12-05T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Traversée de nuit",
-"u": "https://aoc.media/fiction/2026/12/05/traversee-de-nuit/"
-},
-{
 "d": "2026-12-05T16:57:16Z",
 "s": "Artishock",
 "l": "es",
@@ -387,17 +464,6 @@ window.CALCO = {
 ],
 "h": "GLOSARIO COMÚN PARA LAS PRÁCTICAS ARTÍSTICAS: NOMBRAR LO QUE HACEMOS",
 "u": "https://artishockrevista.com/2026/12/05/glosario-comun-para-las-practicas-artisticas/"
-},
-{
-"d": "2026-12-05T16:06:07Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Bill Gates’s African Miracle That Wasn’t",
-"u": "https://jacobin.com/2026/12/philanthropy-tech-gates-africa-farming-hunger"
 },
 {
 "d": "2026-12-05T11:30:52Z",
@@ -607,128 +673,6 @@ window.CALCO = {
 ],
 "h": "Combien de temps pour se remettre du Salon du livre à Alger ?",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/05/le-salon-international-du-livre-dalger/"
-},
-{
-"d": "2026-12-04T21:51:22Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "GEGO / EUGENIO ESPINOZA: COMPLICIDAD ESTÉTICA Y CATÁSTROFE MODERNA",
-"u": "https://artishockrevista.com/2026/12/04/gego-eugenio-espinoza/"
-},
-{
-"d": "2026-12-04T21:33:02Z",
-"s": "The Honest Broker",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "The 100 Best Recordings of 2026 (Part 2)",
-"u": "https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part-4ce"
-},
-{
-"d": "2026-12-04T18:00:00Z",
-"s": "Stratechery",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "2026.49: Agent Questions",
-"u": "https://stratechery.com/2026/agent-questions/"
-},
-{
-"d": "2026-12-04T17:54:56Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "El ruido y la furia",
-"u": "https://letraslibres.com/cultura/el-ruido-y-la-furia/04/12/2026/"
-},
-{
-"d": "2026-12-04T17:50:59Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "El daño",
-"u": "https://letraslibres.com/politica/el-dano/04/12/2026/"
-},
-{
-"d": "2026-12-04T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Céleste Richard Zimmermann : « Les conflits sociaux forment une trame intemporelle dans l’histoire »",
-"u": "https://aoc.media/entretien/2026/12/04/celeste-richard-zimmermann-les-conflits-sociaux-forment-une-trame-intemporelle-dans-lhistoire/"
-},
-{
-"d": "2026-12-04T16:50:41Z",
-"s": "Noema",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
-"u": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel"
-},
-{
-"d": "2026-12-04T16:13:44Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Nadie escuchó a Denisse",
-"u": "https://www.revistaanfibia.com/bullying-acoso-escolar-denisse-aguero/"
-},
-{
-"d": "2026-12-04T16:00:53Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
-"u": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/"
-},
-{
-"d": "2026-12-04T15:00:09Z",
-"s": "The Paris Review",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "You Monsters Named Hans: Our Favorite Passages from December Books",
-"u": "https://www.theparisreview.org/blog/2026/12/04/bookmarks-december-new-releases/"
-},
-{
-"d": "2026-12-04T14:02:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "7 documentaries to watch if you enjoyed You Can See Everything",
-"u": "https://www.dazeddigital.com/film-tv/article/71472/1/7-documentaries-to-watch-if-you-enjoyed-you-can-see-everything-nathan-fielder?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=7-documentaries-to-watch-if-you-enjoyed-you-can-see-everything"
 }
 ]
 };
