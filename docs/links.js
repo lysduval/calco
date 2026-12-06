@@ -1,73 +1,316 @@
 window.CALCO = {
-"updated": "2026-12-06T03:58:14Z",
+"updated": "2026-12-06T13:27:16Z",
 "tops": [
 {
-"d": "2026-12-05T20:43:23Z",
-"s": "Nexos",
+"d": "2026-12-06T08:54:05Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Elecciones en España: menos Hemingway y más Orwell",
+"u": "https://letraslibres.com/politica/elecciones-en-espana-menos-hemingway-y-mas-orwell/06/12/2026/"
+},
+{
+"d": "2026-12-06T07:00:46Z",
+"s": "Seúl",
 "l": "es",
 "t": [
 "latam",
-"arte"
-],
-"h": "A cien años del Fausto expresionista",
-"u": "https://cultura.nexos.com.mx/a-cien-anos-del-fausto-expresionista/"
-},
-{
-"d": "2026-12-05T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
 "ideas"
 ],
-"h": "Traversée de nuit",
-"u": "https://aoc.media/fiction/2026/12/05/traversee-de-nuit/"
+"h": "No se acaba la rabia",
+"u": "https://seul.ar/espana-elecciones-2026/"
 }
 ],
 "links": [
 {
-"d": "2026-12-06T03:54:43Z",
+"d": "2026-12-06T13:25:04Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Hinrichtung von Nidal Hasan: Donald Trump nennt Fort-Hood-Hinrichtung »Akt der Gerechtigkeit«",
-"u": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-usa-erschliessungskommando-donald-trump"
+"h": "Parteien: CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt",
+"u": "https://www.zeit.de/news/2026-12/06/cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt"
 },
 {
-"d": "2026-12-06T03:11:41Z",
-"s": "NZZ",
+"d": "2026-12-06T13:21:40Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Les meilleurs livres pour les tout-petits et les ados, selon les romanciers qui ont des enfants",
+"u": "https://www.lefigaro.fr/livres/les-meilleurs-livres-pour-les-tout-petits-et-les-ados-selon-les-romanciers-qui-ont-des-enfants-20261205"
+},
+{
+"d": "2026-12-06T13:04:00Z",
+"s": "taz",
 "l": "de",
 "t": [
 "europa",
-"ideas"
+"arte"
 ],
-"h": "Wetten, dass die bleiben? So verlief das Comeback der deutschen Kultsendung mit den Kaulitz-Zwillingen",
-"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/wetten-dass-die-bleiben-so-verlief-das-comeback-der-deutschen-kultsendung-mit-den-kaulitz-zwillingen-ld.10081024"
+"h": "„Inter Alia“ am Berliner Ensemble: Zum Zerreißen einfühlsam",
+"u": "https://taz.de/Inter-Alia-am-Berliner-Ensemble/!6236445/"
 },
 {
-"d": "2026-12-06T02:44:53Z",
+"d": "2026-12-06T13:01:44Z",
 "s": "Le Monde",
 "l": "fr",
 "t": [
 "europa",
 "arte"
 ],
-"h": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
-"u": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html"
+"h": "Aux Transmusicales de Rennes, les traditions bretonnes, basques et marocaines s’offrent une nouvelle jeunesse",
+"u": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html"
 },
 {
-"d": "2026-12-06T01:01:34Z",
+"d": "2026-12-06T13:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "There are too many yearly app recaps",
+"u": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
+},
+{
+"d": "2026-12-06T12:32:39Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Chuck Schumer’s Exit Strategy",
+"u": "https://www.newyorker.com/news/the-political-scene/chuck-schumers-exit-strategy"
+},
+{
+"d": "2026-12-06T12:15:42Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+"u": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+},
+{
+"d": "2026-12-06T12:00:12Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Entre dystopie et utopie, « Ce qui se joue », roman de Caroline Hinault, célèbre la littérature et la transmission",
+"u": "https://www.lemonde.fr/livres/article/2026/12/06/entre-dystopie-et-utopie-ce-qui-se-joue-roman-de-caroline-hinault-celebre-la-litterature-et-la-transmission_6818807_3260.html"
+},
+{
+"d": "2026-12-06T12:00:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La gauche ou le déclin",
+"u": "https://legrandcontinent.eu/fr/2026/12/06/la-gauche-ou-le-declin/"
+},
+{
+"d": "2026-12-06T12:00:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Stuttgarter „Tatort“: Ein Gläschen Sekt kann doch nicht schaden",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/einsamkeit-und-mord-stuttgarter-tatort-lucys-geburtstag-201744813.html"
+},
+{
+"d": "2026-12-06T11:40:33Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Bligg im ausverkauften Hallenstadion: ein Abend für die versammelte Schweiz",
+"u": "https://www.nzz.ch/feuilleton/musik/bligg-im-ausverkauften-hallenstadion-ein-abend-fuer-die-versammelte-schweiz-ld.10083014"
+},
+{
+"d": "2026-12-06T11:12:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Isabel Coixet, directora de cine: \"No volvería a trabajar con este actor por yonqui\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-06/isabel-coixet-entrevista-3cat-actor-yonqui-1qrt_4297635/"
+},
+{
+"d": "2026-12-06T11:04:56Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Piedad Bonett estrenará la residencia literaria Narrar Barcelona del Ayuntamiento",
+"u": "https://www.lavanguardia.com/cultura/20261206/11702149/piedad-bonett-estrenara-residencia-literaria-narrar-barcelona-ayuntamiento.html"
+},
+{
+"d": "2026-12-06T09:09:29Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Dios no sabe simular el Universo",
+"u": "https://www.jotdown.es/2026/12/dios-no-sabe-simular-el-universo/"
+},
+{
+"d": "2026-12-06T09:00:50Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+"u": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna"
+},
+{
+"d": "2026-12-06T08:40:49Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "L’ultima tradizione americana arrivata in Italia",
+"u": "https://www.ilpost.it/2026/12/06/elf-on-the-shelf/"
+},
+{
+"d": "2026-12-06T08:36:22Z",
 "s": "ABC Cultura",
 "l": "es",
 "t": [
 "es",
 "letras"
 ],
-"h": "Cómo mirar el Prado: sabios consejos para ver su colección con otros ojos",
-"u": "https://www.abc.es/cultura/arte/mirar-prado-hsdkfkjskjfhjkhshjfhjjksfkjh-20261206003356-nt.html"
+"h": "Mi madre y mis libros",
+"u": "https://www.abc.es/cultura/madre-libros-20261206003256-nt.html"
+},
+{
+"d": "2026-12-06T07:38:03Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Desaparece una obra de Picasso de un museo en Brasil",
+"u": "https://www.elmundo.es/cultura/arte/2026/12/06/6b150c88e9cf4a926d8b4570.html"
+},
+{
+"d": "2026-12-06T07:00:39Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Un Buffett para mi país",
+"u": "https://seul.ar/un-buffett-para-mi-pais/"
+},
+{
+"d": "2026-12-06T07:00:22Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "La tregua",
+"u": "https://seul.ar/la-tregua/"
+},
+{
+"d": "2026-12-06T06:01:14Z",
+"s": "Nexos",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "Enterarse de lo que duele. Sobre esculcar",
+"u": "https://cultura.nexos.com.mx/enterarse-de-lo-que-duele-sobre-esculcar/"
+},
+{
+"d": "2026-12-06T05:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "What Ann Widdecombe left behind",
+"u": "https://www.newstatesman.com/politics/uk-politics/2026/12/what-ann-widdecombe-left-behind"
+},
+{
+"d": "2026-12-06T04:45:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El ‘Watergate’ en ciernes de Donald Trump",
+"u": "https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html"
+},
+{
+"d": "2026-12-06T04:41:24Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
+"u": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/"
+},
+{
+"d": "2026-12-06T04:30:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Jesús Silva-Herzog: «El gobierno de Sheinbaum se inaugura sepultando un poder judicial independiente»",
+"u": "https://theobjective.com/videos/cultura/2026-12-06/jesus-silva-herzog-el-gobierno-de-sheinbaum-se-inaugura-sepultando-un-poder-judicial-independiente/"
+},
+{
+"d": "2026-12-06T04:00:57Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "5 poemas de Google Maps no responde, de María Rosal",
+"u": "https://www.zendalibros.com/5-poemas-de-google-maps-no-responde-de-maria-rosal/"
 },
 {
 "d": "2026-12-06T00:55:00Z",
@@ -82,17 +325,6 @@ window.CALCO = {
 },
 {
 "d": "2026-12-06T00:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Es una de las sagas de terror más divertidas del siglo XXI, y su secuela acaba de llegar a Disney+",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-06/secuela-disney-saga-terror-divertida-noche-bodas-1qrt_4383047/"
-},
-{
-"d": "2026-12-06T00:00:00Z",
 "s": "Clone",
 "l": "en",
 "t": [
@@ -101,28 +333,6 @@ window.CALCO = {
 ],
 "h": "“He wore a different perfume now, a weak citrus scent overpowered by the vinegar of his sun-dried sweat”",
 "u": "https://granta.com/besties/"
-},
-{
-"d": "2026-12-05T23:44:38Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Cien años de alta costura y nueve de panetone",
-"u": "https://www.lavanguardia.com/cultura/20261206/11702020/cien-anos-alta-costura-nueve-panetone.html"
-},
-{
-"d": "2026-12-05T23:11:07Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "6 de diciembre de 1936: El Duce se decide a intervenir",
-"u": "https://www.zendalibros.com/6-de-diciembre-de-1936-el-duce-se-decide-a-intervenir/"
 },
 {
 "d": "2026-12-05T23:03:57Z",
@@ -136,37 +346,15 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/laffondo-di-meloni-moltiplicheremo-i-centri-di-trattenimento-per-migranti"
 },
 {
-"d": "2026-12-05T22:46:47Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-},
-{
-"d": "2026-12-05T20:28:08Z",
-"s": "El Mundo",
+"d": "2026-12-05T20:43:23Z",
+"s": "Nexos",
 "l": "es",
 "t": [
-"es",
+"latam",
 "arte"
 ],
-"h": "Paolo: una buena serie sobre gente mediocre, obsesiones insanas y piscinas azules",
-"u": "https://www.elmundo.es/cultura/2026/12/05/6b12d6eb21efa05f2c8b457e.html"
-},
-{
-"d": "2026-12-05T20:24:32Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "US official: China tested a new kind of space weapon nobody else has",
-"u": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+"h": "A cien años del Fausto expresionista",
+"u": "https://cultura.nexos.com.mx/a-cien-anos-del-fausto-expresionista/"
 },
 {
 "d": "2026-12-05T20:10:00Z",
@@ -179,70 +367,15 @@ window.CALCO = {
 "u": "https://www.anothermag.com/fashion-beauty/17676/dior-pre-fall-2027-jonathan-anderson-dublin-show-ireland"
 },
 {
-"d": "2026-12-05T19:24:14Z",
-"s": "Le Grand Continent",
+"d": "2026-12-05T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "L’explosion de la coalition Macron est en cours",
-"u": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/"
-},
-{
-"d": "2026-12-05T19:16:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Sammelband über linken Zionismus: Die nationale jüdische Idee modernisieren",
-"u": "https://taz.de/Sammelband-ueber-linken-Zionismus/!6234853/"
-},
-{
-"d": "2026-12-05T19:00:34Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Beautiful, ugly, happy, sad: Takashi Murakami’s biggest exhibition ever opens in Sydney",
-"u": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/06/takashi-murakami-exhibition-agnsw-sydney-biggest-show-gallery"
-},
-{
-"d": "2026-12-05T18:00:14Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Reportage à la Fondation Jan Michalski, en Suisse, pour l’exposition Jean Potocki, auteur du mythique « Manuscrit trouvé à Saragosse »",
-"u": "https://www.lemonde.fr/livres/article/2026/12/05/reportage-a-la-fondation-jan-michalski-en-suisse-pour-l-exposition-jean-potocki-auteur-du-mythique-manuscrit-trouve-a-saragosse_6818584_3260.html"
-},
-{
-"d": "2026-12-05T17:30:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Stig Dagerman: Von der Kunst, Dichter zu werden",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/stig-dagermans-erzaehlungsband-unser-naechtlicher-badeort-201723686.html"
-},
-{
-"d": "2026-12-05T17:02:18Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "The Path to Power in Israel",
-"u": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
+"h": "Traversée de nuit",
+"u": "https://aoc.media/fiction/2026/12/05/traversee-de-nuit/"
 },
 {
 "d": "2026-12-05T16:57:16Z",
@@ -267,28 +400,6 @@ window.CALCO = {
 "u": "https://jacobin.com/2026/12/philanthropy-tech-gates-africa-farming-hunger"
 },
 {
-"d": "2026-12-05T16:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Les meilleurs livres pour les tout-petits et les ados, selon les romanciers qui ont des enfants",
-"u": "https://www.lefigaro.fr/livres/les-meilleurs-livres-pour-les-tout-petits-et-les-ados-selon-les-romanciers-qui-ont-des-enfants-20261205"
-},
-{
-"d": "2026-12-05T12:16:31Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "La storia della condanna che segnò la carriera di Billie Holiday",
-"u": "https://www.ilpost.it/2026/12/05/storia-condanna-billie-holiday/"
-},
-{
 "d": "2026-12-05T11:30:52Z",
 "s": "Literary Hub",
 "l": "en",
@@ -298,28 +409,6 @@ window.CALCO = {
 ],
 "h": "Lit Hub Weekly: November 30 – December 4, 2026",
 "u": "https://lithub.com/lit-hub-weekly-november-30-december-4-2026/"
-},
-{
-"d": "2026-12-05T07:00:36Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "¡Chau, Pedro!",
-"u": "https://seul.ar/chau-pedro/"
-},
-{
-"d": "2026-12-05T07:00:05Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Crónica de la exposición de París: La Rue de París",
-"u": "https://www.jotdown.es/2026/12/cronica-de-la-exposicion-de-paris/"
 },
 {
 "d": "2026-12-05T05:50:09Z",
@@ -364,17 +453,6 @@ window.CALCO = {
 ],
 "h": "The exam for Auden’s famous syllabus was to memorise six cantos of Dante",
 "u": "https://www.commonreader.co.uk/p/the-exam-for-audens-famous-syllabus"
-},
-{
-"d": "2026-12-05T05:29:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Britain’s new progressives are coming for Westminster",
-"u": "https://www.newstatesman.com/politics/2026/12/britains-new-progressives-are-coming-for-westminster"
 },
 {
 "d": "2026-12-05T04:30:01Z",
@@ -430,28 +508,6 @@ window.CALCO = {
 ],
 "h": "Los ocho libros de la semana: el saqueo del saber humano, historias olfativas y los antihéroes de la trinchera sanitaria",
 "u": "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html"
-},
-{
-"d": "2026-12-05T04:30:01Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Vicente Luis Mora, escritor: “Con la IA me he convertido en un lector paranoico”",
-"u": "https://elpais.com/cultura/2026-12-05/vicente-luis-mora-escritor-con-la-ia-me-he-convertido-en-un-lector-paranoico.html"
-},
-{
-"d": "2026-12-05T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "De ángeles que no mueren y de repúblicas platónicas y orwellianas",
-"u": "https://theobjective.com/cultura/2026-12-05/angeles-no-mueren-republicas-platonicas-orwellianas/"
 },
 {
 "d": "2026-12-05T02:10:00Z",
@@ -610,18 +666,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/politica/el-dano/04/12/2026/"
 },
 {
-"d": "2026-12-04T17:44:46Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "La conversación hace lectores",
-"u": "https://letraslibres.com/cultura/la-conversacion-hace-lectores/04/12/2026/"
-},
-{
 "d": "2026-12-04T17:00:00Z",
 "s": "AOC",
 "l": "fr",
@@ -642,17 +686,6 @@ window.CALCO = {
 ],
 "h": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
 "u": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel"
-},
-{
-"d": "2026-12-04T16:29:13Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Behind the Blog: You Can Hear Everything",
-"u": "https://www.404media.co/behind-the-blog-you-can-hear-everything/"
 },
 {
 "d": "2026-12-04T16:13:44Z",
@@ -696,103 +729,6 @@ window.CALCO = {
 ],
 "h": "7 documentaries to watch if you enjoyed You Can See Everything",
 "u": "https://www.dazeddigital.com/film-tv/article/71472/1/7-documentaries-to-watch-if-you-enjoyed-you-can-see-everything-nathan-fielder?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=7-documentaries-to-watch-if-you-enjoyed-you-can-see-everything"
-},
-{
-"d": "2026-12-04T13:10:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-"u": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-},
-{
-"d": "2026-12-04T11:00:00Z",
-"s": "Aeon",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "When I vanished",
-"u": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
-},
-{
-"d": "2026-12-04T11:00:00Z",
-"s": "Rest of World",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "If Character.AI is sold, who protects the private chats of its global users?",
-"u": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-04T10:00:46Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "El Trabuco peronista",
-"u": "https://seul.ar/el-trabuco-peronista/"
-},
-{
-"d": "2026-12-04T08:35:29Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Alexander Stubb’s vision for European security has its limits",
-"u": "https://engelsbergideas.com/notebook/alexander-stubbs-vision-for-european-security-has-its-limits/"
-},
-{
-"d": "2026-12-04T08:30:20Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Willem de Kooning’s refusal to stand still",
-"u": "https://engelsbergideas.com/reviews/willem-de-koonings-refusal-to-stand-still/"
-},
-{
-"d": "2026-12-04T06:01:29Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "¿Cómo debe crecer una ciudad?",
-"u": "https://www.nexos.com.mx/como-debe-crecer-una-ciudad/"
-},
-{
-"d": "2026-12-04T06:00:43Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Les Mains dans les poches : Christine Angot, La Nuit sur commande",
-"u": "https://diacritik.com/2026/12/04/les-mains-dans-les-poches-christine-angot-la-nuit-sur-commande/"
-},
-{
-"d": "2026-12-04T06:00:15Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Alda Merini : Reine parmi les ombres (Vide d’amour)",
-"u": "https://diacritik.com/2026/12/04/alda-merini-reine-parmi-les-ombres-vide-damour/"
 }
 ]
 };
