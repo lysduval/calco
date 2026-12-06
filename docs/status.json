@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 52,
-  "recientes": 14
+  "recientes": 13
  },
  {
   "n": "El Cultural",
@@ -117,7 +117,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 15
+  "recientes": 13
  },
  {
   "n": "La Marea",
@@ -148,8 +148,8 @@
   "u": "https://rss.elconfidencial.com/cultura/",
   "ok": true,
   "error": null,
-  "entradas": 4,
-  "recientes": 0
+  "entradas": 15,
+  "recientes": 15
  },
  {
   "n": "Seúl",
@@ -333,7 +333,7 @@
   "ok": true,
   "error": null,
   "entradas": 59,
-  "recientes": 14
+  "recientes": 15
  },
  {
   "n": "Die Zeit",
@@ -341,7 +341,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 14
+  "recientes": 15
  },
  {
   "n": "taz",
@@ -365,7 +365,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 6
+  "recientes": 3
  },
  {
   "n": "Il Foglio",
@@ -429,7 +429,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Eurozine",
@@ -461,7 +461,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 8
+  "recientes": 4
  },
  {
   "n": "The Critic",
@@ -716,8 +716,8 @@
   "u": "https://clone.fyi/rss.xml",
   "ok": true,
   "error": null,
-  "entradas": 12,
-  "recientes": 8
+  "entradas": 13,
+  "recientes": 9
  },
  {
   "n": "Ars Technica",

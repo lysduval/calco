@@ -1,5 +1,5 @@
 window.CALCO = {
-"updated": "2026-12-05T23:15:12Z",
+"updated": "2026-12-06T03:58:14Z",
 "tops": [
 {
 "d": "2026-12-05T20:43:23Z",
@@ -26,26 +26,92 @@ window.CALCO = {
 ],
 "links": [
 {
-"d": "2026-12-05T23:13:36Z",
+"d": "2026-12-06T03:54:43Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Parteitag der Grünen: Brantner und Banaszak als Grünenvorsitzende wiedergewählt",
-"u": "https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe"
+"h": "Hinrichtung von Nidal Hasan: Donald Trump nennt Fort-Hood-Hinrichtung »Akt der Gerechtigkeit«",
+"u": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-usa-erschliessungskommando-donald-trump"
 },
 {
-"d": "2026-12-05T23:12:42Z",
+"d": "2026-12-06T03:11:41Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Wetten, dass die bleiben? So verlief das Comeback der deutschen Kultsendung mit den Kaulitz-Zwillingen",
+"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/wetten-dass-die-bleiben-so-verlief-das-comeback-der-deutschen-kultsendung-mit-den-kaulitz-zwillingen-ld.10081024"
+},
+{
+"d": "2026-12-06T02:44:53Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+"u": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html"
+},
+{
+"d": "2026-12-06T01:01:34Z",
 "s": "ABC Cultura",
 "l": "es",
 "t": [
 "es",
 "letras"
 ],
-"h": "YouTube prohíbe que la música hecha con IA obtenga ingresos de los pagos por suscripción",
-"u": "https://www.abc.es/cultura/musica/youtube-prohibe-musica-hecha-ia-obtenga-ingresos-20261205122952-nt.html"
+"h": "Cómo mirar el Prado: sabios consejos para ver su colección con otros ojos",
+"u": "https://www.abc.es/cultura/arte/mirar-prado-hsdkfkjskjfhjkhshjfhjjksfkjh-20261206003356-nt.html"
+},
+{
+"d": "2026-12-06T00:55:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El crac de 1929: anatomía de la mayor crisis del capitalismo del siglo XX",
+"u": "https://www.elespanol.com/el-cultural/historia/20261206/crac-anatomia-mayor-crisis-capitalismo-siglo-xx/1003744483925_0.html"
+},
+{
+"d": "2026-12-06T00:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Es una de las sagas de terror más divertidas del siglo XXI, y su secuela acaba de llegar a Disney+",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-06/secuela-disney-saga-terror-divertida-noche-bodas-1qrt_4383047/"
+},
+{
+"d": "2026-12-06T00:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "“He wore a different perfume now, a weak citrus scent overpowered by the vinegar of his sun-dried sweat”",
+"u": "https://granta.com/besties/"
+},
+{
+"d": "2026-12-05T23:44:38Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Cien años de alta costura y nueve de panetone",
+"u": "https://www.lavanguardia.com/cultura/20261206/11702020/cien-anos-alta-costura-nueve-panetone.html"
 },
 {
 "d": "2026-12-05T23:11:07Z",
@@ -70,17 +136,6 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/laffondo-di-meloni-moltiplicheremo-i-centri-di-trattenimento-per-migranti"
 },
 {
-"d": "2026-12-05T23:00:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Barcelona: la tentación de una isla en el mar de la derecha",
-"u": "https://www.lavanguardia.com/cultura/20261206/11701291/barcelona-29-n-vox-pp-cultura-madrid-cocapitalidad.html"
-},
-{
 "d": "2026-12-05T22:46:47Z",
 "s": "The Verge",
 "l": "en",
@@ -90,17 +145,6 @@ window.CALCO = {
 ],
 "h": "Brooklyn art space faces backlash after hosting Palantir holiday party",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-},
-{
-"d": "2026-12-05T21:56:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Herb Sundays 205: Nirosta Steel",
-"u": "https://open.spotify.com/playlist/2Lk4RBvKKLrprxPXX4zgGk?si=2881713d41b3478d"
 },
 {
 "d": "2026-12-05T20:28:08Z",
@@ -133,17 +177,6 @@ window.CALCO = {
 ],
 "h": "How Jonathan Anderson Wove Ireland Into the Fabric of Dior",
 "u": "https://www.anothermag.com/fashion-beauty/17676/dior-pre-fall-2027-jonathan-anderson-dublin-show-ireland"
-},
-{
-"d": "2026-12-05T19:38:07Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Nidal Hasan wurde erschossen: Es ist die erste Hinrichtung durch die amerikanische Armee seit mehr als sechs Jahrzehnten",
-"u": "https://www.nzz.ch/feuilleton/die-mehrheit-der-staaten-hat-die-todesstrafe-abgeschafft-eine-minderheit-wendet-sie-noch-an-mit-wachsender-haerte-ld.10079014"
 },
 {
 "d": "2026-12-05T19:24:14Z",
@@ -221,17 +254,6 @@ window.CALCO = {
 ],
 "h": "GLOSARIO COMÚN PARA LAS PRÁCTICAS ARTÍSTICAS: NOMBRAR LO QUE HACEMOS",
 "u": "https://artishockrevista.com/2026/12/05/glosario-comun-para-las-practicas-artisticas/"
-},
-{
-"d": "2026-12-05T16:30:03Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "« Filmer après Assad », sur Arte : la renaissance du cinéma syrien",
-"u": "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html"
 },
 {
 "d": "2026-12-05T16:06:07Z",
@@ -463,17 +485,6 @@ window.CALCO = {
 ],
 "h": "Yiyun Li e il linguaggio quasi postumo",
 "u": "https://www.doppiozero.com/yiyun-li-e-il-linguaggio-quasi-postumo"
-},
-{
-"d": "2026-12-05T00:55:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La esperada serie de Harry Potter y otros estrenos destacados de diciembre",
-"u": "https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20261205/esperada-serie-harry-potter-estrenos-destacados-diciembre/1003744484525_12.html"
 },
 {
 "d": "2026-12-05T00:04:27Z",
@@ -782,17 +793,6 @@ window.CALCO = {
 ],
 "h": "Alda Merini : Reine parmi les ombres (Vide d’amour)",
 "u": "https://diacritik.com/2026/12/04/alda-merini-reine-parmi-les-ombres-vide-damour/"
-},
-{
-"d": "2026-12-04T00:00:00Z",
-"s": "Sidecar (New Left Review)",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "James Wham: “Asymptote”",
-"u": "https://newleftreview.org/sidecar/posts/asymptote"
 }
 ]
 };
