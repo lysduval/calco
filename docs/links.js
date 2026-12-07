@@ -1,40 +1,150 @@
 window.CALCO = {
-"updated": "2026-12-06T21:51:33Z",
+"updated": "2026-12-07T03:28:46Z",
 "tops": [
 {
-"d": "2026-12-06T18:00:00Z",
-"s": "Revista Anfibia",
-"l": "es",
+"d": "2026-12-07T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
 "t": [
-"latam",
-"ideas"
+"europa",
+"arte"
 ],
-"h": "La vida breve de las mujeres trans en Honduras",
-"u": "https://www.revistaanfibia.com/la-vida-breve-de-las-mujeres-trans-en-honduras/"
+"h": "Da Gengis Khan a Hitler quanto contano i capi",
+"u": "https://www.doppiozero.com/da-gengis-khan-hitler-quanto-contano-i-capi"
 },
 {
-"d": "2026-12-06T17:00:00Z",
-"s": "AOC",
+"d": "2026-12-06T23:00:59Z",
+"s": "En attendant Nadeau",
 "l": "fr",
 "t": [
 "europa",
-"ideas"
+"letras"
 ],
-"h": "Les Antigone(s) face à Macron (Créon) : santé mentale et politique",
-"u": "https://aoc.media/opinion/2026/12/06/les-antigones-face-a-macron-creon-sante-mentale-et-politique/"
+"h": "Une saison en enfer",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/07/une-saison-en-enfer/"
 }
 ],
 "links": [
 {
-"d": "2026-12-06T21:48:06Z",
+"d": "2026-12-07T03:17:21Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Iran-Krieg: USA: Kampfjet-Absturz durch eigene Streitkräfte verursacht",
-"u": "https://www.zeit.de/news/2026-12/06/usa-kampfjet-absturz-durch-eigene-streitkraeften-verursacht"
+"h": "Verschollenes Flugzeug: Rätsel um MH370: Neue Suche im Indischen Ozean gestartet",
+"u": "https://www.zeit.de/news/2026-12/07/raetsel-um-mh370-neue-suche-im-indischen-ozean-gestartet"
+},
+{
+"d": "2026-12-07T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Le lettere dipinte di Selma Selman",
+"u": "https://www.doppiozero.com/le-lettere-dipinte-di-selma-selman"
+},
+{
+"d": "2026-12-07T02:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Miguel Bernardeau, actor de La bola negra: \"Nuestra cultura es un sello de identidad, es un orgullo. Y gobierne quien gobierne, la cultura tiene que ser libre\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-07/miguel-bernardeau-bola-negra-cultura-identidad-1qrt_4478905/"
+},
+{
+"d": "2026-12-07T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Anan, un ponte tra l’Italia e il Benin",
+"u": "https://www.doppiozero.com/anan-un-ponte-tra-litalia-e-il-benin"
+},
+{
+"d": "2026-12-07T01:05:21Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+"u": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+},
+{
+"d": "2026-12-07T00:55:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Deborah Levy viaja al París de Gertrude Stein para desenterrar sus secretos",
+"u": "https://www.elespanol.com/el-cultural/letras/20261207/deborah-levy-viaja-paris-gertrude-stein-desenterrar-secretos/1003744483205_0.html"
+},
+{
+"d": "2026-12-07T00:22:21Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "The radical La Monte Young gave music a divine power, attuning us to the scale of the universe | Brian Coney",
+"u": "https://www.theguardian.com/music/2026/dec/07/la-monte-young-death-radical-artist-gave-music-a-divine-power"
+},
+{
+"d": "2026-12-07T00:21:45Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Cómo mirar el Prado: sabios consejos para ver su colección con otros ojos",
+"u": "https://www.abc.es/cultura/arte/mirar-prado-hsdkfkjskjfhjkhshjfhjjksfkjh-20261206003356-nt.html"
+},
+{
+"d": "2026-12-07T00:03:02Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Europe is sleepwalking into war with Russia",
+"u": "https://unherd.com/2026/12/europe-is-sleepwalking-into-war-with-russia/?edition=us"
+},
+{
+"d": "2026-12-06T23:11:23Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "7 de diciembre de 1936: El delegado de la Cruz Roja",
+"u": "https://www.zendalibros.com/7-de-diciembre-de-1936-el-delegado-de-la-cruz-roja/"
+},
+{
+"d": "2026-12-06T22:38:42Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Ya no se cuentan chistes",
+"u": "https://www.lavanguardia.com/cultura/20261206/11702445/cuentan-chistes.html"
 },
 {
 "d": "2026-12-06T21:37:09Z",
@@ -46,17 +156,6 @@ window.CALCO = {
 ],
 "h": "Do we really need a film about Peter Mandelson?",
 "u": "https://www.newstatesman.com/podcasts/2026/12/do-we-really-need-a-film-about-peter-mandelson-2"
-},
-{
-"d": "2026-12-06T21:30:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Jorge Sanz, actor, 57 años: \"Cuando era niño, trabajaba solamente si los estudios iban bien y no me volvía demasiado estúpido\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-06/jorge-sanz-actor-nino-trabajo-estudios-1qrt_4478934/"
 },
 {
 "d": "2026-12-06T20:36:20Z",
@@ -81,17 +180,6 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/abuse-a-13-ans-adrien-borne-a-fait-des-mots-ses-armes-20261206"
 },
 {
-"d": "2026-12-06T19:57:08Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La FIL bate el récord de Barcelona con más de un millón de visitantes",
-"u": "https://www.lavanguardia.com/cultura/20261206/11702281/fil-guadalajara-asistentes-millon.html"
-},
-{
 "d": "2026-12-06T19:56:15Z",
 "s": "Nexos",
 "l": "es",
@@ -101,17 +189,6 @@ window.CALCO = {
 ],
 "h": "En defensa del voto, del INE autónomo y de la democracia",
 "u": "https://www.nexos.com.mx/en-defensa-del-voto-del-ine-autonomo-y-de-la-democracia/"
-},
-{
-"d": "2026-12-06T19:11:59Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Apple could build an App Store for AI agents",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
 },
 {
 "d": "2026-12-06T19:07:00Z",
@@ -136,6 +213,17 @@ window.CALCO = {
 "u": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html"
 },
 {
+"d": "2026-12-06T18:00:00Z",
+"s": "Revista Anfibia",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "La vida breve de las mujeres trans en Honduras",
+"u": "https://www.revistaanfibia.com/la-vida-breve-de-las-mujeres-trans-en-honduras/"
+},
+{
 "d": "2026-12-06T17:52:15Z",
 "s": "Le Grand Continent",
 "l": "fr",
@@ -145,17 +233,6 @@ window.CALCO = {
 ],
 "h": "Le pape Léon XIV est plus apprécié en France qu’en Italie ou en Pologne",
 "u": "https://legrandcontinent.eu/fr/2026/12/06/le-pape-leon-xiv-est-plus-apprecie-en-france-quen-italie-ou-en-pologne/"
-},
-{
-"d": "2026-12-06T17:42:08Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "¿Ha aparecido la tumba de Alejandro Magno? Una arqueóloga griega asegura haberla encontrado",
-"u": "https://www.abc.es/cultura/aparecido-tumba-alejandro-magno-arqueologa-griega-asegura-20261206183156-nt.html"
 },
 {
 "d": "2026-12-06T17:30:44Z",
@@ -189,6 +266,17 @@ window.CALCO = {
 ],
 "h": "La Monte Young Dies at 91",
 "u": "https://pitchfork.com/story/la-monte-young-dies-at-91/"
+},
+{
+"d": "2026-12-06T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Les Antigone(s) face à Macron (Créon) : santé mentale et politique",
+"u": "https://aoc.media/opinion/2026/12/06/les-antigones-face-a-macron-creon-sante-mentale-et-politique/"
 },
 {
 "d": "2026-12-06T17:00:00Z",
@@ -244,17 +332,6 @@ window.CALCO = {
 ],
 "h": "Retour sur « La Roue rouge », roman-fleuve d’Alexandre Soljenitsyne sur la révolution d’Octobre, alors qu’en paraît la version condensée par l’auteur",
 "u": "https://www.lemonde.fr/livres/article/2026/12/06/retour-sur-la-roue-rouge-roman-fleuve-d-alexandre-soljenitsyne-sur-la-revolution-d-octobre-alors-qu-en-parait-la-version-condensee-par-l-auteur_6818835_3260.html"
-},
-{
-"d": "2026-12-06T16:00:00Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Tom Gauld on poetic vision – cartoon",
-"u": "https://www.theguardian.com/books/picture/2026/dec/06/tom-gauld-on-poetic-vision-cartoon"
 },
 {
 "d": "2026-12-06T14:38:29Z",
@@ -399,28 +476,6 @@ window.CALCO = {
 ],
 "h": "Jesús Silva-Herzog: «El gobierno de Sheinbaum se inaugura sepultando un poder judicial independiente»",
 "u": "https://theobjective.com/videos/cultura/2026-12-06/jesus-silva-herzog-el-gobierno-de-sheinbaum-se-inaugura-sepultando-un-poder-judicial-independiente/"
-},
-{
-"d": "2026-12-06T04:00:57Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "5 poemas de Google Maps no responde, de María Rosal",
-"u": "https://www.zendalibros.com/5-poemas-de-google-maps-no-responde-de-maria-rosal/"
-},
-{
-"d": "2026-12-06T00:55:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El crac de 1929: anatomía de la mayor crisis del capitalismo del siglo XX",
-"u": "https://www.elespanol.com/el-cultural/historia/20261206/crac-anatomia-mayor-crisis-capitalismo-siglo-xx/1003744483925_0.html"
 },
 {
 "d": "2026-12-05T23:03:57Z",
@@ -574,105 +629,6 @@ window.CALCO = {
 ],
 "h": "Los ocho libros de la semana: el saqueo del saber humano, historias olfativas y los antihéroes de la trinchera sanitaria",
 "u": "https://elpais.com/babelia/2026-12-05/los-ocho-libros-de-la-semana.html"
-},
-{
-"d": "2026-12-05T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Matisse: opere tappeti e manufatti",
-"u": "https://www.doppiozero.com/matisse-opere-tappeti-e-manufatti"
-},
-{
-"d": "2026-12-05T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Otello, l'arte nuova di Verdi",
-"u": "https://www.doppiozero.com/otello-larte-nuova-di-verdi"
-},
-{
-"d": "2026-12-05T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Yiyun Li e il linguaggio quasi postumo",
-"u": "https://www.doppiozero.com/yiyun-li-e-il-linguaggio-quasi-postumo"
-},
-{
-"d": "2026-12-05T00:04:27Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "In defense of the leather jacket",
-"u": "https://unherd.com/2026/12/in-defence-of-the-leather-jacket/?edition=us"
-},
-{
-"d": "2026-12-04T23:28:53Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism [updated]",
-"u": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/"
-},
-{
-"d": "2026-12-04T23:01:00Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La vida bajo el talón de Aquiles de la OTAN",
-"u": "https://www.lamarea.com/2026/12/05/lituania-otan/"
-},
-{
-"d": "2026-12-04T23:00:33Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Alain, le philosophe comme instituteur",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/05/alain-le-philosophe-comme-instituteur/"
-},
-{
-"d": "2026-12-04T23:00:29Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Sartre au lycée",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/05/sartre-au-lycee/"
-},
-{
-"d": "2026-12-04T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Combien de temps pour se remettre du Salon du livre à Alger ?",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/05/le-salon-international-du-livre-dalger/"
 }
 ]
 };
