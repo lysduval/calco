@@ -1,6 +1,568 @@
 window.CALCO = {
-"updated": "2026-12-16T08:03:15Z",
+"updated": "2026-12-16T18:56:01Z",
 "tops": [
+{
+"d": "2026-12-16T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Serbie, Géorgie, France : contestation, mise en scène et répression",
+"u": "https://aoc.media/analyse/2026/12/16/serbie-georgie-france-contestation-mise-en-scene-et-repression/"
+},
+{
+"d": "2026-12-16T16:26:34Z",
+"s": "Revista Anfibia",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "El conurbano: entre la estructura y la agencia",
+"u": "https://www.revistaanfibia.com/el-conurbano-entre-la-estructura-y-la-agencia/"
+}
+],
+"links": [
+{
+"d": "2026-12-16T18:52:15Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Handball-EM: Deutschlands Handballerinnen siegen auch gegen die Niederlande",
+"u": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-deutschland-niederlande-dhb"
+},
+{
+"d": "2026-12-16T18:47:34Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+"u": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+},
+{
+"d": "2026-12-16T18:36:32Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Banksy desvela una nueva obra de arte en la ciudad de Newport (Gales)",
+"u": "https://www.abc.es/cultura/arte/banksy-presenta-nueva-obra-arte-ciudad-newport-20261216181251-nt.html"
+},
+{
+"d": "2026-12-16T18:31:40Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "I tested several cases for the Switch 2 and these are the best",
+"u": "https://www.theverge.com/reviews/691319/best-switch-2-cases"
+},
+{
+"d": "2026-12-16T18:26:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La reflexión de Dick Van Dyke al cumplir 101 años: “Siempre pensé que la ira y el odio es algo que consume a una persona por dentro”",
+"u": "https://www.elconfidencial.com/cultura/2026-12-16/reflexion-dick-van-dyke-101-anos-ira-consume-persona-por-dentro-y-odio-1qrt_4486035/"
+},
+{
+"d": "2026-12-16T18:26:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Neues Denkmal in Berlin: Jeder Glasquader so schwer wie die Geschichte",
+"u": "https://taz.de/Neues-Denkmal-im-Berliner-Tiergarten-Glasquader-so-schwer-wie-die-Geschichte/!6238961/"
+},
+{
+"d": "2026-12-16T18:09:46Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La Galera reúne a una quincena de ganadores del premio Folch i Torres para celebrar el 75.º aniversario de la muerte del escritor",
+"u": "https://www.lavanguardia.com/cultura/20261216/11710365/galera-reune-quincena-ganadores-premio-folch-i-torres-celebrar-75-aniversario-muerte-escritor.html"
+},
+{
+"d": "2026-12-16T18:03:14Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Brief aus dem Krieg: „Mit offenen Haaren siehst du besser aus“",
+"u": "https://www.faz.net/aktuell/feuilleton/kolumnen/offene-haare-geschlossene-grenzen-brief-aus-dem-irankrieg-201776975.html"
+},
+{
+"d": "2026-12-16T18:02:06Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Artsy and Artnet Hit with Second Round of Post-Merger Layoffs",
+"u": "https://www.artforum.com/news/artsy-and-artnet-rocked-by-second-round-of-layoffs-1234766008/"
+},
+{
+"d": "2026-12-16T18:00:28Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "A l’occasion des 25 ans de la disparition de Léopold Sédar Senghor, retour sur les multiples facettes d’un poète",
+"u": "https://www.lemonde.fr/livres/article/2026/12/16/a-l-occasion-des-25-ans-de-la-disparition-de-leopold-sedar-senghor-retour-sur-les-multiples-facettes-d-un-poete_6822259_3260.html"
+},
+{
+"d": "2026-12-16T17:50:58Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Ken Paff: “Organizing Is Magic”",
+"u": "https://jacobin.com/2026/12/paff-teamsters-democratic-union-history"
+},
+{
+"d": "2026-12-16T17:49:15Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Free museum entry is a public good for all | Letters",
+"u": "https://www.theguardian.com/culture/2026/dec/16/free-museum-entry-is-a-public-good-for-all"
+},
+{
+"d": "2026-12-16T17:25:11Z",
+"s": "Noema",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Don’t Draft Me Into The War On Cancer",
+"u": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer"
+},
+{
+"d": "2026-12-16T17:05:44Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Downtown Manhattan is getting a new bookstore, bar, and cafe for literary leftists.",
+"u": "https://lithub.com/downtown-manhattan-is-getting-a-new-bookstore-bar-and-cafe-for-literary-leftists/"
+},
+{
+"d": "2026-12-16T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "L’ennemi intime – sur Viendra la révolution de Pegah Ahangarani",
+"u": "https://aoc.media/critique/2026/12/16/lennemi-intime-sur-viendra-la-revolution-de-pegah-ahangarani/"
+},
+{
+"d": "2026-12-16T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pour transmettre l’horreur du passé aux nouvelles générations, tirons les leçons de David Lynch",
+"u": "https://aoc.media/opinion/2026/12/16/pour-transmettre-lhorreur-du-passe-aux-nouvelles-generations-tirons-les-lecons-de-david-lynch/"
+},
+{
+"d": "2026-12-16T16:53:52Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Notre modèle social ne se défendra pas tout seul",
+"u": "https://legrandcontinent.eu/fr/2026/12/16/notre-modele-social-ne-se-defendra-pas-tout-seul/"
+},
+{
+"d": "2026-12-16T16:45:00Z",
+"s": "AnOther",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Choreographer Holly Blakey on Devotion and the Beauty of Being Alive",
+"u": "https://www.anothermag.com/design-living/17703/holly-blakey-interview-deep-books-volume-1-choreography"
+},
+{
+"d": "2026-12-16T16:30:03Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "« Je ne suis pas un cheval », sur Arte Radio : fessées, gifles, morsures… Témoignages sur les souffrances subies dans l’intimité",
+"u": "https://www.lemonde.fr/culture/article/2026/12/16/je-ne-suis-pas-un-cheval-sur-arte-radio-fessees-gifles-morsures-temoignages-sur-les-souffrances-subies-dans-l-intimite_6822238_3246.html"
+},
+{
+"d": "2026-12-16T16:30:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Philippe Bihouix : « Notre rapport à la tech reprend désormais tous les codes d’une religion messianique »",
+"u": "https://www.lefigaro.fr/livres/philippe-bihouix-notre-rapport-a-la-tech-reprend-desormais-tous-les-codes-d-une-religion-messianique-20261216"
+},
+{
+"d": "2026-12-16T16:24:33Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Encuesta de Empleo del Tiempo: casi nueve horas de sueño al día; una media para la vida social",
+"u": "https://www.elmundo.es/cultura/2026/12/16/6b226adbfdddff17348b4573.html"
+},
+{
+"d": "2026-12-16T16:20:19Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Take a picture, it lasts longer",
+"u": "https://www.404media.co/take-a-picture-it-lasts-longer/"
+},
+{
+"d": "2026-12-16T16:04:20Z",
+"s": "The Baffler",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Breaking the News",
+"u": "https://thebaffler.com/latest/breaking-the-news-mcbrien?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed"
+},
+{
+"d": "2026-12-16T16:00:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Der Wald als Zufluchtsort: Jarka Kubsova verbindet in ihrem neuen Buch die Schicksale zweier eigensinniger Frauen",
+"u": "https://www.nzz.ch/feuilleton/der-wald-als-zufluchtsort-jarka-kubsova-verbindet-in-ihrem-neuen-buch-die-schicksale-zweier-eigensinniger-frauen-ld.10094094"
+},
+{
+"d": "2026-12-16T16:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Daily Cartoon: Wednesday, December 16th",
+"u": "https://www.newyorker.com/cartoons/daily-cartoon/wednesday-december-16th-holiday-sidewalks"
+},
+{
+"d": "2026-12-16T15:53:23Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+"u": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/"
+},
+{
+"d": "2026-12-16T15:30:06Z",
+"s": "The Paris Review",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Our Favorite Books of 2026",
+"u": "https://www.theparisreview.org/blog/2026/12/16/our-favorite-books-of-2026/"
+},
+{
+"d": "2026-12-16T15:23:23Z",
+"s": "n+1",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Listening and Learning",
+"u": "https://www.nplusonemag.com/issue-55/letters/listening-and-learning/"
+},
+{
+"d": "2026-12-16T15:23:19Z",
+"s": "n+1",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "The Smell of Fear",
+"u": "https://www.nplusonemag.com/issue-55/essays/the-smell-of-fear/"
+},
+{
+"d": "2026-12-16T15:23:16Z",
+"s": "n+1",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "On the Jewish Question in the 21st Century",
+"u": "https://www.nplusonemag.com/issue-55/reviews/on-the-jewish-question-in-the-21st-century/"
+},
+{
+"d": "2026-12-16T15:02:14Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El Gobierno crea un registro sobre la violencia contra la infancia y la adolescencia",
+"u": "https://www.lamarea.com/2026/12/16/registro-violencia-sexual-infancia/"
+},
+{
+"d": "2026-12-16T15:00:00Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "The laughter of Jacques Rozier",
+"u": "https://engelsbergideas.com/notebook/the-laughter-of-jacques-rozier/"
+},
+{
+"d": "2026-12-16T14:46:42Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Siete umbrales para aprender a oír",
+"u": "https://www.elespanol.com/el-cultural/blogs/que_raro_es_todo/20261216/umbrales-aprender-oir/1003744497274_12.html"
+},
+{
+"d": "2026-12-16T14:22:31Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Cosa c’è nelle liste dei migliori dischi del 2026",
+"u": "https://www.ilpost.it/2026/12/16/migliori-dischi-2026/"
+},
+{
+"d": "2026-12-16T14:12:30Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Silvio para no iniciados ¡Viva España! ¡Viva Roma!",
+"u": "https://www.jotdown.es/2026/12/silvio-para-no-iniciados-viva-espana-viva-roma/"
+},
+{
+"d": "2026-12-16T14:11:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "The Palestinian sisters finding ethical dupes for your fave beauty products",
+"u": "https://www.dazeddigital.com/beauty/article/71545/1/sisters-war-crime-dupes-favourite-beauty-products-palestine-brands-to-boycott?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-palestinian-sisters-finding-ethical-dupes-for-your-fave-beauty-products"
+},
+{
+"d": "2026-12-16T14:10:00Z",
+"s": "MIT Technology Review",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The Download: The internet’s bot takeover and introducing AI @ Work",
+"u": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+},
+{
+"d": "2026-12-16T14:00:30Z",
+"s": "The Point",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "System Breakdown",
+"u": "https://thepointmag.com/criticism/system-breakdown/"
+},
+{
+"d": "2026-12-16T13:45:43Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "PMQs: The BBC nightmare before Christmas",
+"u": "https://www.newstatesman.com/politics/uk-politics/2026/12/pmqs-the-bbc-nightmare-before-christmas"
+},
+{
+"d": "2026-12-16T13:24:21Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El escritor David Uclés denuncia amenazas de muerte: “Seguiré defendiendo los valores antifascistas”",
+"u": "https://elpais.com/cultura/2026-12-16/david-ucles-denuncia-en-instagram-que-ha-recibido-una-nueva-amenaza-de-muerte.html"
+},
+{
+"d": "2026-12-16T13:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Secrets, lies and skimming stones",
+"u": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal"
+},
+{
+"d": "2026-12-16T11:43:14Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "¿Ha abandonado la izquierda a los hombres heterosexuales?",
+"u": "https://letraslibres.com/politica/ha-abandonado-la-izquierda-a-los-hombres-heterosexuales/16/12/2026/"
+},
+{
+"d": "2026-12-16T11:24:26Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Quince obras preseleccionadas para el II Premio AENA de Narrativa Hispanoamericana",
+"u": "https://www.zendalibros.com/quince-obras-preseleccionadas-para-el-ii-premio-aena-de-narrativa-hispanoamericana/"
+},
+{
+"d": "2026-12-16T11:18:51Z",
+"s": "Eurozine",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "European minorities",
+"u": "https://www.eurozine.com/european-minorities/?utm_source=rss&utm_medium=rss&utm_campaign=european-minorities"
+},
+{
+"d": "2026-12-16T11:01:00Z",
+"s": "Aeon",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Plato’s ship of state",
+"u": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"
+},
+{
+"d": "2026-12-16T11:00:00Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "‘The Last Valley’: Caine in his element",
+"u": "https://engelsbergideas.com/notebook/the-last-valley-caine-in-his-element/"
+},
+{
+"d": "2026-12-16T11:00:00Z",
+"s": "Stratechery",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Skydive, The Transition Period, Claude Widgets",
+"u": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/"
+},
+{
+"d": "2026-12-16T10:46:43Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Física cuántica y los límites de la razón científica | Sonia Contera",
+"u": "https://letraslibres.com/ciencia-y-tecnologia/fisica-cuantica-y-los-limites-de-la-razon-cientifica-sonia-contera/16/12/2026/"
+},
+{
+"d": "2026-12-16T10:02:35Z",
+"s": "The Common Reader",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "“Those who live.” I finally read Stoner.",
+"u": "https://www.commonreader.co.uk/p/those-who-live-i-finally-read-stoner"
+},
 {
 "d": "2026-12-16T07:00:55Z",
 "s": "Seúl",
@@ -22,85 +584,6 @@ window.CALCO = {
 ],
 "h": "The AfD and the spectre of the street in German politics",
 "u": "https://engelsbergideas.com/essays/the-afd-and-the-spectre-of-the-street-in-german-politics/"
-}
-],
-"links": [
-{
-"d": "2026-12-16T07:51:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Sachbuch über belgische Kolonialzeit: Diese verlockende Fremdartigkeit",
-"u": "https://taz.de/Sachbuch-ueber-belgische-Kolonialzeit/!6237465/"
-},
-{
-"d": "2026-12-16T07:50:41Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Kriminalität: Mehrere Autos brennen nahe der Rigaer Straße",
-"u": "https://www.zeit.de/news/2026-12/16/berliner-feuerwehr-autobrand-in-naehe-der-rigaer-strasse"
-},
-{
-"d": "2026-12-16T07:41:14Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Wichtigster Filmpreis: Oscar-Hoffnungen für „Das geträumte Abenteuer“ und Sandra Hüller",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/deutsche-chancen-auf-eine-oscar-accg-201780188.html"
-},
-{
-"d": "2026-12-16T07:28:08Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Julia Navarro: «Permanecer joven se ha convertido en una obsesión de nuestra sociedad»",
-"u": "https://www.abc.es/cultura/julia-navarro-permanecer-joven-convertido-obsesion-sociedad-20261215170444-nt.html"
-},
-{
-"d": "2026-12-16T07:00:32Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Virtue and Rosalind by Anne Serre review – thrilling novel of dream-like associations",
-"u": "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations"
-},
-{
-"d": "2026-12-16T07:00:15Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Clara Peñalver: «Crear es la única forma de vida que soy capaz de imaginar»",
-"u": "https://www.jotdown.es/2026/12/clara-penalver-entrevista/"
-},
-{
-"d": "2026-12-16T07:00:09Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« En Saxe-Anhalt, la société civile s’organise pour faire obstacle au pouvoir de l’AfD sur le plan symbolique et pratique »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/16/en-saxe-anhalt-la-societe-civile-s-organise-pour-faire-obstacle-au-pouvoir-de-l-afd-sur-le-plan-symbolique-et-pratique_6822154_3232.html"
 },
 {
 "d": "2026-12-16T06:38:33Z",
@@ -115,15 +598,15 @@ window.CALCO = {
 "u": "https://letraslibres.com/politica/la-borriquita-y-el-regreso-de-puigdemont-la-reforma-pendiente-del-estado-autonomico/16/12/2026/"
 },
 {
-"d": "2026-12-16T06:13:32Z",
-"s": "La Vanguardia",
+"d": "2026-12-16T06:01:53Z",
+"s": "Nexos",
 "l": "es",
 "t": [
-"es",
+"latam",
 "arte"
 ],
-"h": "El Ballet de Kyiv estrena una nueva versión de ‘El Cascanueces’",
-"u": "https://www.lavanguardia.com/cultura/20261216/11709615/ballet-kyiv-estrena-nueva-version-cascanueces.html"
+"h": "Historia mínima del rock mexicano en 150 rolas (50-1)",
+"u": "https://cultura.nexos.com.mx/historia-minima-del-rock-mexicano-en-150-rolas-50-1/"
 },
 {
 "d": "2026-12-16T06:01:15Z",
@@ -159,72 +642,6 @@ window.CALCO = {
 "u": "https://diacritik.com/2026/12/16/coller-a-lepoque-en-la-devancant-revue-possession-immediate-n14/"
 },
 {
-"d": "2026-12-16T06:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Sylvester Stallone, actor, 80 años: \"He tenido 9 operaciones de espalda, 2 operaciones de hombro y 3 fusiones cervicales\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-16/sylvester-stallone-abuso-cuerpo-operaciones-1qrt_4484669/"
-},
-{
-"d": "2026-12-16T05:35:04Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Se publica la novela inédita “Pan y Rosas” de Teresa Pàmies, censurada por el franquismo",
-"u": "https://www.zendalibros.com/se-publica-la-novela-inedita-pan-y-rosas-de-teresa-pamies-censurada-por-el-franquismo/"
-},
-{
-"d": "2026-12-16T05:30:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Sur le front ukrainien, 9 pertes russes sur 10 sont causées par des drones assistés par l’IA",
-"u": "https://legrandcontinent.eu/fr/2026/12/16/sur-le-front-ukrainien-9-pertes-russes-sur-10-sont-causees-par-des-drones-assistes-par-lia/"
-},
-{
-"d": "2026-12-16T05:00:37Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "The DeepMind ethos reshaping London's tech scene",
-"u": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/"
-},
-{
-"d": "2026-12-16T04:45:01Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "El Roto: ensamblajes",
-"u": "https://elpais.com/opinion/2026-12-16/el-roto-ensamblajes.html"
-},
-{
-"d": "2026-12-16T04:30:06Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Dix idées de livres jeunesse pleins d’espoir pour la nature et les humains à offrir à Noël",
-"u": "https://www.lemonde.fr/intimites/article/2026/12/16/dix-idees-de-livres-jeunesse-pleins-d-espoir-pour-la-nature-et-les-humains-a-offrir-a-noel_6822134_6190330.html"
-},
-{
 "d": "2026-12-16T04:30:01Z",
 "s": "Babelia",
 "l": "es",
@@ -236,17 +653,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-12-16/nochebuena-noche-buena-y-nochebueno.html"
 },
 {
-"d": "2026-12-16T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "INTERVIEW - «Die Rolle der Köche in der Weltgeschichte wird unterschätzt»",
-"u": "https://www.nzz.ch/feuilleton/die-rolle-der-koeche-in-der-weltgeschichte-wird-unterschaetzt-ld.10093057"
-},
-{
 "d": "2026-12-16T04:25:00Z",
 "s": "The Objective",
 "l": "es",
@@ -256,28 +662,6 @@ window.CALCO = {
 ],
 "h": "Las cinco películas imprescindibles de Antonio Banderas en Netflix para una Navidad de sofá, manta y palomitas",
 "u": "https://theobjective.com/cultura/cine/2026-12-16/las-5-peliculas-imprescindibles-de-antonio-banderas-en-netflix-para-una-navidad-de-sofa-manta-y-palomitas/"
-},
-{
-"d": "2026-12-16T03:32:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "G20 winners: Xi, Putin and … Armenia",
-"u": "https://www.politico.com/newsletters/national-security-daily/2026/12/15/g20-winners-xi-putin-and-armenia-01212572"
-},
-{
-"d": "2026-12-16T02:17:04Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Boris, Burnham, and the “strategic defeat” of Russia",
-"u": "https://www.newstatesman.com/international-politics/geopolitics/2026/12/boris-burnham-and-the-strategic-defeat-of-russia"
 },
 {
 "d": "2026-12-16T02:10:00Z",
@@ -324,48 +708,15 @@ window.CALCO = {
 "u": "https://www.platformer.news/openais-skydive-feels-like-the-future/"
 },
 {
-"d": "2026-12-16T01:23:37Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los 10 mejores espectáculos de teatro de 2026: del atracón de Oriol Pla al debut de Javier Bardem sobre las tablas",
-"u": "https://www.elespanol.com/el-cultural/escenarios/teatro/20261216/mejores-espectaculos-teatro-atracon-oriol-pla-debut-javier-bardem-tablas/1003744485438_0.html"
-},
-{
-"d": "2026-12-16T01:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Sky blue is the future of LG’s RGB LED TVs",
-"u": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
-},
-{
-"d": "2026-12-16T00:16:40Z",
+"d": "2026-12-16T00:03:50Z",
 "s": "UnHerd",
 "l": "en",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "The false promise of universal income",
-"u": "https://unherd.com/2026/12/the-false-promise-of-universal-income/?edition=us"
-},
-{
-"d": "2026-12-15T23:33:33Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "FDA approves unproven blood test for multiple cancers; experts wary",
-"u": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+"h": "Fraudsters are corrupting academia",
+"u": "https://unherd.com/2026/12/how-to-spot-an-academic-fraud/?edition=us"
 },
 {
 "d": "2026-12-15T23:12:14Z",
@@ -388,28 +739,6 @@ window.CALCO = {
 ],
 "h": "La ricetta di Trump: petrolio, deregulation e dimenticare il clima",
 "u": "https://ilmanifesto.it/la-ricetta-di-trump-petrolio-deregulation-e-dimenticare-il-clima"
-},
-{
-"d": "2026-12-15T22:36:51Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Conservacionismo y respeto a Mariah Carey",
-"u": "https://www.elmundo.es/cultura/2026/12/15/6b212dbffc6c8322158b4593.html"
-},
-{
-"d": "2026-12-15T21:12:45Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Li Zhongmou Named Director of the Hong Kong Palace Museum",
-"u": "https://www.artforum.com/news/li-zhongmou-named-director-of-hong-kong-palace-museum-1234765974/"
 },
 {
 "d": "2026-12-15T21:00:10Z",
@@ -445,117 +774,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/15/guy-gilles-ou-les-jeux-de-la-memoire/"
 },
 {
-"d": "2026-12-15T19:13:39Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Aquellos maravillosos años",
-"u": "https://www.lamarea.com/2026/12/15/cuentame-aquellos-maravillosos-anos/"
-},
-{
-"d": "2026-12-15T18:37:37Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "How Democrats Killed Their Own Anti–Iran War Push",
-"u": "https://jacobin.com/2026/12/jeffries-schumer-iran-funding-shutdown"
-},
-{
-"d": "2026-12-15T18:01:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "The 26 most important outfits of 2026",
-"u": "https://www.dazeddigital.com/fashion/article/71533/1/the-26-most-important-outfits-of-2026-zendaya-bob-dylan-harry-styles-best-looks?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-26-most-important-outfits-of-2026"
-},
-{
-"d": "2026-12-15T17:48:05Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "¿Ustedes no están hartos como yo?",
-"u": "https://letraslibres.com/red-hispana/ustedes-no-estan-hartos-como-yo/15/12/2026/"
-},
-{
-"d": "2026-12-15T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Apologie pour l’architecture dans un monde en feu",
-"u": "https://aoc.media/opinion/2026/12/15/apologie-pour-larchitecture-dans-un-monde-en-feu/"
-},
-{
-"d": "2026-12-15T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Le besoin d’épopée n’est jamais éteint – sur La Guerre éternelle d’Olivier Rolin",
-"u": "https://aoc.media/critique/2026/12/15/le-besoin-depopee-nest-jamais-eteint-sur-la-guerre-eternelle-dolivier-rolin/"
-},
-{
-"d": "2026-12-15T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La Chine, puissance entre Nord et Sud aux Nations unies ?",
-"u": "https://aoc.media/analyse/2026/12/15/la-chine-puissance-entre-nord-et-sud-aux-nations-unies/"
-},
-{
-"d": "2026-12-15T16:41:20Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Tres poemas",
-"u": "https://letraslibres.com/poesia/tres-poemas-49/15/12/2026/"
-},
-{
-"d": "2026-12-15T15:51:12Z",
-"s": "The Common Reader",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Learning rhetoric",
-"u": "https://www.commonreader.co.uk/p/learning-rheoric"
-},
-{
-"d": "2026-12-15T15:48:14Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Daily Cartoon: Tuesday, December 15th",
-"u": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-15th-your-parents"
-},
-{
 "d": "2026-12-15T15:30:35Z",
 "s": "Harper's",
 "l": "en",
@@ -576,60 +794,6 @@ window.CALCO = {
 ],
 "h": "Artifice and Transcendence: Marina Abramović Plays Herself",
 "u": "https://www.theparisreview.org/blog/2026/12/15/marina-abramovic-plays-herself/"
-},
-{
-"d": "2026-12-15T14:47:00Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Impact: Apple Delays AI Always Listening Features",
-"u": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/"
-},
-{
-"d": "2026-12-15T13:55:01Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "In praise of ‘1066 and All That’",
-"u": "https://engelsbergideas.com/notebook/in-praise-of-1066-and-all-that/"
-},
-{
-"d": "2026-12-15T13:10:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Download: Teaching robots to move and the AI clone economy",
-"u": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
-},
-{
-"d": "2026-12-15T13:06:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "How Cinema Reframed Our Obsession With Images in 2026",
-"u": "https://www.anothermag.com/design-living/17693/how-cinema-reframed-our-obsession-with-images-in-2026"
-},
-{
-"d": "2026-12-15T11:30:43Z",
-"s": "Literary Hub",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Lit Hub Daily: December 15, 2026",
-"u": "https://lithub.com/lit-hub-daily-december-15-2026/"
 },
 {
 "d": "2026-12-15T11:27:56Z",
@@ -654,38 +818,6 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/las-fuerzas-de-mahiques/"
 },
 {
-"d": "2026-12-15T11:00:00Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The limits of oil geopolitics",
-"u": "https://engelsbergideas.com/reviews/the-limits-of-oil-geopolitics/"
-},
-{
-"d": "2026-12-15T11:00:00Z",
-"s": "Aeon",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Structural limits",
-"u": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
-},
-{
-"d": "2026-12-15T11:00:00Z",
-"s": "Stratechery",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Lakers RSN Deal, The MLB Lockout",
-"u": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/"
-},
-{
 "d": "2026-12-15T09:17:20Z",
 "s": "lundimatin",
 "l": "fr",
@@ -695,28 +827,6 @@ window.CALCO = {
 ],
 "h": "Monter à cheval",
 "u": "https://lundi.am/Monter-a-cheval"
-},
-{
-"d": "2026-12-15T08:15:06Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "La truffa via messaggio sulle prenotazioni al ristorante",
-"u": "https://www.ilpost.it/2026/12/15/truffa-ristorante-caparra-soldi-messaggio/"
-},
-{
-"d": "2026-12-15T07:36:06Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Nicolas Idier : de professeur d’histoire-géo à conseiller à l’Élysée, le destin singulier d’un commis de l’État",
-"u": "https://www.lefigaro.fr/livres/de-professeur-d-histoire-geo-a-conseiller-a-l-elysee-le-destin-singulier-d-un-commis-de-l-etat-20261214"
 },
 {
 "d": "2026-12-15T07:00:54Z",
@@ -772,71 +882,6 @@ window.CALCO = {
 ],
 "h": "‘El año de la serpiente’, de Camila Fabbri: las verdades que nos hacen enigma",
 "u": "https://elpais.com/babelia/2026-12-15/el-ano-de-la-serpiente-de-camila-fabbri-las-verdades-que-nos-hacen-enigma.html"
-},
-{
-"d": "2026-12-14T17:52:49Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Timbiriche en Vix: ¿Quién es el dueño de una historia?",
-"u": "https://cultura.nexos.com.mx/timbiriche-en-vix-quien-es-el-dueno-de-una-historia/"
-},
-{
-"d": "2026-12-14T17:04:56Z",
-"s": "Noema",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "2027 Is Our Last Chance To Control AI",
-"u": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai"
-},
-{
-"d": "2026-12-14T15:00:22Z",
-"s": "The Paris Review",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "You Can See Everything and the Single, Catastrophic Lie",
-"u": "https://www.theparisreview.org/blog/2026/12/14/liar-liar-you-can-see-everything-elizabeth-holmes/"
-},
-{
-"d": "2026-12-14T14:57:01Z",
-"s": "Eurozine",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "On one-person protests",
-"u": "https://www.eurozine.com/on-one-person-protests/?utm_source=rss&utm_medium=rss&utm_campaign=on-one-person-protests"
-},
-{
-"d": "2026-12-14T13:48:56Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "LA PIEL DE LA MEMORIA: ARQUITECTURA, SIMULACRO Y FRAGILIDAD EN LA OBRA DE ALEJANDRO SÁNCHEZ",
-"u": "https://artishockrevista.com/2026/12/14/alejandro-sanchez-galeria-cometa/"
-},
-{
-"d": "2026-12-14T11:00:00Z",
-"s": "Rest of World",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "Apple’s iPhone makers are fighting over talent in India",
-"u": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
 }
 ]
 };
