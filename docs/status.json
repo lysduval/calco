@@ -34,10 +34,10 @@
  {
   "n": "Kaminker",
   "u": "https://kaminker.es/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 16,
-  "recientes": 1
+  "ok": false,
+  "error": "URLError: <urlopen error timed out>",
+  "entradas": 0,
+  "recientes": 0
  },
  {
   "n": "A*Desk",
@@ -50,9 +50,9 @@
  {
   "n": "Caimán Cuadernos de Cine",
   "u": "https://www.caimanediciones.es/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 2,
+  "ok": false,
+  "error": "URLError: <urlopen error timed out>",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -85,7 +85,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 6
+  "recientes": 5
  },
  {
   "n": "The Objective",
@@ -93,15 +93,15 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 10
+  "recientes": 9
  },
  {
   "n": "ABC Cultura",
   "u": "https://www.abc.es/rss/2.0/cultura/",
-  "ok": true,
-  "error": null,
-  "entradas": 25,
-  "recientes": 25
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "entradas": 0,
+  "recientes": 0
  },
  {
   "n": "El Mundo",
@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 55,
-  "recientes": 22
+  "recientes": 23
  },
  {
   "n": "El Cultural",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 60
+  "recientes": 57
  },
  {
   "n": "El Confidencial",
@@ -205,7 +205,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "Gatopardo",
@@ -226,16 +226,16 @@
  {
   "n": "Otra Parte",
   "u": "https://www.revistaotraparte.com/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 12,
-  "recientes": 7
+  "ok": false,
+  "error": "URLError: <urlopen error timed out>",
+  "entradas": 0,
+  "recientes": 0
  },
  {
   "n": "Esteban Schmidt",
   "u": "https://estebanschmidt.substack.com/feed",
   "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": "HTTPError: HTTP Error 400: Bad Request",
   "entradas": 0,
   "recientes": 0
  },
@@ -258,10 +258,10 @@
  {
   "n": "En attendant Nadeau",
   "u": "https://www.en-attendant-nadeau.fr/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 1000,
-  "recientes": 2
+  "ok": false,
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "entradas": 0,
+  "recientes": 0
  },
  {
   "n": "Diacritik",
@@ -349,7 +349,7 @@
   "ok": true,
   "error": null,
   "entradas": 49,
-  "recientes": 13
+  "recientes": 14
  },
  {
   "n": "Il Post",
@@ -357,7 +357,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 8
+  "recientes": 10
  },
  {
   "n": "Doppiozero",
@@ -405,7 +405,7 @@
   "ok": true,
   "error": null,
   "entradas": 27,
-  "recientes": 6
+  "recientes": 5
  },
  {
   "n": "The Guardian",
@@ -546,9 +546,9 @@
  {
   "n": "n+1",
   "u": "https://www.nplusonemag.com/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 200,
+  "ok": false,
+  "error": "sin entradas",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -605,7 +605,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 15
+  "recientes": 18
  },
  {
   "n": "The New Yorker",
@@ -621,7 +621,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 10
+  "recientes": 11
  },
  {
   "n": "Hyperallergic",
@@ -637,7 +637,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 11
+  "recientes": 12
  },
  {
   "n": "Literary Hub",
@@ -698,18 +698,18 @@
  {
   "n": "Counter Craft",
   "u": "https://countercraft.substack.com/feed",
-  "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 20,
   "recientes": 0
  },
  {
   "n": "Embedded",
   "u": "https://embedded.substack.com/feed",
-  "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 20,
+  "recientes": 1
  },
  {
   "n": "Clone",
@@ -733,7 +733,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 8
+  "recientes": 9
  },
  {
   "n": "Rest of World",
