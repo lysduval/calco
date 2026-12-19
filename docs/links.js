@@ -1,5 +1,5 @@
 window.CALCO = {
-"updated": "2026-12-19T17:38:09Z",
+"updated": "2026-12-19T21:15:15Z",
 "tops": [
 {
 "d": "2026-12-19T17:00:00Z",
@@ -26,26 +26,114 @@ window.CALCO = {
 ],
 "links": [
 {
-"d": "2026-12-19T17:31:50Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
-"u": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html"
-},
-{
-"d": "2026-12-19T17:29:15Z",
+"d": "2026-12-19T21:01:41Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Bundesliga, 14. Spieltag – Samstag: Leverkusen ist nach klarem Sieg gegen Frankfurt Tabellenführer",
-"u": "https://www.zeit.de/sport/2026-12/bundesliga-bayer-04-leverkusen-eintracht-frankfurt-sv-elversberg-hamburger-sv-mainz-05-1-fc-koeln-fc-augsburg-sc-paderborn-gxe"
+"h": "Fußball: Magdeburg-Fans protestieren mit Banner gegen AfD-Sparkurs",
+"u": "https://www.zeit.de/news/2026-12/19/magdeburg-fans-protestieren-mit-banner-gegen-afd-sparkurs"
+},
+{
+"d": "2026-12-19T20:45:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Geneviève Bujold gestorben: Die Königin des Eigensinns",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/schauspielerin-genevieve-bujold-gestorben-koenigin-des-eigensinns-201792025.html"
+},
+{
+"d": "2026-12-19T20:33:37Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "'Matar a un oso': un bicho grande, alguna gente absurda y otra serie imposible que saca nota alta",
+"u": "https://www.elmundo.es/cultura/2026/12/19/6b255e21fc6c83aa198b45ad.html"
+},
+{
+"d": "2026-12-19T20:16:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Genoss*innen, lest!: Ein grünes Sofa für alle",
+"u": "https://taz.de/Genossinnen-lest/!6236231/"
+},
+{
+"d": "2026-12-19T20:03:10Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Stabilizzazioni e proroghe per i precari della ricerca",
+"u": "https://ilmanifesto.it/stabilizzazioni-e-proroghe-per-i-precari-della-ricerca"
+},
+{
+"d": "2026-12-19T19:01:59Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "What Is Luigi Mangione a Symbol of Now?",
+"u": "https://www.newyorker.com/culture/critics-notebook/what-is-luigi-mangione-a-symbol-of-now"
+},
+{
+"d": "2026-12-19T18:42:17Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Fallece la cineasta húngara Márta Mészáros, primera mujer en ganar el Oso de Oro de la Berlinale",
+"u": "https://www.lavanguardia.com/cultura/cine/20261219/11712909/fallece-cineasta-hungara-marta-meszaros-primera-mujer-ganar-oso-oro-berlinale.html"
+},
+{
+"d": "2026-12-19T18:00:08Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Rencontre avec Nadja, créatrice du mythique album « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
+"u": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html"
+},
+{
+"d": "2026-12-19T18:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Inside 5 Hertford Street, where the right goes to plot",
+"u": "https://www.newstatesman.com/special-report/2026/12/inside-5-hertford-street-where-the-right-goes-to-plot"
+},
+{
+"d": "2026-12-19T18:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+"u": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
 },
 {
 "d": "2026-12-19T17:15:00Z",
@@ -70,17 +158,6 @@ window.CALCO = {
 "u": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html"
 },
 {
-"d": "2026-12-19T16:53:55Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Klassiker „Endstation Sehnsucht“: Einbruch der Realität",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/endstation-sehnsucht-wie-marlon-brando-mit-schauspielkonventionen-brach-201731343.html"
-},
-{
 "d": "2026-12-19T16:44:51Z",
 "s": "Jacobin",
 "l": "en",
@@ -103,17 +180,6 @@ window.CALCO = {
 "u": "https://www.abc.es/cultura/teatros/olga-pericet-marco-flores-ponen-bailar-espiritu-20261219172329-nt.html"
 },
 {
-"d": "2026-12-19T16:13:38Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Caye Casas: de “esta película no debería existir” a dirigir en la meca del cine",
-"u": "https://www.lavanguardia.com/cultura/20261219/11712850/caye-casas-pelicula-deberia-existir-dirigir-meca-cine.html"
-},
-{
 "d": "2026-12-19T15:01:10Z",
 "s": "The Common Reader",
 "l": "en",
@@ -134,28 +200,6 @@ window.CALCO = {
 ],
 "h": "Jean-Christophe Buisson : «Ces films mort-nés (et que nous ne regrettons pas tous)»",
 "u": "https://www.lefigaro.fr/livres/jean-christophe-buisson-ces-films-mort-nes-et-que-nous-ne-regrettons-pas-tous-20261219"
-},
-{
-"d": "2026-12-19T15:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Verge’s 2026 holiday gift guide for kids",
-"u": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
-},
-{
-"d": "2026-12-19T14:06:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "How we built Hologram",
-"u": "https://www.meta.com/blog/introducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display/?srsltid=AY6E960WbMAmNGjSdp0v1bbs7KV_oRb-yIbCJ0SFCbplfLQm3Ol6jDxq"
 },
 {
 "d": "2026-12-19T12:40:00Z",
@@ -189,6 +233,17 @@ window.CALCO = {
 ],
 "h": "Trump aims to cement lax methane rules for oil and gas",
 "u": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+},
+{
+"d": "2026-12-19T12:03:00Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "In Cina il nuovo “Dune” ha problemi ancora prima di uscire",
+"u": "https://www.ilpost.it/2026/12/19/dune-cina/"
 },
 {
 "d": "2026-12-19T12:00:00Z",
@@ -235,28 +290,6 @@ window.CALCO = {
 "u": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia"
 },
 {
-"d": "2026-12-19T11:00:00Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Más de 40 millones de visualizaciones en Netflix: una película de 1 hora y 36 minutos ambientada en Navidad que fue un éxito y es ideal para una tarde de manta y palomitas",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/19/6b1fc114e85ece0f2e8b457f.html"
-},
-{
-"d": "2026-12-19T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Olivia Reavey’s Aggressively Bodily Portraits",
-"u": "https://www.newyorker.com/culture/photo-booth/olivia-reaveys-aggressively-bodily-portraits"
-},
-{
 "d": "2026-12-19T10:42:57Z",
 "s": "Jot Down",
 "l": "es",
@@ -279,15 +312,15 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/2026-12-19/castilla-y-leon-pone-a-un-farmaceutico-con-experiencia-en-divulgacion-de-la-tauromaquia-a-dirigir-su-principal-institucion-de-gestion-cultural.html"
 },
 {
-"d": "2026-12-19T10:09:00Z",
-"s": "taz",
-"l": "de",
+"d": "2026-12-19T08:00:00Z",
+"s": "Embedded",
+"l": "en",
 "t": [
-"europa",
-"arte"
+"eeuu",
+"tech"
 ],
-"h": "Debütsoloalbum von Anna McCarthy: Die Nomadin mit dem Kletterharnisch",
-"u": "https://taz.de/Debuetsoloalbum-von-Anna-McCarthy/!6236225/"
+"h": "Computer Mommy Won’t Save You",
+"u": "https://embedded.substack.com/p/computer-mommy-wont-save-you-2d39a51d"
 },
 {
 "d": "2026-12-19T07:22:54Z",
@@ -488,39 +521,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026/"
 },
 {
-"d": "2026-12-18T23:07:06Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Truman Capote sotto l’albero",
-"u": "https://ilmanifesto.it/truman-capote-sotto-lalbero"
-},
-{
-"d": "2026-12-18T23:00:40Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "La ferveur agricole de Jean-Loup Trassard",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/19/la-ferveur-agricole-de-jean-loup-trassard/"
-},
-{
-"d": "2026-12-18T23:00:34Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Un écrivain pour notre temps",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/19/un-ecrivain-pour-notre-temps/"
-},
-{
 "d": "2026-12-18T20:25:17Z",
 "s": "Artforum",
 "l": "en",
@@ -576,17 +576,6 @@ window.CALCO = {
 ],
 "h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
 "u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
-},
-{
-"d": "2026-12-18T16:04:31Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "In difesa dei regali incartati male",
-"u": "https://www.ilpost.it/2026/12/18/regali-incartati-male/"
 },
 {
 "d": "2026-12-18T15:33:10Z",
@@ -773,17 +762,6 @@ window.CALCO = {
 "u": "https://www.platformer.news/7-predictions-for-2027/"
 },
 {
-"d": "2026-12-17T23:00:44Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Transformer la peur en désir",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/18/transformer-la-peur-en-desir/"
-},
-{
 "d": "2026-12-17T22:14:52Z",
 "s": "The Honest Broker",
 "l": "en",
@@ -793,28 +771,6 @@ window.CALCO = {
 ],
 "h": "My 16 Favorite Online Articles of 2026",
 "u": "https://www.honest-broker.com/p/my-16-favorite-online-articles-of"
-},
-{
-"d": "2026-12-17T21:07:49Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Reescritura y creación: Meth-Z de Gerardo Arana",
-"u": "https://cultura.nexos.com.mx/reescritura-y-creacion-meth-z-de-gerardo-arana/"
-},
-{
-"d": "2026-12-17T20:27:27Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "UNA CIUDAD DE MENESUNDAS. MARTA MINUJÍN EN EL REINA SOFÍA",
-"u": "https://artishockrevista.com/2026/12/17/menesunda-marta-minujin-reina-sofia/"
 }
 ]
 };
