@@ -1,5 +1,5 @@
 window.CALCO = {
-"updated": "2026-12-19T21:15:15Z",
+"updated": "2026-12-19T23:53:34Z",
 "tops": [
 {
 "d": "2026-12-19T17:00:00Z",
@@ -26,15 +26,125 @@ window.CALCO = {
 ],
 "links": [
 {
-"d": "2026-12-19T21:01:41Z",
+"d": "2026-12-19T23:48:35Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Fußball: Magdeburg-Fans protestieren mit Banner gegen AfD-Sparkurs",
-"u": "https://www.zeit.de/news/2026-12/19/magdeburg-fans-protestieren-mit-banner-gegen-afd-sparkurs"
+"h": "Israel: Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
+"u": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv"
+},
+{
+"d": "2026-12-19T23:30:51Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘La bola negra’, premio Forqué a la mejor película",
+"u": "https://theobjective.com/cultura/cine/2026-12-20/bola-negra-forque-mejor-pelicula/"
+},
+{
+"d": "2026-12-19T23:29:41Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Se la minaccia dell’articolo 7 comincia a diventare un ricordo per l’Ungheria",
+"u": "https://ilmanifesto.it/se-la-minaccia-dellarticolo-7-comincia-a-diventare-un-ricordo-per-lungheria"
+},
+{
+"d": "2026-12-19T23:27:19Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "‘La bola negra’ gana el Forqué a mejor película y ‘El ser querido’ se lleva las interpretaciones",
+"u": "https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html"
+},
+{
+"d": "2026-12-19T23:12:44Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "'La bola negra', mejor película en unos Forqué que premian las interpretaciones de 'El ser querido'",
+"u": "https://www.abc.es/cultura/bola-negra-mejor-pelicula-forque-premian-interpretaciones-20261219234200-nt.html"
+},
+{
+"d": "2026-12-19T23:11:28Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "20 de diciembre de 1936: Mitin en Alicante de la Montseny",
+"u": "https://www.zendalibros.com/20-de-diciembre-de-1936-mitin-en-alicante-de-la-montseny/"
+},
+{
+"d": "2026-12-19T22:47:08Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
+"u": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html"
+},
+{
+"d": "2026-12-19T22:46:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "'La bola negra' triunfa en los Forqué con el premio a la mejor película",
+"u": "https://www.elconfidencial.com/cultura/2026-12-19/premios-forque-cine-espanol-1tps_4488578/"
+},
+{
+"d": "2026-12-19T22:34:07Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "'La bola negra' y la serie 'El castillo' se imponen en los Premios Forqué 2026",
+"u": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html"
+},
+{
+"d": "2026-12-19T21:46:30Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+"u": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+},
+{
+"d": "2026-12-19T21:36:11Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
+"u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 },
 {
 "d": "2026-12-19T20:45:00Z",
@@ -70,17 +180,6 @@ window.CALCO = {
 "u": "https://taz.de/Genossinnen-lest/!6236231/"
 },
 {
-"d": "2026-12-19T20:03:10Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Stabilizzazioni e proroghe per i precari della ricerca",
-"u": "https://ilmanifesto.it/stabilizzazioni-e-proroghe-per-i-precari-della-ricerca"
-},
-{
 "d": "2026-12-19T19:01:59Z",
 "s": "The New Yorker",
 "l": "en",
@@ -92,15 +191,15 @@ window.CALCO = {
 "u": "https://www.newyorker.com/culture/critics-notebook/what-is-luigi-mangione-a-symbol-of-now"
 },
 {
-"d": "2026-12-19T18:42:17Z",
-"s": "La Vanguardia",
-"l": "es",
+"d": "2026-12-19T18:40:00Z",
+"s": "Clone",
+"l": "en",
 "t": [
-"es",
-"arte"
+"eeuu",
+"tech"
 ],
-"h": "Fallece la cineasta húngara Márta Mészáros, primera mujer en ganar el Oso de Oro de la Berlinale",
-"u": "https://www.lavanguardia.com/cultura/cine/20261219/11712909/fallece-cineasta-hungara-marta-meszaros-primera-mujer-ganar-oso-oro-berlinale.html"
+"h": "Tech veteran Tristan Walker’s next act is an anti-tech trade school",
+"u": "https://www.fastcompany.com/91619040/tristan-walker-heirloom-leatherworking-trade-school"
 },
 {
 "d": "2026-12-19T18:00:08Z",
@@ -112,17 +211,6 @@ window.CALCO = {
 ],
 "h": "Rencontre avec Nadja, créatrice du mythique album « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
 "u": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html"
-},
-{
-"d": "2026-12-19T18:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Inside 5 Hertford Street, where the right goes to plot",
-"u": "https://www.newstatesman.com/special-report/2026/12/inside-5-hertford-street-where-the-right-goes-to-plot"
 },
 {
 "d": "2026-12-19T18:00:00Z",
@@ -169,17 +257,6 @@ window.CALCO = {
 "u": "https://jacobin.com/2026/12/israel-eisenkot-government-gaza-lebanon"
 },
 {
-"d": "2026-12-19T16:39:16Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Olga Pericet y Marco Flores ponen a bailar el espíritu del 27",
-"u": "https://www.abc.es/cultura/teatros/olga-pericet-marco-flores-ponen-bailar-espiritu-20261219172329-nt.html"
-},
-{
 "d": "2026-12-19T15:01:10Z",
 "s": "The Common Reader",
 "l": "en",
@@ -202,17 +279,6 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/jean-christophe-buisson-ces-films-mort-nes-et-que-nous-ne-regrettons-pas-tous-20261219"
 },
 {
-"d": "2026-12-19T12:40:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "\"Henry, creo que deberías irte ahora mismo\". O cómo Elizabeth Holmes despidió al directivo que le alertó del fraude de Theranos",
-"u": "https://www.elconfidencial.com/cultura/2026-12-19/elizabeth-holmes-theranos-libro_4478192/"
-},
-{
 "d": "2026-12-19T12:21:32Z",
 "s": "Seúl",
 "l": "es",
@@ -222,17 +288,6 @@ window.CALCO = {
 ],
 "h": "Este besito es para vos",
 "u": "https://seul.ar/este-besito-es-para-vos/"
-},
-{
-"d": "2026-12-19T12:15:32Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Trump aims to cement lax methane rules for oil and gas",
-"u": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
 },
 {
 "d": "2026-12-19T12:03:00Z",
@@ -301,17 +356,6 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/el-mesias-de-los-que-fuimos-el-viernes/"
 },
 {
-"d": "2026-12-19T10:10:01Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Castilla y León pone a un farmacéutico con experiencia en divulgación de la tauromaquia a dirigir su principal institución de gestión cultural",
-"u": "https://elpais.com/cultura/2026-12-19/castilla-y-leon-pone-a-un-farmaceutico-con-experiencia-en-divulgacion-de-la-tauromaquia-a-dirigir-su-principal-institucion-de-gestion-cultural.html"
-},
-{
 "d": "2026-12-19T08:00:00Z",
 "s": "Embedded",
 "l": "en",
@@ -365,17 +409,6 @@ window.CALCO = {
 ],
 "h": "Sous Xi, la recomposition des élites chinoises fragilise le régime",
 "u": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/"
-},
-{
-"d": "2026-12-19T05:41:07Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Benjamin Lacombe: “Necesitamos libros para vivir”",
-"u": "https://www.zendalibros.com/benjamin-lacombe-necesitamos-libros-para-vivir/"
 },
 {
 "d": "2026-12-19T04:30:01Z",
@@ -433,17 +466,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-12-19/esta-es-tu-casa-sotanos-y-pasadizos-del-miedo.html"
 },
 {
-"d": "2026-12-19T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "¿Puede creer en Dios una inteligencia artificial?",
-"u": "https://theobjective.com/cultura/2026-12-19/puede-creer-dios-inteligencia-artificial/"
-},
-{
 "d": "2026-12-19T02:10:00Z",
 "s": "Doppiozero",
 "l": "it",
@@ -475,17 +497,6 @@ window.CALCO = {
 ],
 "h": "John Harrison: Benvenuti a Weirdland",
 "u": "https://www.doppiozero.com/john-harrison-benvenuti-weirdland"
-},
-{
-"d": "2026-12-19T01:00:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Las series de 2026: los tonos radicalmente nuevos y la corta esperanza de vida",
-"u": "https://www.elespanol.com/el-cultural/cine/series/20261219/series-tonos-radicalmente-nuevos-corta-esperanza-vida/1003744500314_0.html"
 },
 {
 "d": "2026-12-19T00:03:57Z",
@@ -760,17 +771,6 @@ window.CALCO = {
 ],
 "h": "7 predictions for 2027",
 "u": "https://www.platformer.news/7-predictions-for-2027/"
-},
-{
-"d": "2026-12-17T22:14:52Z",
-"s": "The Honest Broker",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "My 16 Favorite Online Articles of 2026",
-"u": "https://www.honest-broker.com/p/my-16-favorite-online-articles-of"
 }
 ]
 };
