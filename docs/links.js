@@ -1,31 +1,239 @@
 window.CALCO = {
-"updated": "2026-12-19T01:16:14Z",
+"updated": "2026-12-19T06:19:02Z",
 "tops": [
 {
-"d": "2026-12-18T23:14:19Z",
-"s": "Letras Libres",
+"d": "2026-12-19T04:30:01Z",
+"s": "Babelia",
 "l": "es",
 "t": [
 "es",
-"latam",
-"ideas"
+"letras"
 ],
-"h": "Hugo Hiriart: una bibliografía comentada",
-"u": "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026/"
+"h": "Giacomo Leopardi, un sepulcro andante",
+"u": "https://elpais.com/babelia/2026-12-19/giacomo-leopardi-un-sepulcro-andante.html"
 },
 {
-"d": "2026-12-18T23:00:40Z",
-"s": "En attendant Nadeau",
+"d": "2026-12-19T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "C’è uno sciamano nel tuo giardino",
+"u": "https://www.doppiozero.com/ce-uno-sciamano-nel-tuo-giardino"
+}
+],
+"links": [
+{
+"d": "2026-12-19T06:09:31Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Wetterbericht: Wo es am Wochenende stürmisch wird",
+"u": "https://www.zeit.de/news/2026-12/19/wo-es-am-wochenende-stuermisch-wird"
+},
+{
+"d": "2026-12-19T06:00:32Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
+"u": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes"
+},
+{
+"d": "2026-12-19T06:00:20Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "« Dune. Troisième partie » : la saga de Denis Villeneuve s’ensable dans un final monumental",
+"u": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-la-saga-de-denis-villeneuve-s-ensable-dans-un-final-monumental_6821855_3247.html"
+},
+{
+"d": "2026-12-19T06:00:12Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El mundo del libro, una visión personal",
+"u": "https://www.jotdown.es/2026/12/mundo-libro-vision-personal/"
+},
+{
+"d": "2026-12-19T06:00:06Z",
+"s": "Le Monde des livres",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "La ferveur agricole de Jean-Loup Trassard",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/19/la-ferveur-agricole-de-jean-loup-trassard/"
-}
+"h": "« De la mémoire à l’écrit », de Michael Clanchy : histoire d’une grande rupture",
+"u": "https://www.lemonde.fr/livres/article/2026/12/19/de-la-memoire-a-l-ecrit-de-michael-clanchy-histoire-d-une-grande-rupture_6823385_3260.html"
+},
+{
+"d": "2026-12-19T05:41:07Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
 ],
-"links": [
+"h": "Benjamin Lacombe: “Necesitamos libros para vivir”",
+"u": "https://www.zendalibros.com/benjamin-lacombe-necesitamos-libros-para-vivir/"
+},
+{
+"d": "2026-12-19T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Pecad hasta caer muertos",
+"u": "https://www.lavanguardia.com/cultura/20261219/11712333/pecad-caer-muertos.html"
+},
+{
+"d": "2026-12-19T05:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "The shadow hanging over the grooming gangs inquiry",
+"u": "https://www.newstatesman.com/politics/uk-politics/2026/12/the-shadow-hanging-over-the-grooming-gangs-inquiry"
+},
+{
+"d": "2026-12-19T04:45:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El Roto: Madrid ha muerto",
+"u": "https://elpais.com/opinion/2026-12-19/el-roto-madrid-ha-muerto.html"
+},
+{
+"d": "2026-12-19T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los mejores libros infantiles y juveniles para la carta a los Reyes Magos o Papá Noel",
+"u": "https://elpais.com/babelia/2026-12-19/los-mejores-libros-infantiles-y-juveniles-para-la-carta-a-los-reyes-magos-o-papa-noel.html"
+},
+{
+"d": "2026-12-19T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El escritor macho no tiene quien lo lea",
+"u": "https://elpais.com/babelia/2026-12-19/el-escritor-macho-no-tiene-quien-lo-lea.html"
+},
+{
+"d": "2026-12-19T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Carla Lonzi: Cómo es posible que una mujer sepa pensar así",
+"u": "https://elpais.com/babelia/2026-12-19/carla-lonzi-como-es-posible-que-una-mujer-sepa-pensar-asi.html"
+},
+{
+"d": "2026-12-19T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘Esta es tu casa’, sótanos y pasadizos del miedo",
+"u": "https://elpais.com/babelia/2026-12-19/esta-es-tu-casa-sotanos-y-pasadizos-del-miedo.html"
+},
+{
+"d": "2026-12-19T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Dune: Part Three» berauscht mit Bombast – und verfehlt den Schrecken der Macht",
+"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/dune-part-three-berauscht-mit-bombast-und-verfehlt-den-schrecken-der-macht-ld.10095828"
+},
+{
+"d": "2026-12-19T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "¿Puede creer en Dios una inteligencia artificial?",
+"u": "https://theobjective.com/cultura/2026-12-19/puede-creer-dios-inteligencia-artificial/"
+},
+{
+"d": "2026-12-19T04:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "A solas en el Museo del Prado junto al hombre que mejor lo conoce: \"'Las Meninas' te electrifica, te hace sentir que estás dentro del cuadro\"",
+"u": "https://www.elconfidencial.com/cultura/2026-12-19/museo-del-prado-recorrido-cbtrrptj_4486755/"
+},
+{
+"d": "2026-12-19T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Affidarsi alle mele. Cézanne e noi",
+"u": "https://www.doppiozero.com/affidarsi-alle-mele-cezanne-e-noi"
+},
+{
+"d": "2026-12-19T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "John Harrison: Benvenuti a Weirdland",
+"u": "https://www.doppiozero.com/john-harrison-benvenuti-weirdland"
+},
+{
+"d": "2026-12-19T01:53:33Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "ZDF: Böhmermann verabschiedet sich mit einer Endabrechnung",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/jan-boehmermann-verabschiedet-sich-mit-einer-endabrechnung-accg-201790919.html"
+},
 {
 "d": "2026-12-19T01:00:00Z",
 "s": "El Cultural",
@@ -36,17 +244,6 @@ window.CALCO = {
 ],
 "h": "Las series de 2026: los tonos radicalmente nuevos y la corta esperanza de vida",
 "u": "https://www.elespanol.com/el-cultural/cine/series/20261219/series-tonos-radicalmente-nuevos-corta-esperanza-vida/1003744500314_0.html"
-},
-{
-"d": "2026-12-19T00:41:42Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Unfall an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
-"u": "https://www.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg"
 },
 {
 "d": "2026-12-19T00:30:05Z",
@@ -93,15 +290,16 @@ window.CALCO = {
 "u": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
 },
 {
-"d": "2026-12-18T23:11:17Z",
-"s": "Zenda",
+"d": "2026-12-18T23:14:19Z",
+"s": "Letras Libres",
 "l": "es",
 "t": [
 "es",
-"letras"
+"latam",
+"ideas"
 ],
-"h": "19 de diciembre de 1936: Versos en la retaguardia valenciana",
-"u": "https://www.zendalibros.com/19-de-diciembre-de-1936-versos-en-la-retaguardia-valenciana/"
+"h": "Hugo Hiriart: una bibliografía comentada",
+"u": "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026/"
 },
 {
 "d": "2026-12-18T23:07:06Z",
@@ -115,6 +313,17 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/truman-capote-sotto-lalbero"
 },
 {
+"d": "2026-12-18T23:00:40Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "La ferveur agricole de Jean-Loup Trassard",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/19/la-ferveur-agricole-de-jean-loup-trassard/"
+},
+{
 "d": "2026-12-18T23:00:34Z",
 "s": "En attendant Nadeau",
 "l": "fr",
@@ -124,17 +333,6 @@ window.CALCO = {
 ],
 "h": "Un écrivain pour notre temps",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/19/un-ecrivain-pour-notre-temps/"
-},
-{
-"d": "2026-12-18T22:30:05Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Amaral cierra varios círculos en un Sant Jordi entregado a su 'Dolce vita'",
-"u": "https://www.lavanguardia.com/cultura/musica/20261218/11711332/amaral-cierra-circulos-sant-jordi-entregado-dolce-vita.html"
 },
 {
 "d": "2026-12-18T22:06:00Z",
@@ -148,17 +346,6 @@ window.CALCO = {
 "u": "https://www.vanityfair.com/story/los-angeles-luxury-doomsday-preppers?srsltid=AY6E960LPfXfN3ZEtuMDZ4d4hfnHEMJ95d5jlHqTG1C2nE5TAWdTvyKl"
 },
 {
-"d": "2026-12-18T21:35:27Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-"u": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs"
-},
-{
 "d": "2026-12-18T20:46:12Z",
 "s": "The New Yorker",
 "l": "en",
@@ -168,17 +355,6 @@ window.CALCO = {
 ],
 "h": "Updated Holiday Verse",
 "u": "https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holiday-verse"
-},
-{
-"d": "2026-12-18T20:44:37Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "„Holey Moley“ bei Prime: Das Kind in dir will minigolfen",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/amazon-spielt-minigolf-holey-moley-mit-kerner-und-schmitz-201789333.html"
 },
 {
 "d": "2026-12-18T20:25:17Z",
@@ -201,17 +377,6 @@ window.CALCO = {
 ],
 "h": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
 "u": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism"
-},
-{
-"d": "2026-12-18T20:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Mia Farrow, sobre Frank Sinatra: \"Fue un buen exmarido, y Nancy Sinatra era una persona absolutamente maravillosa en todos los sentidos\"",
-"u": "https://www.elconfidencial.com/cultura/2026-12-18/mia-farrow-exmarido-frank-sinatra-nancy-1qrt_4486547/"
 },
 {
 "d": "2026-12-18T19:57:34Z",
@@ -247,17 +412,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/cine/2026/12/18/6b258b4be4d4d885338b4594.html"
 },
 {
-"d": "2026-12-18T19:12:01Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere Geneviève Bujold, actriz nominada al Oscar por ‘Ana de los mil días’, a los 84 años",
-"u": "https://elpais.com/cultura/cine/2026-12-18/muere-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos.html"
-},
-{
 "d": "2026-12-18T18:49:00Z",
 "s": "Letras Libres",
 "l": "es",
@@ -279,17 +433,6 @@ window.CALCO = {
 ],
 "h": "Neuer Roman von Sabrina Janesch: Drei Frauen und ein bewaffneter Aufstand",
 "u": "https://taz.de/Neuer-Roman-von-Sabrina-Janesch/!6238432/"
-},
-{
-"d": "2026-12-18T18:00:05Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Trois livres de poche conseillés par François Angelier : Michael McDowell, Ranpo Edogawa et une anthologie de la poésie fantastique",
-"u": "https://www.lemonde.fr/livres/article/2026/12/18/trois-livres-de-poche-conseilles-par-francois-angelier-michael-mcdowell-ranpo-edogawa-et-une-anthologie-de-la-poesie-fantastique_6822876_3260.html"
 },
 {
 "d": "2026-12-18T18:00:00Z",
@@ -324,17 +467,6 @@ window.CALCO = {
 ],
 "h": "Carne asada y civilización",
 "u": "https://letraslibres.com/cultura/carne-asada-y-civilizacion/18/12/2026/"
-},
-{
-"d": "2026-12-18T17:00:04Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Qu’ils le veuillent ou non, les partisans du “moins d’Europe” programment sa destruction »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/18/qu-ils-le-veuillent-ou-non-les-partisans-du-moins-d-europe-programment-sa-destruction_6822864_3232.html"
 },
 {
 "d": "2026-12-18T17:00:00Z",
@@ -424,17 +556,6 @@ window.CALCO = {
 "u": "https://www.theparisreview.org/blog/2026/12/18/solar-flare/"
 },
 {
-"d": "2026-12-18T13:41:19Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Nach «Haftbefehl mit neuer Nase» und «Haftbefehl erneut unter ärztlicher Aufsicht» folgt nun: «Haftbefehl mit neuer Musik»",
-"u": "https://www.nzz.ch/feuilleton/nach-haftbefehl-mit-neuer-nase-und-haftbefehl-erneut-unter-aerztlicher-aufsicht-folgt-nun-haftbefehl-mit-neuer-musik-ld.10096515"
-},
-{
 "d": "2026-12-18T13:10:00Z",
 "s": "MIT Technology Review",
 "l": "en",
@@ -455,28 +576,6 @@ window.CALCO = {
 ],
 "h": "Involuntary Hyperfocus",
 "u": "https://thebaffler.com/fiction/involuntary-hyperfocus-grimstad?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed"
-},
-{
-"d": "2026-12-18T12:49:51Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Bailar al gallo’: un musical flamenco sobre la Generación del 27",
-"u": "https://elpais.com/babelia/2026-12-18/bailar-al-gallo-un-musical-flamenco-sobre-la-generacion-del-27.html"
-},
-{
-"d": "2026-12-18T12:49:43Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Zambomba suite’: La zambra, la farra y un cuaderno de viajes por España",
-"u": "https://elpais.com/babelia/2026-12-18/zambomba-suite-la-zambra-la-farra-y-un-cuaderno-de-viajes-por-espana.html"
 },
 {
 "d": "2026-12-18T11:42:00Z",
@@ -519,17 +618,6 @@ window.CALCO = {
 ],
 "h": "The university’s thousand years of crisis",
 "u": "https://engelsbergideas.com/reviews/the-universitys-thousand-years-of-crisis/"
-},
-{
-"d": "2026-12-18T08:09:41Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Hemos de acabar con la impunidad de LaLiga. Javi Sanz nos muestra el camino",
-"u": "https://www.jotdown.es/2026/12/hemos-de-acabar-con-la-impunidad-de-laliga-javi-sanz-nos-muestra-el-camino/"
 },
 {
 "d": "2026-12-18T08:00:51Z",
@@ -587,17 +675,6 @@ window.CALCO = {
 "u": "https://diacritik.com/2026/12/18/cy-lecerf-maulpoix-je-crois-a-la-necessite-de-produire-des-esthetiques-poreuses-fecal-chronique-dun-reste-de-terre/"
 },
 {
-"d": "2026-12-18T06:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Will the Ten-Year Plan mend Britain’s fraying social fabric?",
-"u": "https://www.newstatesman.com/spotlight/2026/12/will-the-ten-year-plan-mend-britains-fraying-social-fabric"
-},
-{
 "d": "2026-12-18T05:00:50Z",
 "s": "Sifted",
 "l": "en",
@@ -607,72 +684,6 @@ window.CALCO = {
 ],
 "h": "Europe’s most active deeptech investors of 2026",
 "u": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/"
-},
-{
-"d": "2026-12-18T04:45:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La (otra) lista de Babelia: los lectores eligen los libros del año, con Carrère y Portero también a la cabeza, pero algunas sorpresas",
-"u": "https://elpais.com/babelia/2026-12-18/segunda-vuelta-de-la-lista-de-babelia-carrere-y-portero-vuelven-a-ganar-paco-roca-y-fernando-aramburu-escalan-posiciones-y-sergio-del-molino-rescatado.html"
-},
-{
-"d": "2026-12-18T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Jenny Erpenbeck, escritora: “Cuando veo un edificio perfecto, pienso en cómo será su destrucción”",
-"u": "https://elpais.com/babelia/2026-12-18/jenny-erpenbeck-escritora-cuando-veo-un-edificio-perfecto-pienso-en-como-sera-su-destruccion.html"
-},
-{
-"d": "2026-12-18T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Fin de semana de maratón de Luis Tosar en Netflix: las mejores películas de menos de 120 minutos para desconectar este invierno en casa",
-"u": "https://theobjective.com/cultura/cine/2026-12-18/fin-de-semana-de-maraton-de-luis-tosar-en-netflix-las-mejores-peliculas-de-menos-de-120-minutos-para-desconectar-este-invierno-en-casa/"
-},
-{
-"d": "2026-12-18T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Conoscere è riconoscere",
-"u": "https://www.doppiozero.com/conoscere-e-riconoscere"
-},
-{
-"d": "2026-12-18T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "John Cage invenzioni e funghi",
-"u": "https://www.doppiozero.com/john-cage-invenzioni-e-funghi"
-},
-{
-"d": "2026-12-18T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Edipo in Libano",
-"u": "https://www.doppiozero.com/edipo-in-libano"
 },
 {
 "d": "2026-12-18T01:22:44Z",
@@ -870,17 +881,6 @@ window.CALCO = {
 ],
 "h": "Our picks of 2026",
 "u": "https://www.eurozine.com/our-picks-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=our-picks-of-2026"
-},
-{
-"d": "2026-12-17T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Taryn Simon: un agente del FBI, 42 historias y una memoria familiar",
-"u": "https://elpais.com/babelia/2026-12-17/taryn-simon-un-agente-del-fbi-42-historias-y-una-memoria-familiar.html"
 }
 ]
 };
