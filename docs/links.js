@@ -1,73 +1,260 @@
 window.CALCO = {
-"updated": "2026-12-19T06:19:02Z",
+"updated": "2026-12-19T13:13:48Z",
 "tops": [
 {
-"d": "2026-12-19T04:30:01Z",
-"s": "Babelia",
+"d": "2026-12-19T12:21:32Z",
+"s": "Seúl",
 "l": "es",
 "t": [
-"es",
-"letras"
+"latam",
+"ideas"
 ],
-"h": "Giacomo Leopardi, un sepulcro andante",
-"u": "https://elpais.com/babelia/2026-12-19/giacomo-leopardi-un-sepulcro-andante.html"
+"h": "Este besito es para vos",
+"u": "https://seul.ar/este-besito-es-para-vos/"
 },
 {
-"d": "2026-12-19T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
+"d": "2026-12-19T07:22:54Z",
+"s": "Revista Crisis",
+"l": "es",
 "t": [
-"europa",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "C’è uno sciamano nel tuo giardino",
-"u": "https://www.doppiozero.com/ce-uno-sciamano-nel-tuo-giardino"
+"h": "la tangente | ¿quién mató a Maradona?",
+"u": "https://revistacrisis.com.ar/notas/la-tangente-quien-mato-a-maradona/"
 }
 ],
 "links": [
 {
-"d": "2026-12-19T06:09:31Z",
+"d": "2026-12-19T13:06:46Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Wetterbericht: Wo es am Wochenende stürmisch wird",
-"u": "https://www.zeit.de/news/2026-12/19/wo-es-am-wochenende-stuermisch-wird"
+"h": "Bei Potsdam: Einschränkungen im Fernverkehr nach tödlichem ICE-Unfall",
+"u": "https://www.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt"
 },
 {
-"d": "2026-12-19T06:00:32Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
-"u": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes"
-},
-{
-"d": "2026-12-19T06:00:20Z",
+"d": "2026-12-19T13:00:27Z",
 "s": "Le Monde",
 "l": "fr",
 "t": [
 "europa",
 "arte"
 ],
-"h": "« Dune. Troisième partie » : la saga de Denis Villeneuve s’ensable dans un final monumental",
-"u": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-la-saga-de-denis-villeneuve-s-ensable-dans-un-final-monumental_6821855_3247.html"
+"h": "« Etre un bandit, c’est presque un honneur » : le cinéaste Rabah Ameur-Zaïmeche dévoile ses « paysages alternatifs »",
+"u": "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html"
 },
 {
-"d": "2026-12-19T06:00:12Z",
+"d": "2026-12-19T13:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Jean Sévillia : «Paris, ville phare et plus que jamais ville-monde»",
+"u": "https://www.lefigaro.fr/livres/jean-sevillia-paris-ville-phare-et-plus-que-jamais-ville-monde-20261219"
+},
+{
+"d": "2026-12-19T13:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Our favorite Installer things of 2026",
+"u": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+},
+{
+"d": "2026-12-19T12:40:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "\"Henry, creo que deberías irte ahora mismo\". O cómo Elizabeth Holmes despidió al directivo que le alertó del fraude de Theranos",
+"u": "https://www.elconfidencial.com/cultura/2026-12-19/elizabeth-holmes-theranos-libro_4478192/"
+},
+{
+"d": "2026-12-19T12:38:06Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Roman „Pony Show“: So wie bei Juli Zeh könnte ein Verfahren nicht laufen",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/strafverteidigerin-schork-liest-juli-zehs-ponyshow-accg-201741134.html"
+},
+{
+"d": "2026-12-19T12:15:32Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Trump aims to cement lax methane rules for oil and gas",
+"u": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+},
+{
+"d": "2026-12-19T12:00:00Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+"u": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/"
+},
+{
+"d": "2026-12-19T11:40:44Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Jan Böhmermann verabschiedet sich in seiner Late-Night-Show: «Wer ich bin, verlangt keine Entschuldigung!»",
+"u": "https://www.nzz.ch/feuilleton/jan-boehmermann-verabschiedet-sich-in-seiner-late-night-show-wer-ich-bin-verlangt-keine-entschuldigung-ld.10096575"
+},
+{
+"d": "2026-12-19T11:30:50Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Lit Hub Weekly: December 14 – 18, 2026",
+"u": "https://lithub.com/lit-hub-weekly-december-14-18-2026/"
+},
+{
+"d": "2026-12-19T11:12:05Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El Prado recupera cuatro importantes piezas del patrimonio español",
+"u": "https://www.abc.es/cultura/arte/prado-recupera-cuatro-importantes-piezas-patrimonio-espanol-20261216011208-nt.html"
+},
+{
+"d": "2026-12-19T11:00:35Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "‘I was like a moth to a flame when I saw this green neon sign’: Anthony Ginns’ best phone picture",
+"u": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia"
+},
+{
+"d": "2026-12-19T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Olivia Reavey’s Aggressively Bodily Portraits",
+"u": "https://www.newyorker.com/culture/photo-booth/olivia-reaveys-aggressively-bodily-portraits"
+},
+{
+"d": "2026-12-19T10:42:57Z",
 "s": "Jot Down",
 "l": "es",
 "t": [
 "es",
 "ideas"
 ],
-"h": "El mundo del libro, una visión personal",
-"u": "https://www.jotdown.es/2026/12/mundo-libro-vision-personal/"
+"h": "El Mesías de los que fuimos el viernes",
+"u": "https://www.jotdown.es/2026/12/el-mesias-de-los-que-fuimos-el-viernes/"
+},
+{
+"d": "2026-12-19T10:10:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Castilla y León pone a un farmacéutico con experiencia en divulgación de la tauromaquia a dirigir su principal institución de gestión cultural",
+"u": "https://elpais.com/cultura/2026-12-19/castilla-y-leon-pone-a-un-farmaceutico-con-experiencia-en-divulgacion-de-la-tauromaquia-a-dirigir-su-principal-institucion-de-gestion-cultural.html"
+},
+{
+"d": "2026-12-19T10:09:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Debütsoloalbum von Anna McCarthy: Die Nomadin mit dem Kletterharnisch",
+"u": "https://taz.de/Debuetsoloalbum-von-Anna-McCarthy/!6236225/"
+},
+{
+"d": "2026-12-19T07:23:56Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere la actriz Geneviève Bujold a los 84 años, intérprete de 'Ana de los mil días' y 'Coma'",
+"u": "https://www.lavanguardia.com/cultura/cine/20261219/11712694/fallece-actriz-canadiense-genevieve-bujold-84-anos.html"
+},
+{
+"d": "2026-12-19T07:21:03Z",
+"s": "Revista Crisis",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "crisis internacional | la soberanía y el poder tecnológico en el cono sur",
+"u": "https://revistacrisis.com.ar/notas/crisis-internacional-la-soberania-y-el-poder-tecnologico-en-el-cono-sur/"
+},
+{
+"d": "2026-12-19T07:18:49Z",
+"s": "Revista Crisis",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "crisis en el aire #274 | crónica de un parlamento domado, muerte silenciosa en ayacucho y el flamante colectivo de macri",
+"u": "https://revistacrisis.com.ar/notas/crisis-en-el-aire-274-cronica-de-un-parlamento-domado-muerte-silenciosa-en-ayacucho-y-el-flamante-colectivo-de-macri/"
+},
+{
+"d": "2026-12-19T07:00:00Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La reflexión de Arthur Schopenhauer, filósofo: \"Los primeros cuarenta años de vida nos dan el texto; los treinta siguientes, el comentario\"",
+"u": "https://www.elmundo.es/cultura/literatura/2026/12/19/6b215a0be9cf4aca268b459f.html"
+},
+{
+"d": "2026-12-19T06:36:34Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Sous Xi, la recomposition des élites chinoises fragilise le régime",
+"u": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/"
 },
 {
 "d": "2026-12-19T06:00:06Z",
@@ -93,17 +280,6 @@ window.CALCO = {
 },
 {
 "d": "2026-12-19T05:00:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Pecad hasta caer muertos",
-"u": "https://www.lavanguardia.com/cultura/20261219/11712333/pecad-caer-muertos.html"
-},
-{
-"d": "2026-12-19T05:00:00Z",
 "s": "New Statesman",
 "l": "en",
 "t": [
@@ -114,15 +290,15 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/politics/uk-politics/2026/12/the-shadow-hanging-over-the-grooming-gangs-inquiry"
 },
 {
-"d": "2026-12-19T04:45:01Z",
-"s": "El País",
+"d": "2026-12-19T04:30:01Z",
+"s": "Babelia",
 "l": "es",
 "t": [
 "es",
-"ideas"
+"letras"
 ],
-"h": "El Roto: Madrid ha muerto",
-"u": "https://elpais.com/opinion/2026-12-19/el-roto-madrid-ha-muerto.html"
+"h": "Giacomo Leopardi, un sepulcro andante",
+"u": "https://elpais.com/babelia/2026-12-19/giacomo-leopardi-un-sepulcro-andante.html"
 },
 {
 "d": "2026-12-19T04:30:01Z",
@@ -169,17 +345,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-12-19/esta-es-tu-casa-sotanos-y-pasadizos-del-miedo.html"
 },
 {
-"d": "2026-12-19T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "«Dune: Part Three» berauscht mit Bombast – und verfehlt den Schrecken der Macht",
-"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/dune-part-three-berauscht-mit-bombast-und-verfehlt-den-schrecken-der-macht-ld.10095828"
-},
-{
 "d": "2026-12-19T04:25:00Z",
 "s": "The Objective",
 "l": "es",
@@ -191,15 +356,15 @@ window.CALCO = {
 "u": "https://theobjective.com/cultura/2026-12-19/puede-creer-dios-inteligencia-artificial/"
 },
 {
-"d": "2026-12-19T04:00:00Z",
-"s": "El Confidencial",
-"l": "es",
+"d": "2026-12-19T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
 "t": [
-"es",
+"europa",
 "arte"
 ],
-"h": "A solas en el Museo del Prado junto al hombre que mejor lo conoce: \"'Las Meninas' te electrifica, te hace sentir que estás dentro del cuadro\"",
-"u": "https://www.elconfidencial.com/cultura/2026-12-19/museo-del-prado-recorrido-cbtrrptj_4486755/"
+"h": "C’è uno sciamano nel tuo giardino",
+"u": "https://www.doppiozero.com/ce-uno-sciamano-nel-tuo-giardino"
 },
 {
 "d": "2026-12-19T02:05:00Z",
@@ -224,17 +389,6 @@ window.CALCO = {
 "u": "https://www.doppiozero.com/john-harrison-benvenuti-weirdland"
 },
 {
-"d": "2026-12-19T01:53:33Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "ZDF: Böhmermann verabschiedet sich mit einer Endabrechnung",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/jan-boehmermann-verabschiedet-sich-mit-einer-endabrechnung-accg-201790919.html"
-},
-{
 "d": "2026-12-19T01:00:00Z",
 "s": "El Cultural",
 "l": "es",
@@ -246,17 +400,6 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/cine/series/20261219/series-tonos-radicalmente-nuevos-corta-esperanza-vida/1003744500314_0.html"
 },
 {
-"d": "2026-12-19T00:30:05Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los Monty Python, un divorcio económico... y también político: «Hemos perdido el sentido del humor»",
-"u": "https://www.abc.es/cultura/monty-python-divorcio-tregua-navidad-perdido-sentido-20261218013004-nt.html"
-},
-{
 "d": "2026-12-19T00:03:57Z",
 "s": "UnHerd",
 "l": "en",
@@ -266,28 +409,6 @@ window.CALCO = {
 ],
 "h": "Bring back the cavalry",
 "u": "https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us"
-},
-{
-"d": "2026-12-18T23:47:42Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Linux app support fixes one of the Googlebooks’ biggest problems",
-"u": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
-},
-{
-"d": "2026-12-18T23:23:02Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Chemists turn carbon dioxide from the air into recyclable plastic",
-"u": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
 },
 {
 "d": "2026-12-18T23:14:19Z",
@@ -346,17 +467,6 @@ window.CALCO = {
 "u": "https://www.vanityfair.com/story/los-angeles-luxury-doomsday-preppers?srsltid=AY6E960LPfXfN3ZEtuMDZ4d4hfnHEMJ95d5jlHqTG1C2nE5TAWdTvyKl"
 },
 {
-"d": "2026-12-18T20:46:12Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Updated Holiday Verse",
-"u": "https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holiday-verse"
-},
-{
 "d": "2026-12-18T20:25:17Z",
 "s": "Artforum",
 "l": "en",
@@ -379,39 +489,6 @@ window.CALCO = {
 "u": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism"
 },
 {
-"d": "2026-12-18T19:57:34Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Flock To Delete Records That Show What Cops Use Flock For",
-"u": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/"
-},
-{
-"d": "2026-12-18T19:54:20Z",
-"s": "Literary Hub",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Here’s what’s making us happy this week.",
-"u": "https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/"
-},
-{
-"d": "2026-12-18T19:40:54Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/18/6b258b4be4d4d885338b4594.html"
-},
-{
 "d": "2026-12-18T18:49:00Z",
 "s": "Letras Libres",
 "l": "es",
@@ -424,17 +501,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/politica/primera-navidad-sin-maduro/18/12/2026/"
 },
 {
-"d": "2026-12-18T18:41:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Neuer Roman von Sabrina Janesch: Drei Frauen und ein bewaffneter Aufstand",
-"u": "https://taz.de/Neuer-Roman-von-Sabrina-Janesch/!6238432/"
-},
-{
 "d": "2026-12-18T18:00:00Z",
 "s": "Stratechery",
 "l": "en",
@@ -444,17 +510,6 @@ window.CALCO = {
 ],
 "h": "2026.51: Widgets and Workbenches",
 "u": "https://stratechery.com/2026/widgets-and-workbenches/"
-},
-{
-"d": "2026-12-18T17:55:13Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La Chine a industrialisé l’écologie. Est-ce la bonne stratégie ?",
-"u": "https://legrandcontinent.eu/fr/2026/12/18/la-chine-a-industrialise-lecologie-est-ce-la-bonne-strategie/"
 },
 {
 "d": "2026-12-18T17:25:09Z",
@@ -478,17 +533,6 @@ window.CALCO = {
 ],
 "h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
 "u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
-},
-{
-"d": "2026-12-18T17:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Littérature, histoire, essais, BD, religion, contes : la sélection de livres pour Noël du Figaro Littéraire",
-"u": "https://www.lefigaro.fr/livres/litterature-histoire-essais-bd-religion-contes-la-selection-de-livres-pour-noel-du-figaro-litteraire-20261218"
 },
 {
 "d": "2026-12-18T16:42:52Z",
@@ -827,60 +871,6 @@ window.CALCO = {
 ],
 "h": "The End Of Empathy",
 "u": "https://www.noemamag.com/the-end-of-empathy"
-},
-{
-"d": "2026-12-17T11:30:20Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Popular history needs more than good stories",
-"u": "https://engelsbergideas.com/reviews/popular-history-needs-more-than-good-stories/"
-},
-{
-"d": "2026-12-17T11:00:00Z",
-"s": "Rest of World",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "This is how smaller nations can check the AI superpowers",
-"u": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-17T10:41:22Z",
-"s": "Kaminker",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Las tristezas",
-"u": "https://kaminker.es/las-tristezas/?utm_source=rss&utm_medium=rss&utm_campaign=las-tristezas"
-},
-{
-"d": "2026-12-17T10:00:00Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Un Mesías de repuesto",
-"u": "https://www.revistaanfibia.com/dante-gebel-un-mesias-de-repuesto/"
-},
-{
-"d": "2026-12-17T09:45:47Z",
-"s": "Eurozine",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Our picks of 2026",
-"u": "https://www.eurozine.com/our-picks-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=our-picks-of-2026"
 }
 ]
 };
