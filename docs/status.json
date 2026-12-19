@@ -34,10 +34,10 @@
  {
   "n": "Kaminker",
   "u": "https://kaminker.es/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 16,
+  "recientes": 1
  },
  {
   "n": "A*Desk",
@@ -50,9 +50,9 @@
  {
   "n": "Caimán Cuadernos de Cine",
   "u": "https://www.caimanediciones.es/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 2,
   "recientes": 0
  },
  {
@@ -77,7 +77,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 11
+  "recientes": 12
  },
  {
   "n": "Jot Down",
@@ -98,10 +98,10 @@
  {
   "n": "ABC Cultura",
   "u": "https://www.abc.es/rss/2.0/cultura/",
-  "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 25,
+  "recientes": 25
  },
  {
   "n": "El Mundo",
@@ -117,7 +117,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 16
+  "recientes": 15
  },
  {
   "n": "La Marea",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 57
+  "recientes": 58
  },
  {
   "n": "El Confidencial",
@@ -226,16 +226,16 @@
  {
   "n": "Otra Parte",
   "u": "https://www.revistaotraparte.com/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 12,
+  "recientes": 7
  },
  {
   "n": "Esteban Schmidt",
   "u": "https://estebanschmidt.substack.com/feed",
   "ok": false,
-  "error": "HTTPError: HTTP Error 400: Bad Request",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "entradas": 0,
   "recientes": 0
  },
@@ -258,10 +258,10 @@
  {
   "n": "En attendant Nadeau",
   "u": "https://www.en-attendant-nadeau.fr/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 1000,
+  "recientes": 3
  },
  {
   "n": "Diacritik",
@@ -325,7 +325,7 @@
   "ok": true,
   "error": null,
   "entradas": 47,
-  "recientes": 26
+  "recientes": 25
  },
  {
   "n": "NZZ",
@@ -445,7 +445,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 2
+  "recientes": 0
  },
  {
   "n": "Engelsberg Ideas",
@@ -546,9 +546,9 @@
  {
   "n": "n+1",
   "u": "https://www.nplusonemag.com/feed/",
-  "ok": false,
-  "error": "sin entradas",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 200,
   "recientes": 0
  },
  {
@@ -605,7 +605,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 18
+  "recientes": 16
  },
  {
   "n": "The New Yorker",
@@ -698,26 +698,26 @@
  {
   "n": "Counter Craft",
   "u": "https://countercraft.substack.com/feed",
-  "ok": true,
-  "error": null,
-  "entradas": 20,
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "entradas": 0,
   "recientes": 0
  },
  {
   "n": "Embedded",
   "u": "https://embedded.substack.com/feed",
-  "ok": true,
-  "error": null,
-  "entradas": 20,
-  "recientes": 1
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "entradas": 0,
+  "recientes": 0
  },
  {
   "n": "Clone",
   "u": "https://clone.fyi/rss.xml",
   "ok": true,
   "error": null,
-  "entradas": 12,
-  "recientes": 8
+  "entradas": 15,
+  "recientes": 11
  },
  {
   "n": "Ars Technica",
@@ -789,6 +789,6 @@
   "ok": true,
   "error": null,
   "entradas": 24,
-  "recientes": 7
+  "recientes": 6
  }
 ]

@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-18T21:57:26Z",
+"updated": "2026-12-19T01:16:14Z",
 "tops": [
 {
-"d": "2026-12-18T18:49:00Z",
+"d": "2026-12-18T23:14:19Z",
 "s": "Letras Libres",
 "l": "es",
 "t": [
@@ -10,32 +10,142 @@ window.CALCO = {
 "latam",
 "ideas"
 ],
-"h": "Primera navidad sin Maduro",
-"u": "https://letraslibres.com/politica/primera-navidad-sin-maduro/18/12/2026/"
+"h": "Hugo Hiriart: una bibliografía comentada",
+"u": "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026/"
 },
 {
-"d": "2026-12-18T17:00:00Z",
-"s": "AOC",
+"d": "2026-12-18T23:00:40Z",
+"s": "En attendant Nadeau",
 "l": "fr",
 "t": [
 "europa",
-"ideas"
+"letras"
 ],
-"h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
-"u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
+"h": "La ferveur agricole de Jean-Loup Trassard",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/19/la-ferveur-agricole-de-jean-loup-trassard/"
 }
 ],
 "links": [
 {
-"d": "2026-12-18T21:48:47Z",
+"d": "2026-12-19T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Las series de 2026: los tonos radicalmente nuevos y la corta esperanza de vida",
+"u": "https://www.elespanol.com/el-cultural/cine/series/20261219/series-tonos-radicalmente-nuevos-corta-esperanza-vida/1003744500314_0.html"
+},
+{
+"d": "2026-12-19T00:41:42Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Frankfurter Flughafen: Auch ein Weltmeisterschaftsgewinn muss verzollt werden",
-"u": "https://www.zeit.de/news/2026-12/18/auch-ein-weltmeisterschaftsgewinn-muss-verzollt-werden"
+"h": "Unfall an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+"u": "https://www.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg"
+},
+{
+"d": "2026-12-19T00:30:05Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los Monty Python, un divorcio económico... y también político: «Hemos perdido el sentido del humor»",
+"u": "https://www.abc.es/cultura/monty-python-divorcio-tregua-navidad-perdido-sentido-20261218013004-nt.html"
+},
+{
+"d": "2026-12-19T00:03:57Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Bring back the cavalry",
+"u": "https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us"
+},
+{
+"d": "2026-12-18T23:47:42Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Linux app support fixes one of the Googlebooks’ biggest problems",
+"u": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+},
+{
+"d": "2026-12-18T23:23:02Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Chemists turn carbon dioxide from the air into recyclable plastic",
+"u": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+},
+{
+"d": "2026-12-18T23:11:17Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "19 de diciembre de 1936: Versos en la retaguardia valenciana",
+"u": "https://www.zendalibros.com/19-de-diciembre-de-1936-versos-en-la-retaguardia-valenciana/"
+},
+{
+"d": "2026-12-18T23:07:06Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Truman Capote sotto l’albero",
+"u": "https://ilmanifesto.it/truman-capote-sotto-lalbero"
+},
+{
+"d": "2026-12-18T23:00:34Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Un écrivain pour notre temps",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/19/un-ecrivain-pour-notre-temps/"
+},
+{
+"d": "2026-12-18T22:30:05Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Amaral cierra varios círculos en un Sant Jordi entregado a su 'Dolce vita'",
+"u": "https://www.lavanguardia.com/cultura/musica/20261218/11711332/amaral-cierra-circulos-sant-jordi-entregado-dolce-vita.html"
+},
+{
+"d": "2026-12-18T22:06:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Inside LA’s luxury doomsday prep industry",
+"u": "https://www.vanityfair.com/story/los-angeles-luxury-doomsday-preppers?srsltid=AY6E960LPfXfN3ZEtuMDZ4d4hfnHEMJ95d5jlHqTG1C2nE5TAWdTvyKl"
 },
 {
 "d": "2026-12-18T21:35:27Z",
@@ -47,28 +157,6 @@ window.CALCO = {
 ],
 "h": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
 "u": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs"
-},
-{
-"d": "2026-12-18T21:21:34Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The best people in media 2026",
-"u": "https://embedded.substack.com/p/the-best-people-in-media-2026"
-},
-{
-"d": "2026-12-18T21:06:44Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-"u": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
 },
 {
 "d": "2026-12-18T20:46:12Z",
@@ -170,15 +258,16 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/cine/2026-12-18/muere-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos.html"
 },
 {
-"d": "2026-12-18T19:01:12Z",
-"s": "The Verge",
-"l": "en",
+"d": "2026-12-18T18:49:00Z",
+"s": "Letras Libres",
+"l": "es",
 "t": [
-"eeuu",
-"tech"
+"es",
+"latam",
+"ideas"
 ],
-"h": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-"u": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+"h": "Primera navidad sin Maduro",
+"u": "https://letraslibres.com/politica/primera-navidad-sin-maduro/18/12/2026/"
 },
 {
 "d": "2026-12-18T18:41:00Z",
@@ -190,17 +279,6 @@ window.CALCO = {
 ],
 "h": "Neuer Roman von Sabrina Janesch: Drei Frauen und ein bewaffneter Aufstand",
 "u": "https://taz.de/Neuer-Roman-von-Sabrina-Janesch/!6238432/"
-},
-{
-"d": "2026-12-18T18:00:24Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El CCCB hará un remake del cine de Portabella y reflexionará sobre el dormir como arma de resistencia",
-"u": "https://www.lavanguardia.com/cultura/20261218/11712277/cccb-2027-hara-remake-cine-portabella-reflexionara-sobre-dormir-arma-resistencia.html"
 },
 {
 "d": "2026-12-18T18:00:05Z",
@@ -236,17 +314,6 @@ window.CALCO = {
 "u": "https://legrandcontinent.eu/fr/2026/12/18/la-chine-a-industrialise-lecologie-est-ce-la-bonne-strategie/"
 },
 {
-"d": "2026-12-18T17:47:35Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Feliciano Barrios, elegido nuevo director de la Real Academia de la Historia",
-"u": "https://www.elespanol.com/el-cultural/historia/20261218/feliciano-barrios-elegido-nuevo-director-real-academia-historia/1003744500616_0.html"
-},
-{
 "d": "2026-12-18T17:25:09Z",
 "s": "Letras Libres",
 "l": "es",
@@ -271,6 +338,17 @@ window.CALCO = {
 },
 {
 "d": "2026-12-18T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
+"u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
+},
+{
+"d": "2026-12-18T17:00:00Z",
 "s": "Le Figaro",
 "l": "fr",
 "t": [
@@ -279,17 +357,6 @@ window.CALCO = {
 ],
 "h": "Littérature, histoire, essais, BD, religion, contes : la sélection de livres pour Noël du Figaro Littéraire",
 "u": "https://www.lefigaro.fr/livres/litterature-histoire-essais-bd-religion-contes-la-selection-de-livres-pour-noel-du-figaro-litteraire-20261218"
-},
-{
-"d": "2026-12-18T16:52:46Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Lettera aperta per Grazia Deledda",
-"u": "https://ilmanifesto.it/lettera-aperta-per-grazia-deledda"
 },
 {
 "d": "2026-12-18T16:42:52Z",
@@ -301,18 +368,6 @@ window.CALCO = {
 ],
 "h": "Who gets to be a literary critic? What we can learn from John Carey on the anniversary of his death",
 "u": "https://www.commonreader.co.uk/p/who-gets-to-be-a-literary-critic"
-},
-{
-"d": "2026-12-18T16:28:48Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "El respeto y la risa",
-"u": "https://letraslibres.com/politica/el-respeto-y-la-risa/18/12/2026/"
 },
 {
 "d": "2026-12-18T16:04:31Z",
@@ -367,17 +422,6 @@ window.CALCO = {
 ],
 "h": "Flare-Up: The Dubious, Noirlike History of Solar Power",
 "u": "https://www.theparisreview.org/blog/2026/12/18/solar-flare/"
-},
-{
-"d": "2026-12-18T14:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "New website archives thousands of Berghain track IDs",
-"u": "https://ra.co/news/86610"
 },
 {
 "d": "2026-12-18T13:41:19Z",
@@ -598,17 +642,6 @@ window.CALCO = {
 "u": "https://theobjective.com/cultura/cine/2026-12-18/fin-de-semana-de-maraton-de-luis-tosar-en-netflix-las-mejores-peliculas-de-menos-de-120-minutos-para-desconectar-este-invierno-en-casa/"
 },
 {
-"d": "2026-12-18T04:00:48Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Zenda recomienda: Federico. Mi corazón, tu casa, de Antonio Lorente",
-"u": "https://www.zendalibros.com/zenda-recomienda-federico-mi-corazon-tu-casa-de-antonio-lorente/"
-},
-{
 "d": "2026-12-18T02:10:00Z",
 "s": "Doppiozero",
 "l": "it",
@@ -653,15 +686,15 @@ window.CALCO = {
 "u": "https://www.platformer.news/7-predictions-for-2027/"
 },
 {
-"d": "2026-12-18T00:04:10Z",
-"s": "UnHerd",
-"l": "en",
+"d": "2026-12-17T23:00:44Z",
+"s": "En attendant Nadeau",
+"l": "fr",
 "t": [
 "europa",
-"ideas"
+"letras"
 ],
-"h": "Emily Maitlis: two-tier feminist",
-"u": "https://unherd.com/2026/12/emily-maitlis-two-tier-feminist/?edition=us"
+"h": "Transformer la peur en désir",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/18/transformer-la-peur-en-desir/"
 },
 {
 "d": "2026-12-17T22:14:52Z",
@@ -741,6 +774,39 @@ window.CALCO = {
 "u": "https://www.eurozine.com/lettre-ouverte-de-journaux-culturels-europeens-au-sujet-de-la-liberte-dexpression-dans-le-secteur-culturel-tcheque/?utm_source=rss&utm_medium=rss&utm_campaign=lettre-ouverte-de-journaux-culturels-europeens-au-sujet-de-la-liberte-dexpression-dans-le-secteur-culturel-tcheque"
 },
 {
+"d": "2026-12-17T16:05:11Z",
+"s": "Otra Parte",
+"l": "es",
+"t": [
+"latam",
+"letras"
+],
+"h": "Escenas de teatro popular",
+"u": "https://www.revistaotraparte.com/arte/escenas-de-teatro-popular/?utm_source=rss&utm_medium=rss&utm_campaign=escenas-de-teatro-popular"
+},
+{
+"d": "2026-12-17T16:04:00Z",
+"s": "Otra Parte",
+"l": "es",
+"t": [
+"latam",
+"letras"
+],
+"h": "Los domingos",
+"u": "https://www.revistaotraparte.com/cine-y-tv/los-domingos/?utm_source=rss&utm_medium=rss&utm_campaign=los-domingos"
+},
+{
+"d": "2026-12-17T16:03:55Z",
+"s": "Otra Parte",
+"l": "es",
+"t": [
+"latam",
+"letras"
+],
+"h": "Index. Historia de los índices",
+"u": "https://www.revistaotraparte.com/ensayo-teoria/index-historia-de-los-indices/?utm_source=rss&utm_medium=rss&utm_campaign=index-historia-de-los-indices"
+},
+{
 "d": "2026-12-17T15:40:01Z",
 "s": "Noema",
 "l": "en",
@@ -771,6 +837,17 @@ window.CALCO = {
 ],
 "h": "This is how smaller nations can check the AI superpowers",
 "u": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+},
+{
+"d": "2026-12-17T10:41:22Z",
+"s": "Kaminker",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Las tristezas",
+"u": "https://kaminker.es/las-tristezas/?utm_source=rss&utm_medium=rss&utm_campaign=las-tristezas"
 },
 {
 "d": "2026-12-17T10:00:00Z",
@@ -804,37 +881,6 @@ window.CALCO = {
 ],
 "h": "Taryn Simon: un agente del FBI, 42 historias y una memoria familiar",
 "u": "https://elpais.com/babelia/2026-12-17/taryn-simon-un-agente-del-fbi-42-historias-y-una-memoria-familiar.html"
-},
-{
-"d": "2026-12-17T03:01:10Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Seguir empujando",
-"u": "https://seul.ar/seguir-empujando/"
-},
-{
-"d": "2026-12-17T00:00:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "The Uglified World",
-"u": "https://www.equator.org/articles/john-berger-palestine-zionism"
-},
-{
-"d": "2026-12-17T00:00:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "On Duterte Street",
-"u": "https://www.equator.org/articles/duterte-hague-ofw"
 }
 ]
 };
