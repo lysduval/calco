@@ -1,73 +1,161 @@
 window.CALCO = {
-"updated": "2026-12-19T13:13:48Z",
+"updated": "2026-12-19T17:38:09Z",
 "tops": [
 {
-"d": "2026-12-19T12:21:32Z",
-"s": "Seúl",
-"l": "es",
+"d": "2026-12-19T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"latam",
+"europa",
 "ideas"
 ],
-"h": "Este besito es para vos",
-"u": "https://seul.ar/este-besito-es-para-vos/"
+"h": "Que cherches-tu, loup ?",
+"u": "https://aoc.media/fiction/2026/12/19/que-cherches-tu-loup/"
 },
 {
-"d": "2026-12-19T07:22:54Z",
-"s": "Revista Crisis",
+"d": "2026-12-19T13:41:13Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
 "latam",
 "ideas"
 ],
-"h": "la tangente | ¿quién mató a Maradona?",
-"u": "https://revistacrisis.com.ar/notas/la-tangente-quien-mato-a-maradona/"
+"h": "Una máquina del tiempo",
+"u": "https://www.revistaanfibia.com/re-80-una-maquina-del-tiempo/"
 }
 ],
 "links": [
 {
-"d": "2026-12-19T13:06:46Z",
+"d": "2026-12-19T17:31:50Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
+"u": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html"
+},
+{
+"d": "2026-12-19T17:29:15Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Bei Potsdam: Einschränkungen im Fernverkehr nach tödlichem ICE-Unfall",
-"u": "https://www.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt"
+"h": "Bundesliga, 14. Spieltag – Samstag: Leverkusen ist nach klarem Sieg gegen Frankfurt Tabellenführer",
+"u": "https://www.zeit.de/sport/2026-12/bundesliga-bayer-04-leverkusen-eintracht-frankfurt-sv-elversberg-hamburger-sv-mainz-05-1-fc-koeln-fc-augsburg-sc-paderborn-gxe"
 },
 {
-"d": "2026-12-19T13:00:27Z",
-"s": "Le Monde",
-"l": "fr",
+"d": "2026-12-19T17:15:00Z",
+"s": "New Statesman",
+"l": "en",
 "t": [
 "europa",
 "arte"
 ],
-"h": "« Etre un bandit, c’est presque un honneur » : le cinéaste Rabah Ameur-Zaïmeche dévoile ses « paysages alternatifs »",
-"u": "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html"
+"h": "The year Nigel Farage lost his touch",
+"u": "https://www.newstatesman.com/podcasts/sketch-podcast/2026/12/the-year-nigel-farage-lost-his-touch"
 },
 {
-"d": "2026-12-19T13:00:00Z",
+"d": "2026-12-19T17:00:08Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html"
+},
+{
+"d": "2026-12-19T16:53:55Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Klassiker „Endstation Sehnsucht“: Einbruch der Realität",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/endstation-sehnsucht-wie-marlon-brando-mit-schauspielkonventionen-brach-201731343.html"
+},
+{
+"d": "2026-12-19T16:44:51Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Israel’s New Government Is Based on an Illusory Agenda",
+"u": "https://jacobin.com/2026/12/israel-eisenkot-government-gaza-lebanon"
+},
+{
+"d": "2026-12-19T16:39:16Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Olga Pericet y Marco Flores ponen a bailar el espíritu del 27",
+"u": "https://www.abc.es/cultura/teatros/olga-pericet-marco-flores-ponen-bailar-espiritu-20261219172329-nt.html"
+},
+{
+"d": "2026-12-19T16:13:38Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Caye Casas: de “esta película no debería existir” a dirigir en la meca del cine",
+"u": "https://www.lavanguardia.com/cultura/20261219/11712850/caye-casas-pelicula-deberia-existir-dirigir-meca-cine.html"
+},
+{
+"d": "2026-12-19T15:01:10Z",
+"s": "The Common Reader",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Your memory is your mind",
+"u": "https://www.commonreader.co.uk/p/your-memory-is-your-mind"
+},
+{
+"d": "2026-12-19T15:00:00Z",
 "s": "Le Figaro",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "Jean Sévillia : «Paris, ville phare et plus que jamais ville-monde»",
-"u": "https://www.lefigaro.fr/livres/jean-sevillia-paris-ville-phare-et-plus-que-jamais-ville-monde-20261219"
+"h": "Jean-Christophe Buisson : «Ces films mort-nés (et que nous ne regrettons pas tous)»",
+"u": "https://www.lefigaro.fr/livres/jean-christophe-buisson-ces-films-mort-nes-et-que-nous-ne-regrettons-pas-tous-20261219"
 },
 {
-"d": "2026-12-19T13:00:00Z",
+"d": "2026-12-19T15:00:00Z",
 "s": "The Verge",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "Our favorite Installer things of 2026",
-"u": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+"h": "The Verge’s 2026 holiday gift guide for kids",
+"u": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
+},
+{
+"d": "2026-12-19T14:06:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "How we built Hologram",
+"u": "https://www.meta.com/blog/introducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display/?srsltid=AY6E960WbMAmNGjSdp0v1bbs7KV_oRb-yIbCJ0SFCbplfLQm3Ol6jDxq"
 },
 {
 "d": "2026-12-19T12:40:00Z",
@@ -81,15 +169,15 @@ window.CALCO = {
 "u": "https://www.elconfidencial.com/cultura/2026-12-19/elizabeth-holmes-theranos-libro_4478192/"
 },
 {
-"d": "2026-12-19T12:38:06Z",
-"s": "FAZ",
-"l": "de",
+"d": "2026-12-19T12:21:32Z",
+"s": "Seúl",
+"l": "es",
 "t": [
-"europa",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "Roman „Pony Show“: So wie bei Juli Zeh könnte ein Verfahren nicht laufen",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/strafverteidigerin-schork-liest-juli-zehs-ponyshow-accg-201741134.html"
+"h": "Este besito es para vos",
+"u": "https://seul.ar/este-besito-es-para-vos/"
 },
 {
 "d": "2026-12-19T12:15:32Z",
@@ -136,17 +224,6 @@ window.CALCO = {
 "u": "https://lithub.com/lit-hub-weekly-december-14-18-2026/"
 },
 {
-"d": "2026-12-19T11:12:05Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El Prado recupera cuatro importantes piezas del patrimonio español",
-"u": "https://www.abc.es/cultura/arte/prado-recupera-cuatro-importantes-piezas-patrimonio-espanol-20261216011208-nt.html"
-},
-{
 "d": "2026-12-19T11:00:35Z",
 "s": "The Guardian",
 "l": "en",
@@ -156,6 +233,17 @@ window.CALCO = {
 ],
 "h": "‘I was like a moth to a flame when I saw this green neon sign’: Anthony Ginns’ best phone picture",
 "u": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia"
+},
+{
+"d": "2026-12-19T11:00:00Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Más de 40 millones de visualizaciones en Netflix: una película de 1 hora y 36 minutos ambientada en Navidad que fue un éxito y es ideal para una tarde de manta y palomitas",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/19/6b1fc114e85ece0f2e8b457f.html"
 },
 {
 "d": "2026-12-19T11:00:00Z",
@@ -202,15 +290,15 @@ window.CALCO = {
 "u": "https://taz.de/Debuetsoloalbum-von-Anna-McCarthy/!6236225/"
 },
 {
-"d": "2026-12-19T07:23:56Z",
-"s": "La Vanguardia",
+"d": "2026-12-19T07:22:54Z",
+"s": "Revista Crisis",
 "l": "es",
 "t": [
-"es",
-"arte"
+"latam",
+"ideas"
 ],
-"h": "Muere la actriz Geneviève Bujold a los 84 años, intérprete de 'Ana de los mil días' y 'Coma'",
-"u": "https://www.lavanguardia.com/cultura/cine/20261219/11712694/fallece-actriz-canadiense-genevieve-bujold-84-anos.html"
+"h": "la tangente | ¿quién mató a Maradona?",
+"u": "https://revistacrisis.com.ar/notas/la-tangente-quien-mato-a-maradona/"
 },
 {
 "d": "2026-12-19T07:21:03Z",
@@ -235,17 +323,6 @@ window.CALCO = {
 "u": "https://revistacrisis.com.ar/notas/crisis-en-el-aire-274-cronica-de-un-parlamento-domado-muerte-silenciosa-en-ayacucho-y-el-flamante-colectivo-de-macri/"
 },
 {
-"d": "2026-12-19T07:00:00Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La reflexión de Arthur Schopenhauer, filósofo: \"Los primeros cuarenta años de vida nos dan el texto; los treinta siguientes, el comentario\"",
-"u": "https://www.elmundo.es/cultura/literatura/2026/12/19/6b215a0be9cf4aca268b459f.html"
-},
-{
 "d": "2026-12-19T06:36:34Z",
 "s": "Le Grand Continent",
 "l": "fr",
@@ -257,17 +334,6 @@ window.CALCO = {
 "u": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/"
 },
 {
-"d": "2026-12-19T06:00:06Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "« De la mémoire à l’écrit », de Michael Clanchy : histoire d’une grande rupture",
-"u": "https://www.lemonde.fr/livres/article/2026/12/19/de-la-memoire-a-l-ecrit-de-michael-clanchy-histoire-d-une-grande-rupture_6823385_3260.html"
-},
-{
 "d": "2026-12-19T05:41:07Z",
 "s": "Zenda",
 "l": "es",
@@ -277,17 +343,6 @@ window.CALCO = {
 ],
 "h": "Benjamin Lacombe: “Necesitamos libros para vivir”",
 "u": "https://www.zendalibros.com/benjamin-lacombe-necesitamos-libros-para-vivir/"
-},
-{
-"d": "2026-12-19T05:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "The shadow hanging over the grooming gangs inquiry",
-"u": "https://www.newstatesman.com/politics/uk-politics/2026/12/the-shadow-hanging-over-the-grooming-gangs-inquiry"
 },
 {
 "d": "2026-12-19T04:30:01Z",
@@ -411,6 +466,16 @@ window.CALCO = {
 "u": "https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us"
 },
 {
+"d": "2026-12-19T00:00:00Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Finishing the Job",
+"u": "https://www.equator.org/articles/finishing-the-job"
+},
+{
 "d": "2026-12-18T23:14:19Z",
 "s": "Letras Libres",
 "l": "es",
@@ -456,17 +521,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/19/un-ecrivain-pour-notre-temps/"
 },
 {
-"d": "2026-12-18T22:06:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Inside LA’s luxury doomsday prep industry",
-"u": "https://www.vanityfair.com/story/los-angeles-luxury-doomsday-preppers?srsltid=AY6E960LPfXfN3ZEtuMDZ4d4hfnHEMJ95d5jlHqTG1C2nE5TAWdTvyKl"
-},
-{
 "d": "2026-12-18T20:25:17Z",
 "s": "Artforum",
 "l": "en",
@@ -476,17 +530,6 @@ window.CALCO = {
 ],
 "h": "The Sweet Hereafter: At Art Week Tokyo",
 "u": "https://www.artforum.com/columns/art-week-tokyo-2026-1234766116/"
-},
-{
-"d": "2026-12-18T20:21:04Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
-"u": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism"
 },
 {
 "d": "2026-12-18T18:49:00Z",
@@ -533,17 +576,6 @@ window.CALCO = {
 ],
 "h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
 "u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
-},
-{
-"d": "2026-12-18T16:42:52Z",
-"s": "The Common Reader",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Who gets to be a literary critic? What we can learn from John Carey on the anniversary of his death",
-"u": "https://www.commonreader.co.uk/p/who-gets-to-be-a-literary-critic"
 },
 {
 "d": "2026-12-18T16:04:31Z",
@@ -783,94 +815,6 @@ window.CALCO = {
 ],
 "h": "UNA CIUDAD DE MENESUNDAS. MARTA MINUJÍN EN EL REINA SOFÍA",
 "u": "https://artishockrevista.com/2026/12/17/menesunda-marta-minujin-reina-sofia/"
-},
-{
-"d": "2026-12-17T17:03:50Z",
-"s": "Eurozine",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Offener Brief europäischer Kulturzeitschriften zur Meinungsfreiheit im tschechischen Kulturbereich",
-"u": "https://www.eurozine.com/offener-brief-europaischer-kulturzeitschriften-zur-meinungsfreiheit-im-tschechischen-kulturbereich/?utm_source=rss&utm_medium=rss&utm_campaign=offener-brief-europaischer-kulturzeitschriften-zur-meinungsfreiheit-im-tschechischen-kulturbereich"
-},
-{
-"d": "2026-12-17T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Lycéen·ne· s, travailleur·euse·s et indociles !",
-"u": "https://aoc.media/analyse/2026/12/17/lyceen%c2%b7ne%c2%b7-s-travailleur%c2%b7euse%c2%b7s-et-indociles/"
-},
-{
-"d": "2026-12-17T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Vivre sa vie – sur L’Acte de Cloé Korman",
-"u": "https://aoc.media/critique/2026/12/17/vivre-sa-vie-sur-lacte-de-cloe-korman/"
-},
-{
-"d": "2026-12-17T16:47:47Z",
-"s": "Eurozine",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Lettre ouverte de journaux culturels européens au sujet de la liberté d’expression dans le secteur culturel tchèque",
-"u": "https://www.eurozine.com/lettre-ouverte-de-journaux-culturels-europeens-au-sujet-de-la-liberte-dexpression-dans-le-secteur-culturel-tcheque/?utm_source=rss&utm_medium=rss&utm_campaign=lettre-ouverte-de-journaux-culturels-europeens-au-sujet-de-la-liberte-dexpression-dans-le-secteur-culturel-tcheque"
-},
-{
-"d": "2026-12-17T16:05:11Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Escenas de teatro popular",
-"u": "https://www.revistaotraparte.com/arte/escenas-de-teatro-popular/?utm_source=rss&utm_medium=rss&utm_campaign=escenas-de-teatro-popular"
-},
-{
-"d": "2026-12-17T16:04:00Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Los domingos",
-"u": "https://www.revistaotraparte.com/cine-y-tv/los-domingos/?utm_source=rss&utm_medium=rss&utm_campaign=los-domingos"
-},
-{
-"d": "2026-12-17T16:03:55Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Index. Historia de los índices",
-"u": "https://www.revistaotraparte.com/ensayo-teoria/index-historia-de-los-indices/?utm_source=rss&utm_medium=rss&utm_campaign=index-historia-de-los-indices"
-},
-{
-"d": "2026-12-17T15:40:01Z",
-"s": "Noema",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "The End Of Empathy",
-"u": "https://www.noemamag.com/the-end-of-empathy"
 }
 ]
 };
