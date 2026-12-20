@@ -1,6 +1,17 @@
 window.CALCO = {
-"updated": "2026-12-20T16:07:56Z",
+"updated": "2026-12-20T20:02:47Z",
 "tops": [
+{
+"d": "2026-12-20T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "L’État est-il accro au tabac ?",
+"u": "https://aoc.media/analyse/2026/12/20/letat-est-il-accro-au-tabac-2/"
+},
 {
 "d": "2026-12-20T11:25:52Z",
 "s": "Babelia",
@@ -11,41 +22,151 @@ window.CALCO = {
 ],
 "h": "Los 100 mejores del año en ‘¿Qué estás leyendo?’, el podcast de libros de EL PAÍS",
 "u": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html"
-},
-{
-"d": "2026-12-20T11:00:00Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Extractivismo de datos contra la resistencia",
-"u": "https://www.revistaanfibia.com/extractivismo-de-datos-contra-la-resistencia/"
 }
 ],
 "links": [
 {
-"d": "2026-12-20T16:00:21Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "« Cendrillon » réenchantée en podcast sur Radio France, avec une marraine féministe et un prince déconstruit",
-"u": "https://www.lemonde.fr/culture/article/2026/12/20/cendrillon-reenchantee-en-podcast-sur-radio-france-avec-une-marraine-feministe-et-un-prince-deconstruit_6823765_3246.html"
-},
-{
-"d": "2026-12-20T16:00:09Z",
+"d": "2026-12-20T20:00:11Z",
 "s": "Le Monde des livres",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "A la librairie parisienne Le Phénix, Pékin se prend les pieds dans la censure",
-"u": "https://www.lemonde.fr/livres/article/2026/12/20/a-la-librairie-parisienne-le-phenix-pekin-se-prend-les-pieds-dans-la-censure_6823763_3260.html"
+"h": "« Toujours plus que soi » : Erin Manning et la métaphysique du « plus que »",
+"u": "https://www.lemonde.fr/livres/article/2026/12/20/toujours-plus-que-soi-erin-manning-et-la-metaphysique-du-plus-que_6823784_3260.html"
+},
+{
+"d": "2026-12-20T19:51:49Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Korntal-Münchingen: Offenbar Anschlag auf Israelladen bei Ludwigsburg",
+"u": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe"
+},
+{
+"d": "2026-12-20T19:30:05Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "¿Hasta dónde va a llegar la poca vergüenza de expoliadores como Anthropic?",
+"u": "https://www.jotdown.es/2026/12/hasta-donde-va-a-llegar-la-poca-verguenza-de-expoliadores-como-anthropic/"
+},
+{
+"d": "2026-12-20T19:09:45Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La batalla cinematográfica de 'Dunesday' bate un récord en Hollywood",
+"u": "https://www.lavanguardia.com/cultura/20261220/11713456/batalla-cinematografica-dunesday-bate-record-hollywood.html"
+},
+{
+"d": "2026-12-20T19:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Jesse Eisenberg, director de cine, 43 años, recuerda la reacción de Julianne Moore al leer su guion: \"Pensé que me estaba rechazando\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-20/jesse-eisenberg-julianne-moore-1qrt_4487664/"
+},
+{
+"d": "2026-12-20T18:38:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Theaterpremiere am Berliner Maxim Gorki: Die Avantgarde bittet zur Kissenschlacht",
+"u": "https://taz.de/Theaterpremiere-am-Berliner-Maxim-Gorki/!6240047/"
+},
+{
+"d": "2026-12-20T18:32:20Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
+"u": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts"
+},
+{
+"d": "2026-12-20T18:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "ISO: Halston’s Red",
+"u": "https://isoiso.substack.com/p/iso-halstons-red?r=d0e85&utm_campaign=post&utm_medium=email"
+},
+{
+"d": "2026-12-20T18:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The Verge’s 2026 holiday gift guide",
+"u": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+},
+{
+"d": "2026-12-20T17:42:53Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Dani LEvy: Mit Ironie gegen die Weltgeschichte",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/in-kochschule-schwarz-kochen-juden-fuer-den-fuehrer-201774805.html"
+},
+{
+"d": "2026-12-20T17:00:22Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html"
+},
+{
+"d": "2026-12-20T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pour une iconogenèse de gauche",
+"u": "https://aoc.media/opinion/2026/12/20/pour-une-iconogenese-de-gauche-2/"
+},
+{
+"d": "2026-12-20T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Balayette pour le garçon cishet – sur Darya & Dounya de Diaty Diallo",
+"u": "https://aoc.media/critique/2026/12/20/balayette-pour-le-garcon-cishet-sur-darya-dounya-de-diaty-diallo-2/"
 },
 {
 "d": "2026-12-20T15:51:42Z",
@@ -59,59 +180,15 @@ window.CALCO = {
 "u": "https://www.abc.es/cultura/musica/rosana-bate-record-mundial-cantidad-gente-cantando-20261220165142-nt.html"
 },
 {
-"d": "2026-12-20T15:51:08Z",
-"s": "Die Zeit",
-"l": "de",
+"d": "2026-12-20T15:43:55Z",
+"s": "Il Post",
+"l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Notfälle: Zwei Bewohner bei Hauseinsturz in Mittelhessen verletzt",
-"u": "https://www.zeit.de/news/2026-12/20/zwei-bewohner-bei-hauseinsturz-in-mittelhessen-verletzt"
-},
-{
-"d": "2026-12-20T15:28:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Vermächtnis der Gegenkultur: Als die Zivilgesellschaft entstand",
-"u": "https://taz.de/Vermaechtnis-der-Gegenkultur/!6236321/"
-},
-{
-"d": "2026-12-20T15:23:12Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Juan Manuel Rodríguez Tobal: «Homero no redime a Odiseo: lo muestra»",
-"u": "https://www.jotdown.es/2026/12/juan-manuel-rodriguez-tobal-homero-no-redime-a-odiseo-lo-muestra/"
-},
-{
-"d": "2026-12-20T15:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El parque en Almería donde Marvel rodará 'Vengadores: Secret Wars': cerrará dos meses sus puertas al público",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-20/vengadores-secret-wars-rodaje-parque-almeria-1qrt_4487640/"
-},
-{
-"d": "2026-12-20T15:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Young Republicans aren’t sold on J.D. Vance",
-"u": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance"
+"h": "Scalare l’Everest da solo, in inverno e senza ossigeno supplementare",
+"u": "https://www.ilpost.it/2026/12/20/everest-inverno-jost-kobusch/"
 },
 {
 "d": "2026-12-20T14:39:04Z",
@@ -123,17 +200,6 @@ window.CALCO = {
 ],
 "h": "En Serbie, la guerre politique de Poutine change d’échelle",
 "u": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/"
-},
-{
-"d": "2026-12-20T14:31:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Murot-„Tatort“: Bei ihm piept’s wohl",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/geisterhaft-der-wiesbadener-tatort-murot-und-das-gespenst-201771833.html"
 },
 {
 "d": "2026-12-20T14:13:01Z",
@@ -158,17 +224,6 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/cinquante-livres-ecrits-au-crayon-pas-d-ordinateur-des-chevaux-de-trait-wendell-berry-le-dernier-prophete-paysan-de-l-amerique-20261220"
 },
 {
-"d": "2026-12-20T14:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Sonos’ original Ace headphones are a great buy at $120 off",
-"u": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
-},
-{
 "d": "2026-12-20T12:05:36Z",
 "s": "Ars Technica",
 "l": "en",
@@ -180,15 +235,15 @@ window.CALCO = {
 "u": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
 },
 {
-"d": "2026-12-20T12:00:09Z",
-"s": "The Guardian",
-"l": "en",
+"d": "2026-12-20T11:00:00Z",
+"s": "Revista Anfibia",
+"l": "es",
 "t": [
-"europa",
-"letras"
+"latam",
+"ideas"
 ],
-"h": "Need a last-minute Christmas present? The best books to give every type of reader",
-"u": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader"
+"h": "Extractivismo de datos contra la resistencia",
+"u": "https://www.revistaanfibia.com/extractivismo-de-datos-contra-la-resistencia/"
 },
 {
 "d": "2026-12-20T11:00:00Z",
@@ -291,17 +346,6 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/politics/2026/12/brexit-voters-should-want-britain-back-in-europe"
 },
 {
-"d": "2026-12-20T05:00:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La mejor Barcelona resucita con escudella",
-"u": "https://www.lavanguardia.com/cultura/20261220/11712891/mejor-barcelona-resucita-escudella.html"
-},
-{
 "d": "2026-12-20T04:30:00Z",
 "s": "The Objective",
 "l": "es",
@@ -379,17 +423,6 @@ window.CALCO = {
 "u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 },
 {
-"d": "2026-12-19T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Que cherches-tu, loup ?",
-"u": "https://aoc.media/fiction/2026/12/19/que-cherches-tu-loup/"
-},
-{
 "d": "2026-12-19T15:01:10Z",
 "s": "The Common Reader",
 "l": "en",
@@ -410,17 +443,6 @@ window.CALCO = {
 ],
 "h": "Una máquina del tiempo",
 "u": "https://www.revistaanfibia.com/re-80-una-maquina-del-tiempo/"
-},
-{
-"d": "2026-12-19T12:03:00Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "In Cina il nuovo “Dune” ha problemi ancora prima di uscire",
-"u": "https://www.ilpost.it/2026/12/19/dune-cina/"
 },
 {
 "d": "2026-12-19T12:00:00Z",
@@ -608,40 +630,6 @@ window.CALCO = {
 ],
 "h": "The Sweet Hereafter: At Art Week Tokyo",
 "u": "https://www.artforum.com/columns/art-week-tokyo-2026-1234766116/"
-},
-{
-"d": "2026-12-18T18:49:00Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Primera navidad sin Maduro",
-"u": "https://letraslibres.com/politica/primera-navidad-sin-maduro/18/12/2026/"
-},
-{
-"d": "2026-12-18T18:00:00Z",
-"s": "Stratechery",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "2026.51: Widgets and Workbenches",
-"u": "https://stratechery.com/2026/widgets-and-workbenches/"
-},
-{
-"d": "2026-12-18T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
-"u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
 }
 ]
 };
