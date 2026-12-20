@@ -1,41 +1,205 @@
 window.CALCO = {
-"updated": "2026-12-20T10:48:25Z",
+"updated": "2026-12-20T16:07:56Z",
 "tops": [
 {
-"d": "2026-12-20T09:15:51Z",
-"s": "Letras Libres",
+"d": "2026-12-20T11:25:52Z",
+"s": "Babelia",
 "l": "es",
 "t": [
 "es",
-"latam",
-"ideas"
+"letras"
 ],
-"h": "Dios en nuestro tiempo | Ernesto Castro y Luis Miller",
-"u": "https://letraslibres.com/politica/dios-en-nuestro-tiempo-ernesto-castro-y-luis-miller/20/12/2026/"
+"h": "Los 100 mejores del año en ‘¿Qué estás leyendo?’, el podcast de libros de EL PAÍS",
+"u": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html"
 },
 {
-"d": "2026-12-20T07:00:41Z",
-"s": "Seúl",
+"d": "2026-12-20T11:00:00Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
 "latam",
 "ideas"
 ],
-"h": "Un obrero peronista en la Rusia de Stalin",
-"u": "https://seul.ar/huyen-baules-asilados-urss/"
+"h": "Extractivismo de datos contra la resistencia",
+"u": "https://www.revistaanfibia.com/extractivismo-de-datos-contra-la-resistencia/"
 }
 ],
 "links": [
 {
-"d": "2026-12-20T10:37:24Z",
+"d": "2026-12-20T16:00:21Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "« Cendrillon » réenchantée en podcast sur Radio France, avec une marraine féministe et un prince déconstruit",
+"u": "https://www.lemonde.fr/culture/article/2026/12/20/cendrillon-reenchantee-en-podcast-sur-radio-france-avec-une-marraine-feministe-et-un-prince-deconstruit_6823765_3246.html"
+},
+{
+"d": "2026-12-20T16:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "A la librairie parisienne Le Phénix, Pékin se prend les pieds dans la censure",
+"u": "https://www.lemonde.fr/livres/article/2026/12/20/a-la-librairie-parisienne-le-phenix-pekin-se-prend-les-pieds-dans-la-censure_6823763_3260.html"
+},
+{
+"d": "2026-12-20T15:51:42Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Rosana bate el record mundial de cantidad de gente cantando un villancico a la vez",
+"u": "https://www.abc.es/cultura/musica/rosana-bate-record-mundial-cantidad-gente-cantando-20261220165142-nt.html"
+},
+{
+"d": "2026-12-20T15:51:08Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Gasspeicher: Branchenverband sieht Gasversorgung für diesen Winter gesichert",
-"u": "https://www.zeit.de/wirtschaft/2026-12/gasspeicher-fuellstand-gasversorgung-bundesnetzagentur-ines-reiche-gxe"
+"h": "Notfälle: Zwei Bewohner bei Hauseinsturz in Mittelhessen verletzt",
+"u": "https://www.zeit.de/news/2026-12/20/zwei-bewohner-bei-hauseinsturz-in-mittelhessen-verletzt"
+},
+{
+"d": "2026-12-20T15:28:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Vermächtnis der Gegenkultur: Als die Zivilgesellschaft entstand",
+"u": "https://taz.de/Vermaechtnis-der-Gegenkultur/!6236321/"
+},
+{
+"d": "2026-12-20T15:23:12Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Juan Manuel Rodríguez Tobal: «Homero no redime a Odiseo: lo muestra»",
+"u": "https://www.jotdown.es/2026/12/juan-manuel-rodriguez-tobal-homero-no-redime-a-odiseo-lo-muestra/"
+},
+{
+"d": "2026-12-20T15:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El parque en Almería donde Marvel rodará 'Vengadores: Secret Wars': cerrará dos meses sus puertas al público",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-20/vengadores-secret-wars-rodaje-parque-almeria-1qrt_4487640/"
+},
+{
+"d": "2026-12-20T15:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Young Republicans aren’t sold on J.D. Vance",
+"u": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance"
+},
+{
+"d": "2026-12-20T14:39:04Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "En Serbie, la guerre politique de Poutine change d’échelle",
+"u": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/"
+},
+{
+"d": "2026-12-20T14:31:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Murot-„Tatort“: Bei ihm piept’s wohl",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/geisterhaft-der-wiesbadener-tatort-murot-und-das-gespenst-201771833.html"
+},
+{
+"d": "2026-12-20T14:13:01Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Communists for Democracy",
+"u": "https://jacobin.com/2026/12/communists-for-democracy"
+},
+{
+"d": "2026-12-20T14:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Cinquante livres écrits au crayon, pas d’ordinateur, des chevaux de trait : Wendell Berry, le dernier prophète paysan de l’Amérique",
+"u": "https://www.lefigaro.fr/livres/cinquante-livres-ecrits-au-crayon-pas-d-ordinateur-des-chevaux-de-trait-wendell-berry-le-dernier-prophete-paysan-de-l-amerique-20261220"
+},
+{
+"d": "2026-12-20T14:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Sonos’ original Ace headphones are a great buy at $120 off",
+"u": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
+},
+{
+"d": "2026-12-20T12:05:36Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+"u": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+},
+{
+"d": "2026-12-20T12:00:09Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Need a last-minute Christmas present? The best books to give every type of reader",
+"u": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader"
+},
+{
+"d": "2026-12-20T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Jonathan Lethem on the Iconography of the Hardboiled Detective",
+"u": "https://www.newyorker.com/books/this-week-in-fiction/jonathan-lethem-12-28-26"
 },
 {
 "d": "2026-12-20T10:07:52Z",
@@ -49,17 +213,6 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/2026-12-20/el-ajedrez-de-arena-un-ensayo-para-aprender-y-gozar-con-los-variados-matices-de-la-lidia.html"
 },
 {
-"d": "2026-12-20T09:55:15Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Kolumne „Zurück zur Natur“: Verlässt der Hirsch seinen Bezirk, müssen Jäger schießen",
-"u": "https://www.faz.net/aktuell/feuilleton/kolumnen/warum-rothirsche-in-deutschland-nicht-frei-wandern-duerfen-accg-201778977.html"
-},
-{
 "d": "2026-12-20T09:34:05Z",
 "s": "La Marea",
 "l": "es",
@@ -69,6 +222,18 @@ window.CALCO = {
 ],
 "h": "Arqueología de la desmemoria",
 "u": "https://www.lamarea.com/2026/12/20/valeria-luiselli-principio-medio-fin/"
+},
+{
+"d": "2026-12-20T09:15:51Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Dios en nuestro tiempo | Ernesto Castro y Luis Miller",
+"u": "https://letraslibres.com/politica/dios-en-nuestro-tiempo-ernesto-castro-y-luis-miller/20/12/2026/"
 },
 {
 "d": "2026-12-20T09:09:07Z",
@@ -82,48 +247,15 @@ window.CALCO = {
 "u": "https://www.nzz.ch/feuilleton/ein-roadmovie-nach-christian-kracht-neues-von-felix-blume-der-frueher-kollegah-hiess-und-dada-im-cabaret-voltaire-die-kulturtipps-der-nzz-am-sonntag-ld.10094603"
 },
 {
-"d": "2026-12-20T09:00:09Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html"
-},
-{
-"d": "2026-12-20T08:00:12Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Deux livres reviennent sur le destin tragique de Corinne Luchaire, actrice et fille du journaliste collaborationniste Jean Luchaire",
-"u": "https://www.lemonde.fr/livres/article/2026/12/20/deux-livres-reviennent-sur-le-destin-tragique-de-corinne-luchaire-actrice-et-fille-du-journaliste-collaborationniste-jean-luchaire_6823719_3260.html"
-},
-{
-"d": "2026-12-20T08:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Sophie Marceau : «Aujourd’hui, l’écriture remplit ma vie»",
-"u": "https://www.lefigaro.fr/livres/sophie-marceau-aujourd-hui-l-ecriture-remplit-ma-vie-20261220"
-},
-{
 "d": "2026-12-20T07:00:41Z",
-"s": "Jot Down",
+"s": "Seúl",
 "l": "es",
 "t": [
-"es",
+"latam",
 "ideas"
 ],
-"h": "Junji Ito: «Me gustaría tener sueños que me dieran un poco más de miedo»",
-"u": "https://www.jotdown.es/2026/12/junji-ito-entrevista/"
+"h": "Un obrero peronista en la Rusia de Stalin",
+"u": "https://seul.ar/huyen-baules-asilados-urss/"
 },
 {
 "d": "2026-12-20T07:00:27Z",
@@ -146,17 +278,6 @@ window.CALCO = {
 ],
 "h": "Jonathan Franzen",
 "u": "https://seul.ar/jonathan-franzen/"
-},
-{
-"d": "2026-12-20T06:01:00Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
-"u": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive"
 },
 {
 "d": "2026-12-20T05:04:00Z",
@@ -203,28 +324,6 @@ window.CALCO = {
 "u": "https://www.zendalibros.com/enrique-san-francisco-el-acrata-del-sarcasmo-y-el-individualismo/"
 },
 {
-"d": "2026-12-20T04:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "No amamos a Letizia, pero hemos aprendido a respetarla",
-"u": "https://www.elconfidencial.com/cultura/2026-12-20/no-amamos-a-letizia-pero-hemos-aprendido-a-respetarla_4484683/"
-},
-{
-"d": "2026-12-20T03:29:47Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El Met recorre quince años de vida y creación compartida entre Krasner y Pollock",
-"u": "https://www.abc.es/cultura/arte/met-recorre-quince-anos-vida-creacion-compartida-20261217042947-nt.html"
-},
-{
 "d": "2026-12-20T00:47:52Z",
 "s": "El Cultural",
 "l": "es",
@@ -269,17 +368,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
 },
 {
-"d": "2026-12-19T21:46:30Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-"u": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
-},
-{
 "d": "2026-12-19T21:36:11Z",
 "s": "Artishock",
 "l": "es",
@@ -291,50 +379,6 @@ window.CALCO = {
 "u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 },
 {
-"d": "2026-12-19T20:16:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Genoss*innen, lest!: Ein grünes Sofa für alle",
-"u": "https://taz.de/Genossinnen-lest/!6236231/"
-},
-{
-"d": "2026-12-19T19:01:59Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "What Is Luigi Mangione a Symbol of Now?",
-"u": "https://www.newyorker.com/culture/critics-notebook/what-is-luigi-mangione-a-symbol-of-now"
-},
-{
-"d": "2026-12-19T18:40:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Tech veteran Tristan Walker’s next act is an anti-tech trade school",
-"u": "https://www.fastcompany.com/91619040/tristan-walker-heirloom-leatherworking-trade-school"
-},
-{
-"d": "2026-12-19T18:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-"u": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
-},
-{
 "d": "2026-12-19T17:00:00Z",
 "s": "AOC",
 "l": "fr",
@@ -344,17 +388,6 @@ window.CALCO = {
 ],
 "h": "Que cherches-tu, loup ?",
 "u": "https://aoc.media/fiction/2026/12/19/que-cherches-tu-loup/"
-},
-{
-"d": "2026-12-19T16:44:51Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Israel’s New Government Is Based on an Illusory Agenda",
-"u": "https://jacobin.com/2026/12/israel-eisenkot-government-gaza-lebanon"
 },
 {
 "d": "2026-12-19T15:01:10Z",
@@ -434,17 +467,6 @@ window.CALCO = {
 "u": "https://revistacrisis.com.ar/notas/crisis-internacional-la-soberania-y-el-poder-tecnologico-en-el-cono-sur/"
 },
 {
-"d": "2026-12-19T06:36:34Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Sous Xi, la recomposition des élites chinoises fragilise le régime",
-"u": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/"
-},
-{
 "d": "2026-12-19T04:30:01Z",
 "s": "Babelia",
 "l": "es",
@@ -487,17 +509,6 @@ window.CALCO = {
 ],
 "h": "Carla Lonzi: Cómo es posible que una mujer sepa pensar así",
 "u": "https://elpais.com/babelia/2026-12-19/carla-lonzi-como-es-posible-que-una-mujer-sepa-pensar-asi.html"
-},
-{
-"d": "2026-12-19T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Esta es tu casa’, sótanos y pasadizos del miedo",
-"u": "https://elpais.com/babelia/2026-12-19/esta-es-tu-casa-sotanos-y-pasadizos-del-miedo.html"
 },
 {
 "d": "2026-12-19T02:10:00Z",
@@ -631,80 +642,6 @@ window.CALCO = {
 ],
 "h": "Nanni Moretti : « Dans le monde d’aujourd’hui, il importe de ne pas renoncer à la joie »",
 "u": "https://aoc.media/entretien/2026/12/18/nanni-moretti-dans-le-monde-daujourdhui-il-importe-de-ne-pas-renoncer-a-la-joie/"
-},
-{
-"d": "2026-12-18T15:33:10Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Soy tuyo",
-"u": "https://www.revistaanfibia.com/soy-tuyo-acuerdo-comercio-inversion-reciprocos-argentina-estados-unidos/"
-},
-{
-"d": "2026-12-18T15:15:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "A new generation is reclaiming the Bedouin tattoos that inspired Dune",
-"u": "https://www.dazeddigital.com/beauty/article/71568/1/the-history-of-dune-part-three-bedouin-tattoo-trend?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-new-generation-is-reclaiming-the-bedouin-tattoos-that-inspired-dune"
-},
-{
-"d": "2026-12-18T15:00:17Z",
-"s": "The Paris Review",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Flare-Up: The Dubious, Noirlike History of Solar Power",
-"u": "https://www.theparisreview.org/blog/2026/12/18/solar-flare/"
-},
-{
-"d": "2026-12-18T13:10:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Download: Changing Hollywood’s longevity narrative",
-"u": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
-},
-{
-"d": "2026-12-18T12:59:00Z",
-"s": "The Baffler",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Involuntary Hyperfocus",
-"u": "https://thebaffler.com/fiction/involuntary-hyperfocus-grimstad?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed"
-},
-{
-"d": "2026-12-18T11:42:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "“Like a Fragmented Fairy Tale”: Inside Tyler Udall’s Garden of Good",
-"u": "https://www.anothermag.com/art-photography/17709/tyler-udall-garden-of-good-interview-photo-book"
-},
-{
-"d": "2026-12-18T11:00:00Z",
-"s": "Aeon",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Doulas at the threshold",
-"u": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
 }
 ]
 };
