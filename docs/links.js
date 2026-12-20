@@ -1,51 +1,139 @@
 window.CALCO = {
-"updated": "2026-12-19T23:53:34Z",
+"updated": "2026-12-20T04:56:35Z",
 "tops": [
 {
-"d": "2026-12-19T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Que cherches-tu, loup ?",
-"u": "https://aoc.media/fiction/2026/12/19/que-cherches-tu-loup/"
-},
-{
-"d": "2026-12-19T13:41:13Z",
-"s": "Revista Anfibia",
+"d": "2026-12-20T00:06:22Z",
+"s": "Revista Crisis",
 "l": "es",
 "t": [
 "latam",
 "ideas"
 ],
-"h": "Una máquina del tiempo",
-"u": "https://www.revistaanfibia.com/re-80-una-maquina-del-tiempo/"
+"h": "las urnas y las calles en España",
+"u": "https://revistacrisis.com.ar/notas/las-urnas-y-las-calles-en-espana/"
+},
+{
+"d": "2026-12-19T21:36:11Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
+"u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 }
 ],
 "links": [
 {
-"d": "2026-12-19T23:48:35Z",
+"d": "2026-12-20T04:47:02Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Israel: Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
-"u": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv"
+"h": "Fotografie: Bilder des Tages",
+"u": "https://www.zeit.de/news/2026-12/20/bilder-des-tages"
 },
 {
-"d": "2026-12-19T23:30:51Z",
+"d": "2026-12-20T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Gregorio Prieto, el artista de la Generación del 27 a quien ‘La bola negra’ sacó de su letargo",
+"u": "https://elpais.com/cultura/2026-12-20/gregorio-prieto-el-artista-de-la-generacion-del-27-a-quien-la-bola-negra-saco-de-su-letargo.html"
+},
+{
+"d": "2026-12-20T04:30:00Z",
 "s": "The Objective",
 "l": "es",
 "t": [
 "es",
 "letras"
 ],
-"h": "‘La bola negra’, premio Forqué a la mejor película",
-"u": "https://theobjective.com/cultura/cine/2026-12-20/bola-negra-forque-mejor-pelicula/"
+"h": "Penélope Cruz (52 años): «De niña éramos un poco hippies. Andábamos desnudos y limpiábamos escuchando ópera. Mi madre era peluquera y mi padre, mecánico»",
+"u": "https://theobjective.com/gente/2026-12-20/penelope-cruz-52-anos-de-nina-eramos-un-poco-hippies-andabamos-desnudos-y-limpiabamos-escuchando-opera-mi-madre-era-peluquera-y-mi-padre-mecanico/"
+},
+{
+"d": "2026-12-20T04:30:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La Vanguardia escoge los libros del 2026",
+"u": "https://www.lavanguardia.com/cultura/20261220/11712259/vanguardia-escoge-libros-2026.html"
+},
+{
+"d": "2026-12-20T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Eurotrash» als Roadmovie, Neues von Rapper Kollegah und Dada-Ausstellung im Cabaret Voltaire: Die Kulturtipps der NZZ am Sonntag",
+"u": "https://www.nzz.ch/feuilleton/ein-roadmovie-nach-christian-kracht-neues-von-felix-blume-der-frueher-kollegah-hiess-und-dada-im-cabaret-voltaire-die-kulturtipps-der-nzz-am-sonntag-ld.10094603"
+},
+{
+"d": "2026-12-20T04:00:55Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Enrique San Francisco, el ácrata del sarcasmo y el individualismo",
+"u": "https://www.zendalibros.com/enrique-san-francisco-el-acrata-del-sarcasmo-y-el-individualismo/"
+},
+{
+"d": "2026-12-20T04:00:24Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Nos choix de documentaires à voir en replay : Pierre Arditi, Catherine Leroy, maxi-rongeurs et mini-photos",
+"u": "https://www.lemonde.fr/culture/article/2026/12/20/nos-choix-de-documentaires-a-voir-en-replay-pierre-arditi-catherine-leroy-maxi-rongeurs-et-mini-photos_6823613_3246.html"
+},
+{
+"d": "2026-12-20T04:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La película española más incómoda de la década ha conquistado a Hollywood y tendrá su propio 'remake'",
+"u": "https://www.elconfidencial.com/cultura/2026-12-20/la-mesita-del-comedor-curry-barker_4487386/"
+},
+{
+"d": "2026-12-20T03:29:47Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El Met recorre quince años de vida y creación compartida entre Krasner y Pollock",
+"u": "https://www.abc.es/cultura/arte/met-recorre-quince-anos-vida-creacion-compartida-20261217042947-nt.html"
+},
+{
+"d": "2026-12-20T00:47:52Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Lo mejor de la danza de 2026: el año de las grandes creaciones españolas y la resistencia en el escenario",
+"u": "https://www.elespanol.com/el-cultural/escenarios/danza/20261220/mejor-danza-ano-grandes-creaciones-espanolas-resistencia-escenario/1003744496034_0.html"
 },
 {
 "d": "2026-12-19T23:29:41Z",
@@ -59,72 +147,6 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/se-la-minaccia-dellarticolo-7-comincia-a-diventare-un-ricordo-per-lungheria"
 },
 {
-"d": "2026-12-19T23:27:19Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "‘La bola negra’ gana el Forqué a mejor película y ‘El ser querido’ se lleva las interpretaciones",
-"u": "https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html"
-},
-{
-"d": "2026-12-19T23:12:44Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "'La bola negra', mejor película en unos Forqué que premian las interpretaciones de 'El ser querido'",
-"u": "https://www.abc.es/cultura/bola-negra-mejor-pelicula-forque-premian-interpretaciones-20261219234200-nt.html"
-},
-{
-"d": "2026-12-19T23:11:28Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "20 de diciembre de 1936: Mitin en Alicante de la Montseny",
-"u": "https://www.zendalibros.com/20-de-diciembre-de-1936-mitin-en-alicante-de-la-montseny/"
-},
-{
-"d": "2026-12-19T22:47:08Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
-"u": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html"
-},
-{
-"d": "2026-12-19T22:46:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "'La bola negra' triunfa en los Forqué con el premio a la mejor película",
-"u": "https://www.elconfidencial.com/cultura/2026-12-19/premios-forque-cine-espanol-1tps_4488578/"
-},
-{
-"d": "2026-12-19T22:34:07Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "'La bola negra' y la serie 'El castillo' se imponen en los Premios Forqué 2026",
-"u": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html"
-},
-{
 "d": "2026-12-19T21:46:30Z",
 "s": "Ars Technica",
 "l": "en",
@@ -134,17 +156,6 @@ window.CALCO = {
 ],
 "h": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
 "u": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
-},
-{
-"d": "2026-12-19T21:36:11Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
-"u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 },
 {
 "d": "2026-12-19T20:45:00Z",
@@ -202,14 +213,14 @@ window.CALCO = {
 "u": "https://www.fastcompany.com/91619040/tristan-walker-heirloom-leatherworking-trade-school"
 },
 {
-"d": "2026-12-19T18:00:08Z",
+"d": "2026-12-19T18:00:07Z",
 "s": "Le Monde des livres",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "Rencontre avec Nadja, créatrice du mythique album « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
+"h": "Rencontre avec Nadja, créatrice du mythique livre « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
 "u": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html"
 },
 {
@@ -235,15 +246,15 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/podcasts/sketch-podcast/2026/12/the-year-nigel-farage-lost-his-touch"
 },
 {
-"d": "2026-12-19T17:00:08Z",
-"s": "Le Monde",
+"d": "2026-12-19T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html"
+"h": "Que cherches-tu, loup ?",
+"u": "https://aoc.media/fiction/2026/12/19/que-cherches-tu-loup/"
 },
 {
 "d": "2026-12-19T16:44:51Z",
@@ -279,6 +290,17 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/jean-christophe-buisson-ces-films-mort-nes-et-que-nous-ne-regrettons-pas-tous-20261219"
 },
 {
+"d": "2026-12-19T13:41:13Z",
+"s": "Revista Anfibia",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Una máquina del tiempo",
+"u": "https://www.revistaanfibia.com/re-80-una-maquina-del-tiempo/"
+},
+{
 "d": "2026-12-19T12:21:32Z",
 "s": "Seúl",
 "l": "es",
@@ -310,17 +332,6 @@ window.CALCO = {
 ],
 "h": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
 "u": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/"
-},
-{
-"d": "2026-12-19T11:40:44Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Jan Böhmermann verabschiedet sich in seiner Late-Night-Show: «Wer ich bin, verlangt keine Entschuldigung!»",
-"u": "https://www.nzz.ch/feuilleton/jan-boehmermann-verabschiedet-sich-in-seiner-late-night-show-wer-ich-bin-verlangt-keine-entschuldigung-ld.10096575"
 },
 {
 "d": "2026-12-19T11:30:50Z",
@@ -387,17 +398,6 @@ window.CALCO = {
 ],
 "h": "crisis internacional | la soberanía y el poder tecnológico en el cono sur",
 "u": "https://revistacrisis.com.ar/notas/crisis-internacional-la-soberania-y-el-poder-tecnologico-en-el-cono-sur/"
-},
-{
-"d": "2026-12-19T07:18:49Z",
-"s": "Revista Crisis",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "crisis en el aire #274 | crónica de un parlamento domado, muerte silenciosa en ayacucho y el flamante colectivo de macri",
-"u": "https://revistacrisis.com.ar/notas/crisis-en-el-aire-274-cronica-de-un-parlamento-domado-muerte-silenciosa-en-ayacucho-y-el-flamante-colectivo-de-macri/"
 },
 {
 "d": "2026-12-19T06:36:34Z",
@@ -530,6 +530,28 @@ window.CALCO = {
 ],
 "h": "Hugo Hiriart: una bibliografía comentada",
 "u": "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026/"
+},
+{
+"d": "2026-12-18T23:00:40Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "La ferveur agricole de Jean-Loup Trassard",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/19/la-ferveur-agricole-de-jean-loup-trassard/"
+},
+{
+"d": "2026-12-18T23:00:34Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Un écrivain pour notre temps",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/19/un-ecrivain-pour-notre-temps/"
 },
 {
 "d": "2026-12-18T20:25:17Z",
@@ -760,17 +782,6 @@ window.CALCO = {
 ],
 "h": "Europe’s most active deeptech investors of 2026",
 "u": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/"
-},
-{
-"d": "2026-12-18T01:22:44Z",
-"s": "Platformer",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "7 predictions for 2027",
-"u": "https://www.platformer.news/7-predictions-for-2027/"
 }
 ]
 };

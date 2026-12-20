@@ -5,7 +5,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 18
+  "recientes": 16
  },
  {
   "n": "El País",
@@ -13,15 +13,15 @@
   "ok": true,
   "error": null,
   "entradas": 38,
-  "recientes": 19
+  "recientes": 16
  },
  {
   "n": "El País",
   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/opinion/portada",
   "ok": true,
   "error": null,
-  "entradas": 26,
-  "recientes": 21
+  "entradas": 25,
+  "recientes": 20
  },
  {
   "n": "El País",
@@ -29,7 +29,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 4
+  "recientes": 6
  },
  {
   "n": "Kaminker",
@@ -93,7 +93,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 7
+  "recientes": 15
  },
  {
   "n": "ABC Cultura",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 54
+  "recientes": 56
  },
  {
   "n": "El Confidencial",
@@ -180,8 +180,8 @@
   "u": "https://revistacrisis.com.ar/feed/",
   "ok": true,
   "error": null,
-  "entradas": 1928,
-  "recientes": 3
+  "entradas": 1929,
+  "recientes": 4
  },
  {
   "n": "Nexos",
@@ -258,10 +258,10 @@
  {
   "n": "En attendant Nadeau",
   "u": "https://www.en-attendant-nadeau.fr/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 1000,
+  "recientes": 2
  },
  {
   "n": "Diacritik",
@@ -285,7 +285,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 9
+  "recientes": 7
  },
  {
   "n": "Le Monde",
@@ -333,7 +333,7 @@
   "ok": true,
   "error": null,
   "entradas": 59,
-  "recientes": 12
+  "recientes": 14
  },
  {
   "n": "Die Zeit",
@@ -365,7 +365,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 6
+  "recientes": 3
  },
  {
   "n": "Il Foglio",
@@ -461,7 +461,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 8
+  "recientes": 4
  },
  {
   "n": "The Critic",
@@ -765,7 +765,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Stratechery",
