@@ -1,51 +1,184 @@
 window.CALCO = {
-"updated": "2026-12-20T04:56:35Z",
+"updated": "2026-12-20T10:48:25Z",
 "tops": [
 {
-"d": "2026-12-20T00:06:22Z",
-"s": "Revista Crisis",
+"d": "2026-12-20T09:15:51Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Dios en nuestro tiempo | Ernesto Castro y Luis Miller",
+"u": "https://letraslibres.com/politica/dios-en-nuestro-tiempo-ernesto-castro-y-luis-miller/20/12/2026/"
+},
+{
+"d": "2026-12-20T07:00:41Z",
+"s": "Seúl",
 "l": "es",
 "t": [
 "latam",
 "ideas"
 ],
-"h": "las urnas y las calles en España",
-"u": "https://revistacrisis.com.ar/notas/las-urnas-y-las-calles-en-espana/"
-},
-{
-"d": "2026-12-19T21:36:11Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
-"u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
+"h": "Un obrero peronista en la Rusia de Stalin",
+"u": "https://seul.ar/huyen-baules-asilados-urss/"
 }
 ],
 "links": [
 {
-"d": "2026-12-20T04:47:02Z",
+"d": "2026-12-20T10:37:24Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Fotografie: Bilder des Tages",
-"u": "https://www.zeit.de/news/2026-12/20/bilder-des-tages"
+"h": "Gasspeicher: Branchenverband sieht Gasversorgung für diesen Winter gesichert",
+"u": "https://www.zeit.de/wirtschaft/2026-12/gasspeicher-fuellstand-gasversorgung-bundesnetzagentur-ines-reiche-gxe"
 },
 {
-"d": "2026-12-20T04:30:01Z",
+"d": "2026-12-20T10:07:52Z",
 "s": "El País",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "Gregorio Prieto, el artista de la Generación del 27 a quien ‘La bola negra’ sacó de su letargo",
-"u": "https://elpais.com/cultura/2026-12-20/gregorio-prieto-el-artista-de-la-generacion-del-27-a-quien-la-bola-negra-saco-de-su-letargo.html"
+"h": "‘El ajedrez de arena’, un ensayo para aprender y gozar con los variados matices de la lidia",
+"u": "https://elpais.com/cultura/2026-12-20/el-ajedrez-de-arena-un-ensayo-para-aprender-y-gozar-con-los-variados-matices-de-la-lidia.html"
+},
+{
+"d": "2026-12-20T09:55:15Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kolumne „Zurück zur Natur“: Verlässt der Hirsch seinen Bezirk, müssen Jäger schießen",
+"u": "https://www.faz.net/aktuell/feuilleton/kolumnen/warum-rothirsche-in-deutschland-nicht-frei-wandern-duerfen-accg-201778977.html"
+},
+{
+"d": "2026-12-20T09:34:05Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Arqueología de la desmemoria",
+"u": "https://www.lamarea.com/2026/12/20/valeria-luiselli-principio-medio-fin/"
+},
+{
+"d": "2026-12-20T09:09:07Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Eurotrash» als Roadmovie, Neues von Rapper Kollegah und Dada-Ausstellung im Cabaret Voltaire: Die Kulturtipps der NZZ am Sonntag",
+"u": "https://www.nzz.ch/feuilleton/ein-roadmovie-nach-christian-kracht-neues-von-felix-blume-der-frueher-kollegah-hiess-und-dada-im-cabaret-voltaire-die-kulturtipps-der-nzz-am-sonntag-ld.10094603"
+},
+{
+"d": "2026-12-20T09:00:09Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html"
+},
+{
+"d": "2026-12-20T08:00:12Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Deux livres reviennent sur le destin tragique de Corinne Luchaire, actrice et fille du journaliste collaborationniste Jean Luchaire",
+"u": "https://www.lemonde.fr/livres/article/2026/12/20/deux-livres-reviennent-sur-le-destin-tragique-de-corinne-luchaire-actrice-et-fille-du-journaliste-collaborationniste-jean-luchaire_6823719_3260.html"
+},
+{
+"d": "2026-12-20T08:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Sophie Marceau : «Aujourd’hui, l’écriture remplit ma vie»",
+"u": "https://www.lefigaro.fr/livres/sophie-marceau-aujourd-hui-l-ecriture-remplit-ma-vie-20261220"
+},
+{
+"d": "2026-12-20T07:00:41Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Junji Ito: «Me gustaría tener sueños que me dieran un poco más de miedo»",
+"u": "https://www.jotdown.es/2026/12/junji-ito-entrevista/"
+},
+{
+"d": "2026-12-20T07:00:27Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "La herencia del tío Javo",
+"u": "https://seul.ar/herencia-milei-economia/"
+},
+{
+"d": "2026-12-20T07:00:25Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Jonathan Franzen",
+"u": "https://seul.ar/jonathan-franzen/"
+},
+{
+"d": "2026-12-20T06:01:00Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+"u": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive"
+},
+{
+"d": "2026-12-20T05:04:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Brexit voters should want Britain back in Europe",
+"u": "https://www.newstatesman.com/politics/2026/12/brexit-voters-should-want-britain-back-in-europe"
+},
+{
+"d": "2026-12-20T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La mejor Barcelona resucita con escudella",
+"u": "https://www.lavanguardia.com/cultura/20261220/11712891/mejor-barcelona-resucita-escudella.html"
 },
 {
 "d": "2026-12-20T04:30:00Z",
@@ -59,28 +192,6 @@ window.CALCO = {
 "u": "https://theobjective.com/gente/2026-12-20/penelope-cruz-52-anos-de-nina-eramos-un-poco-hippies-andabamos-desnudos-y-limpiabamos-escuchando-opera-mi-madre-era-peluquera-y-mi-padre-mecanico/"
 },
 {
-"d": "2026-12-20T04:30:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La Vanguardia escoge los libros del 2026",
-"u": "https://www.lavanguardia.com/cultura/20261220/11712259/vanguardia-escoge-libros-2026.html"
-},
-{
-"d": "2026-12-20T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "«Eurotrash» als Roadmovie, Neues von Rapper Kollegah und Dada-Ausstellung im Cabaret Voltaire: Die Kulturtipps der NZZ am Sonntag",
-"u": "https://www.nzz.ch/feuilleton/ein-roadmovie-nach-christian-kracht-neues-von-felix-blume-der-frueher-kollegah-hiess-und-dada-im-cabaret-voltaire-die-kulturtipps-der-nzz-am-sonntag-ld.10094603"
-},
-{
 "d": "2026-12-20T04:00:55Z",
 "s": "Zenda",
 "l": "es",
@@ -92,17 +203,6 @@ window.CALCO = {
 "u": "https://www.zendalibros.com/enrique-san-francisco-el-acrata-del-sarcasmo-y-el-individualismo/"
 },
 {
-"d": "2026-12-20T04:00:24Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Nos choix de documentaires à voir en replay : Pierre Arditi, Catherine Leroy, maxi-rongeurs et mini-photos",
-"u": "https://www.lemonde.fr/culture/article/2026/12/20/nos-choix-de-documentaires-a-voir-en-replay-pierre-arditi-catherine-leroy-maxi-rongeurs-et-mini-photos_6823613_3246.html"
-},
-{
 "d": "2026-12-20T04:00:00Z",
 "s": "El Confidencial",
 "l": "es",
@@ -110,8 +210,8 @@ window.CALCO = {
 "es",
 "arte"
 ],
-"h": "La película española más incómoda de la década ha conquistado a Hollywood y tendrá su propio 'remake'",
-"u": "https://www.elconfidencial.com/cultura/2026-12-20/la-mesita-del-comedor-curry-barker_4487386/"
+"h": "No amamos a Letizia, pero hemos aprendido a respetarla",
+"u": "https://www.elconfidencial.com/cultura/2026-12-20/no-amamos-a-letizia-pero-hemos-aprendido-a-respetarla_4484683/"
 },
 {
 "d": "2026-12-20T03:29:47Z",
@@ -136,6 +236,17 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/escenarios/danza/20261220/mejor-danza-ano-grandes-creaciones-espanolas-resistencia-escenario/1003744496034_0.html"
 },
 {
+"d": "2026-12-20T00:06:22Z",
+"s": "Revista Crisis",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "las urnas y las calles en España",
+"u": "https://revistacrisis.com.ar/notas/las-urnas-y-las-calles-en-espana/"
+},
+{
 "d": "2026-12-19T23:29:41Z",
 "s": "il manifesto",
 "l": "it",
@@ -145,6 +256,17 @@ window.CALCO = {
 ],
 "h": "Se la minaccia dell’articolo 7 comincia a diventare un ricordo per l’Ungheria",
 "u": "https://ilmanifesto.it/se-la-minaccia-dellarticolo-7-comincia-a-diventare-un-ricordo-per-lungheria"
+},
+{
+"d": "2026-12-19T22:54:56Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La bola negra, La bola negra, La bola negra... Los Forqué también se rinden a La bola negra",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
 },
 {
 "d": "2026-12-19T21:46:30Z",
@@ -158,26 +280,15 @@ window.CALCO = {
 "u": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
 },
 {
-"d": "2026-12-19T20:45:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Geneviève Bujold gestorben: Die Königin des Eigensinns",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/schauspielerin-genevieve-bujold-gestorben-koenigin-des-eigensinns-201792025.html"
-},
-{
-"d": "2026-12-19T20:33:37Z",
-"s": "El Mundo",
+"d": "2026-12-19T21:36:11Z",
+"s": "Artishock",
 "l": "es",
 "t": [
-"es",
+"latam",
 "arte"
 ],
-"h": "'Matar a un oso': un bicho grande, alguna gente absurda y otra serie imposible que saca nota alta",
-"u": "https://www.elmundo.es/cultura/2026/12/19/6b255e21fc6c83aa198b45ad.html"
+"h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
+"u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 },
 {
 "d": "2026-12-19T20:16:00Z",
@@ -213,17 +324,6 @@ window.CALCO = {
 "u": "https://www.fastcompany.com/91619040/tristan-walker-heirloom-leatherworking-trade-school"
 },
 {
-"d": "2026-12-19T18:00:07Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Rencontre avec Nadja, créatrice du mythique livre « Chien bleu » : « Est-ce qu’on n’en a pas assez, de l’affrontement permanent ? »",
-"u": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html"
-},
-{
 "d": "2026-12-19T18:00:00Z",
 "s": "The Verge",
 "l": "en",
@@ -233,17 +333,6 @@ window.CALCO = {
 ],
 "h": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
 "u": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
-},
-{
-"d": "2026-12-19T17:15:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "The year Nigel Farage lost his touch",
-"u": "https://www.newstatesman.com/podcasts/sketch-podcast/2026/12/the-year-nigel-farage-lost-his-touch"
 },
 {
 "d": "2026-12-19T17:00:00Z",
@@ -279,17 +368,6 @@ window.CALCO = {
 "u": "https://www.commonreader.co.uk/p/your-memory-is-your-mind"
 },
 {
-"d": "2026-12-19T15:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Jean-Christophe Buisson : «Ces films mort-nés (et que nous ne regrettons pas tous)»",
-"u": "https://www.lefigaro.fr/livres/jean-christophe-buisson-ces-films-mort-nes-et-que-nous-ne-regrettons-pas-tous-20261219"
-},
-{
 "d": "2026-12-19T13:41:13Z",
 "s": "Revista Anfibia",
 "l": "es",
@@ -299,17 +377,6 @@ window.CALCO = {
 ],
 "h": "Una máquina del tiempo",
 "u": "https://www.revistaanfibia.com/re-80-una-maquina-del-tiempo/"
-},
-{
-"d": "2026-12-19T12:21:32Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Este besito es para vos",
-"u": "https://seul.ar/este-besito-es-para-vos/"
 },
 {
 "d": "2026-12-19T12:03:00Z",
@@ -343,39 +410,6 @@ window.CALCO = {
 ],
 "h": "Lit Hub Weekly: December 14 – 18, 2026",
 "u": "https://lithub.com/lit-hub-weekly-december-14-18-2026/"
-},
-{
-"d": "2026-12-19T11:00:35Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "‘I was like a moth to a flame when I saw this green neon sign’: Anthony Ginns’ best phone picture",
-"u": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia"
-},
-{
-"d": "2026-12-19T10:42:57Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "El Mesías de los que fuimos el viernes",
-"u": "https://www.jotdown.es/2026/12/el-mesias-de-los-que-fuimos-el-viernes/"
-},
-{
-"d": "2026-12-19T08:00:00Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Computer Mommy Won’t Save You",
-"u": "https://embedded.substack.com/p/computer-mommy-wont-save-you-2d39a51d"
 },
 {
 "d": "2026-12-19T07:22:54Z",
@@ -588,18 +622,6 @@ window.CALCO = {
 "u": "https://stratechery.com/2026/widgets-and-workbenches/"
 },
 {
-"d": "2026-12-18T17:25:09Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Carne asada y civilización",
-"u": "https://letraslibres.com/cultura/carne-asada-y-civilizacion/18/12/2026/"
-},
-{
 "d": "2026-12-18T17:00:00Z",
 "s": "AOC",
 "l": "fr",
@@ -630,17 +652,6 @@ window.CALCO = {
 ],
 "h": "A new generation is reclaiming the Bedouin tattoos that inspired Dune",
 "u": "https://www.dazeddigital.com/beauty/article/71568/1/the-history-of-dune-part-three-bedouin-tattoo-trend?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-new-generation-is-reclaiming-the-bedouin-tattoos-that-inspired-dune"
-},
-{
-"d": "2026-12-18T15:13:12Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "El ritmo de los ciberataques se dispara en diciembre",
-"u": "https://www.lamarea.com/2026/12/18/ciberataques-diciembre/"
 },
 {
 "d": "2026-12-18T15:00:17Z",
@@ -694,94 +705,6 @@ window.CALCO = {
 ],
 "h": "Doulas at the threshold",
 "u": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
-},
-{
-"d": "2026-12-18T08:51:35Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Poland’s second age of luxury",
-"u": "https://engelsbergideas.com/notebook/polands-second-age-of-luxury/"
-},
-{
-"d": "2026-12-18T08:42:49Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The university’s thousand years of crisis",
-"u": "https://engelsbergideas.com/reviews/the-universitys-thousand-years-of-crisis/"
-},
-{
-"d": "2026-12-18T08:00:51Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Diacritik appuie sur la touche pause jusqu’en 2027",
-"u": "https://diacritik.com/2026/12/18/diacritik-appuie-sur-la-touche-pause-jusquen-2027/"
-},
-{
-"d": "2026-12-18T06:01:48Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Caminos de Michoacán",
-"u": "https://www.nexos.com.mx/caminos-de-michoacan/"
-},
-{
-"d": "2026-12-18T06:01:32Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "Los diez textos más leídos de Cultura y vida cotidiana",
-"u": "https://cultura.nexos.com.mx/los-diez-textos-mas-leidos-de-cultura-y-vida-cotidiana/"
-},
-{
-"d": "2026-12-18T06:00:46Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Promenade dans un tableau (Paul de Roux, L’Enfance de Jupiter)",
-"u": "https://diacritik.com/2026/12/18/promenade-dans-un-tableau-paul-de-roux-lenfance-de-jupiter/"
-},
-{
-"d": "2026-12-18T06:00:43Z",
-"s": "Diacritik",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Cy Lecerf Maulpoix : « Je crois à la nécessité de produire des esthétiques poreuses » (Fécal : chronique d’un reste de terre)",
-"u": "https://diacritik.com/2026/12/18/cy-lecerf-maulpoix-je-crois-a-la-necessite-de-produire-des-esthetiques-poreuses-fecal-chronique-dun-reste-de-terre/"
-},
-{
-"d": "2026-12-18T05:00:50Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "Europe’s most active deeptech investors of 2026",
-"u": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/"
 }
 ]
 };
