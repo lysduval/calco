@@ -1,6 +1,17 @@
 window.CALCO = {
-"updated": "2026-12-20T20:02:47Z",
+"updated": "2026-12-20T23:31:49Z",
 "tops": [
+{
+"d": "2026-12-20T23:00:35Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Les fantômes du sida",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/21/les-fantomes-du-sida/"
+},
 {
 "d": "2026-12-20T17:00:00Z",
 "s": "AOC",
@@ -11,20 +22,97 @@ window.CALCO = {
 ],
 "h": "L’État est-il accro au tabac ?",
 "u": "https://aoc.media/analyse/2026/12/20/letat-est-il-accro-au-tabac-2/"
-},
+}
+],
+"links": [
 {
-"d": "2026-12-20T11:25:52Z",
-"s": "Babelia",
+"d": "2026-12-20T23:11:16Z",
+"s": "Zenda",
 "l": "es",
 "t": [
 "es",
 "letras"
 ],
-"h": "Los 100 mejores del año en ‘¿Qué estás leyendo?’, el podcast de libros de EL PAÍS",
-"u": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html"
-}
+"h": "21 de diciembre de 1936: Carta de Stalin a Largo Caballero",
+"u": "https://www.zendalibros.com/21-de-diciembre-de-1936-carta-de-stalin-a-largo-caballero/"
+},
+{
+"d": "2026-12-20T23:10:49Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
 ],
-"links": [
+"h": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+"u": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden"
+},
+{
+"d": "2026-12-20T23:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El bulo de las bolas anales vibradoras que sacudió al mundo del ajedrez mundial: así nació el escándalo",
+"u": "https://www.elconfidencial.com/cultura/2026-12-21/bulo-ajedrez-bolas-anales-vibradoras-asi-surgio-hans-niemann-magnus-carlsen_4486551/"
+},
+{
+"d": "2026-12-20T22:44:11Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "“Panses, olives... i cols”",
+"u": "https://www.lavanguardia.com/cultura/20261220/11713602/panses-olives-i-cols.html"
+},
+{
+"d": "2026-12-20T22:18:20Z",
+"s": "The Common Reader",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Year in Review, 2026",
+"u": "https://www.commonreader.co.uk/p/year-in-review-2026"
+},
+{
+"d": "2026-12-20T21:37:04Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Mick Rooney obituary",
+"u": "https://www.theguardian.com/artanddesign/2026/dec/20/mick-rooney-obituary"
+},
+{
+"d": "2026-12-20T20:32:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "In defense of gatekeeping",
+"u": "https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-experience.html?unlocked_article_code=1.ZVE.3yPX.aBAL75Xh_aKa&smid=nytcore-ios-sharea"
+},
+{
+"d": "2026-12-20T20:29:12Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Las ciudades y sus muertos",
+"u": "https://www.elmundo.es/cultura/2026/12/20/6b27b5bce4d4d80d728b4589.html"
+},
 {
 "d": "2026-12-20T20:00:11Z",
 "s": "Le Monde des livres",
@@ -35,17 +123,6 @@ window.CALCO = {
 ],
 "h": "« Toujours plus que soi » : Erin Manning et la métaphysique du « plus que »",
 "u": "https://www.lemonde.fr/livres/article/2026/12/20/toujours-plus-que-soi-erin-manning-et-la-metaphysique-du-plus-que_6823784_3260.html"
-},
-{
-"d": "2026-12-20T19:51:49Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Korntal-Münchingen: Offenbar Anschlag auf Israelladen bei Ludwigsburg",
-"u": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe"
 },
 {
 "d": "2026-12-20T19:30:05Z",
@@ -59,28 +136,6 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/hasta-donde-va-a-llegar-la-poca-verguenza-de-expoliadores-como-anthropic/"
 },
 {
-"d": "2026-12-20T19:09:45Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La batalla cinematográfica de 'Dunesday' bate un récord en Hollywood",
-"u": "https://www.lavanguardia.com/cultura/20261220/11713456/batalla-cinematografica-dunesday-bate-record-hollywood.html"
-},
-{
-"d": "2026-12-20T19:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Jesse Eisenberg, director de cine, 43 años, recuerda la reacción de Julianne Moore al leer su guion: \"Pensé que me estaba rechazando\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-20/jesse-eisenberg-julianne-moore-1qrt_4487664/"
-},
-{
 "d": "2026-12-20T18:38:00Z",
 "s": "taz",
 "l": "de",
@@ -90,28 +145,6 @@ window.CALCO = {
 ],
 "h": "Theaterpremiere am Berliner Maxim Gorki: Die Avantgarde bittet zur Kissenschlacht",
 "u": "https://taz.de/Theaterpremiere-am-Berliner-Maxim-Gorki/!6240047/"
-},
-{
-"d": "2026-12-20T18:32:20Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
-"u": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts"
-},
-{
-"d": "2026-12-20T18:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "ISO: Halston’s Red",
-"u": "https://isoiso.substack.com/p/iso-halstons-red?r=d0e85&utm_campaign=post&utm_medium=email"
 },
 {
 "d": "2026-12-20T18:00:00Z",
@@ -233,6 +266,17 @@ window.CALCO = {
 ],
 "h": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
 "u": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+},
+{
+"d": "2026-12-20T11:25:52Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los 100 mejores del año en ‘¿Qué estás leyendo?’, el podcast de libros de EL PAÍS",
+"u": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html"
 },
 {
 "d": "2026-12-20T11:00:00Z",
@@ -357,17 +401,6 @@ window.CALCO = {
 "u": "https://theobjective.com/gente/2026-12-20/penelope-cruz-52-anos-de-nina-eramos-un-poco-hippies-andabamos-desnudos-y-limpiabamos-escuchando-opera-mi-madre-era-peluquera-y-mi-padre-mecanico/"
 },
 {
-"d": "2026-12-20T04:00:55Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Enrique San Francisco, el ácrata del sarcasmo y el individualismo",
-"u": "https://www.zendalibros.com/enrique-san-francisco-el-acrata-del-sarcasmo-y-el-individualismo/"
-},
-{
 "d": "2026-12-20T00:47:52Z",
 "s": "El Cultural",
 "l": "es",
@@ -401,17 +434,6 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/se-la-minaccia-dellarticolo-7-comincia-a-diventare-un-ricordo-per-lungheria"
 },
 {
-"d": "2026-12-19T22:54:56Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La bola negra, La bola negra, La bola negra... Los Forqué también se rinden a La bola negra",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
-},
-{
 "d": "2026-12-19T21:36:11Z",
 "s": "Artishock",
 "l": "es",
@@ -421,17 +443,6 @@ window.CALCO = {
 ],
 "h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
 "u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
-},
-{
-"d": "2026-12-19T15:01:10Z",
-"s": "The Common Reader",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Your memory is your mind",
-"u": "https://www.commonreader.co.uk/p/your-memory-is-your-mind"
 },
 {
 "d": "2026-12-19T13:41:13Z",
@@ -585,51 +596,6 @@ window.CALCO = {
 ],
 "h": "Finishing the Job",
 "u": "https://www.equator.org/articles/finishing-the-job"
-},
-{
-"d": "2026-12-18T23:14:19Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Hugo Hiriart: una bibliografía comentada",
-"u": "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026/"
-},
-{
-"d": "2026-12-18T23:00:40Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "La ferveur agricole de Jean-Loup Trassard",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/19/la-ferveur-agricole-de-jean-loup-trassard/"
-},
-{
-"d": "2026-12-18T23:00:34Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Un écrivain pour notre temps",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/19/un-ecrivain-pour-notre-temps/"
-},
-{
-"d": "2026-12-18T20:25:17Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "The Sweet Hereafter: At Art Week Tokyo",
-"u": "https://www.artforum.com/columns/art-week-tokyo-2026-1234766116/"
 }
 ]
 };
