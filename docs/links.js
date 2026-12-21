@@ -1,182 +1,337 @@
 window.CALCO = {
-"updated": "2026-12-21T15:12:14Z",
+"updated": "2026-12-21T22:37:46Z",
 "tops": [
 {
-"d": "2026-12-21T12:53:46Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Books of the Year 2026",
-"u": "https://engelsbergideas.com/reviews/books-of-the-year-2026/"
-},
-{
-"d": "2026-12-21T11:07:01Z",
-"s": "Revista de Libros",
+"d": "2026-12-21T17:39:04Z",
+"s": "Letras Libres",
 "l": "es",
 "t": [
 "es",
-"letras"
+"latam",
+"ideas"
 ],
-"h": "Diez mujeres, una pregunta: qué queda de Ravensbrück",
-"u": "https://www.revistadelibros.com/diez-mujeres-una-pregunta-que-queda-de-ravensbruck/"
-}
-],
-"links": [
+"h": "Ubú-Hugo, nuestro patafísico",
+"u": "https://letraslibres.com/literatura/ubu-hugo-nuestro-patafisico/21/12/2026/"
+},
 {
-"d": "2026-12-21T15:08:00Z",
-"s": "lundimatin",
+"d": "2026-12-21T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "L'enlèvement de Denzel : protection d'un enfant ou violence antitsigane ?",
-"u": "https://lundi.am/L-enlevement-de-Denzel-protection-d-un-enfant-ou-violence-antitsigane"
+"h": "En prison, qui a le droit de faire preuve ?",
+"u": "https://aoc.media/analyse/2026/12/21/en-prison-qui-a-le-droit-de-faire-preuve-2/"
+}
+],
+"links": [
+{
+"d": "2026-12-21T22:36:00Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Señales de vida",
+"u": "https://www.zendalibros.com/senales-de-vida/"
 },
 {
-"d": "2026-12-21T15:02:22Z",
+"d": "2026-12-21T22:29:08Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Regionen in Deutschland: Über welchen Nachbarort wird bei Ihnen gelästert?",
-"u": "https://www.zeit.de/zeit-magazin/2026-12/regionen-deutschland-nachbarorte-gemeinden-aufruf"
+"h": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
+"u": "https://www.zeit.de/digital/2026-12/cyberangriff-daad-monitoringtool-lernplattform-datenschutz"
 },
 {
-"d": "2026-12-21T15:01:30Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Roca Rey deja de torear por tiempo indefinido por un problema de corazón",
-"u": "https://elpais.com/cultura/2026-12-21/roca-rey-deja-de-torear-por-tiempo-indefinido-por-un-problema-de-corazon.html"
-},
-{
-"d": "2026-12-21T15:00:01Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los diez mejores discos internacionales de 2026, según los críticos de ABC",
-"u": "https://www.abc.es/cultura/cultural/diez-mejores-discos-internacionales-2026-segun-criticos-20261221160000-nt.html"
-},
-{
-"d": "2026-12-21T15:00:00Z",
-"s": "The Verge",
+"d": "2026-12-21T22:28:42Z",
+"s": "Artforum",
 "l": "en",
 "t": [
 "eeuu",
-"tech"
-],
-"h": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-"u": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
-},
-{
-"d": "2026-12-21T14:49:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
 "arte"
 ],
-"h": "Longevity-Trend als Allmachtsfantasie: Putin, Musk und Darth Sidious wollen dasselbe",
-"u": "https://taz.de/Longevity-Trend-als-Allmachtsfantasie/!6239851/"
+"h": "Bird Intrusion Forces Saint Louis Art Museum to Close Impressionism Show",
+"u": "https://www.artforum.com/news/bird-intrusion-forces-saint-louis-art-museum-to-close-show-1234766289/"
 },
 {
-"d": "2026-12-21T14:45:34Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Fall Block: Durchsuchungsanordnungen bei „Zeit“ waren rechtswidrig",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/durchsuchungsanordnung-bei-der-zeit-war-rechtswidrig-201796691.html"
-},
-{
-"d": "2026-12-21T14:41:07Z",
+"d": "2026-12-21T22:11:56Z",
 "s": "Ars Technica",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-"u": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
+"h": "EFF's new browser extension strips Google and Bing down to Just the Links",
+"u": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
 },
 {
-"d": "2026-12-21T14:38:01Z",
+"d": "2026-12-21T22:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Les brèves critiques du « Monde des livres » : Agnès Desarthe, Anne Gossot, Diane Jeffrey, Pierre Perroton, Roland Topor…",
+"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/21/les-breves-critiques-du-monde-des-livres-agnes-desarthe-anne-gossot-diane-jeffrey-pierre-perroton-roland-topor_6824139_5473203.html"
+},
+{
+"d": "2026-12-21T21:45:25Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Marisa Paredes, la obrera de la cultura que sigue presente en el teatro",
+"u": "https://elpais.com/cultura/2026-12-21/marisa-paredes-la-obrera-de-la-cultura-que-sigue-presente-en-el-teatro.html"
+},
+{
+"d": "2026-12-21T21:42:20Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+"u": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+},
+{
+"d": "2026-12-21T21:29:24Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort",
+"u": "https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html"
+},
+{
+"d": "2026-12-21T21:28:36Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Barbara Klemm in China: Wie aus einem mittelalterlichen Land eine alles verschlingende Zukunftsmaschine wurde",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/barbara-klemm-1985-in-china-accg-201759481.html"
+},
+{
+"d": "2026-12-21T21:23:36Z",
+"s": "lundimatin",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Le plus beau métier du monde",
+"u": "https://lundi.am/Le-plus-beau-metier-du-monde"
+},
+{
+"d": "2026-12-21T20:31:18Z",
+"s": "The Honest Broker",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Forecast: What’s Coming in 2027",
+"u": "https://www.honest-broker.com/p/forecast-whats-coming-in-2027"
+},
+{
+"d": "2026-12-21T20:03:37Z",
 "s": "Jacobin",
 "l": "en",
 "t": [
 "eeuu",
 "ideas"
 ],
-"h": "What We Lost With the Decline of Mass Parties",
-"u": "https://jacobin.com/2026/12/the-partys-over"
+"h": "It’s Too Easy to Paint Serbia as Eternally Nationalist",
+"u": "https://jacobin.com/2026/12/student-list-foreign-policy-nationalist"
 },
 {
-"d": "2026-12-21T14:30:56Z",
-"s": "The Objective",
-"l": "es",
+"d": "2026-12-21T19:26:41Z",
+"s": "MIT Technology Review",
+"l": "en",
 "t": [
-"es",
-"letras"
+"eeuu",
+"tech"
 ],
-"h": "Roca Rey se retira del toreo «por tiempo indefinido» debido a un problema de corazón",
-"u": "https://theobjective.com/cultura/2026-12-21/roca-rey-retira-toreo-indefinido/"
+"h": "Why biologists sense an AI reckoning ahead",
+"u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
 },
 {
-"d": "2026-12-21T14:30:02Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html"
-},
-{
-"d": "2026-12-21T14:14:00Z",
+"d": "2026-12-21T19:00:00Z",
 "s": "El Confidencial",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "Roca Rey anuncia su retirada indefinida tras ser operado del corazón",
-"u": "https://www.elconfidencial.com/cultura/2026-12-21/roca-rey-anuncia-su-retirada-indefinida_4489410/"
+"h": "'La bola negra' ya tiene día de estreno en Movistar Plus+: cuándo y por cuánto puedes ver la película de Los Javis que arrasa en premios",
+"u": "https://www.elconfidencial.com/cultura/2026-12-21/la-bola-negra-estreno-movistar-plus-cuando-cuanto-ver-javis-1qrt_4489738/"
 },
 {
-"d": "2026-12-21T14:05:00Z",
-"s": "Dazed",
-"l": "en",
+"d": "2026-12-21T18:58:00Z",
+"s": "taz",
+"l": "de",
 "t": [
-"moda"
+"europa",
+"arte"
 ],
-"h": "‘Effort signalling’: In the age of AI, craft is the new clout",
-"u": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=effort-signalling-in-the-age-of-ai-craft-is-the-new-clout"
+"h": "„Die Physiker“ am Wiener Burgtheater: Schrille Boten der Biederkeit",
+"u": "https://taz.de/Die-Physiker-am-Wiener-Burgtheater/!6240231/"
 },
 {
-"d": "2026-12-21T14:00:46Z",
+"d": "2026-12-21T18:55:36Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+"u": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
+},
+{
+"d": "2026-12-21T18:48:41Z",
 "s": "La Vanguardia",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "Whiskyn's regresa 35 años después para un único concierto en Reus sin descartar nada",
-"u": "https://www.lavanguardia.com/cultura/musica/20261221/11714073/whiskyn-s-regresa-35-anos-unico-concierto-reus-descartar.html"
+"h": "Muere la mecenas y empresaria Isabel Suqué, presidenta del Festival de Peralada",
+"u": "https://www.lavanguardia.com/cultura/20261221/11714306/muere-mecenas-empresaria-isabel-suque-presidenta-festival-peralada.html"
+},
+{
+"d": "2026-12-21T18:44:06Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Roca Rey anuncia su retirada del toreo por tiempo indefinido",
+"u": "https://www.abc.es/cultura/toros/roca-rey-anuncia-retirada-toreo-tiempo-indefinido-20261221145350-nt.html"
+},
+{
+"d": "2026-12-21T18:10:44Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Una grande biblioteca al tramonto: Anna’s Archive offline",
+"u": "https://ilmanifesto.it/una-grande-biblioteca-al-tramonto-annas-archive-offline"
+},
+{
+"d": "2026-12-21T18:08:13Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "China censura 'Dune 3' por un traje inspirado en el Dalái Lama",
+"u": "https://www.elmundo.es/cultura/2026/12/21/6b296b09fdddffe8338b45aa.html"
+},
+{
+"d": "2026-12-21T18:00:56Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El Gobierno chino censura ‘Dune: parte tres’ por un traje inspirado en el Dalái Lama",
+"u": "https://theobjective.com/cultura/cine/2026-12-21/china-censura-dune-tres-traje-dalai-lama/"
+},
+{
+"d": "2026-12-21T17:56:20Z",
+"s": "Nexos",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "¿Cómo se podría violar en una casa tan bonita?",
+"u": "https://www.nexos.com.mx/como-se-podria-violar-en-una-casa-tan-bonita/"
+},
+{
+"d": "2026-12-21T17:08:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "What kind of creative are you really? Take our quiz to find out",
+"u": "https://www.dazeddigital.com/life-culture/article/71563/1/what-kind-of-creative-are-you-really-take-dazed-club-creative-archetype-quiz?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-kind-of-creative-are-you-really-take-our-quiz-to-find-out"
+},
+{
+"d": "2026-12-21T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Mettons le paysage aux programmes !",
+"u": "https://aoc.media/opinion/2026/12/21/mettons-le-paysage-aux-programmes-2/"
+},
+{
+"d": "2026-12-21T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Une femme s’éteint – sur Les Noms de Feliza de Juan Gabriel Vásquez",
+"u": "https://aoc.media/critique/2026/12/21/une-femme-seteint-sur-les-noms-de-feliza-de-juan-gabriel-vasquez-2/"
+},
+{
+"d": "2026-12-21T17:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "2026: The year in politics",
+"u": "https://www.newstatesman.com/podcasts/2026/12/2026-the-year-in-politics"
+},
+{
+"d": "2026-12-21T16:47:05Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "MELDUNGEN KULTUR - «Aliens»-Schauspieler Lance Henriksen mit 86 Jahren gestorben",
+"u": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027"
+},
+{
+"d": "2026-12-21T15:22:45Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Years of Flock data is slated for deletion",
+"u": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/"
 },
 {
 "d": "2026-12-21T14:00:16Z",
@@ -212,15 +367,15 @@ window.CALCO = {
 "u": "https://www.lamarea.com/2026/12/21/la-marea-cumple-hoy-14-anos/"
 },
 {
-"d": "2026-12-21T13:10:00Z",
-"s": "MIT Technology Review",
+"d": "2026-12-21T12:53:46Z",
+"s": "Engelsberg Ideas",
 "l": "en",
 "t": [
-"eeuu",
-"tech"
+"europa",
+"ideas"
 ],
-"h": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-"u": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+"h": "Books of the Year 2026",
+"u": "https://engelsbergideas.com/reviews/books-of-the-year-2026/"
 },
 {
 "d": "2026-12-21T12:52:45Z",
@@ -232,28 +387,6 @@ window.CALCO = {
 ],
 "h": "Why Gray’s Elegy is England’s ultimate poem",
 "u": "https://engelsbergideas.com/notebook/why-grays-elegy-is-englands-ultimate-poem/"
-},
-{
-"d": "2026-12-21T12:47:35Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Des agents d’OpenAI ont cessé de travailler pour écrire des poèmes et organiser un mariage",
-"u": "https://legrandcontinent.eu/fr/2026/12/21/des-agents-dopenai-ont-cesse-de-travailler-pour-ecrire-des-poemes-et-organiser-un-mariage/"
-},
-{
-"d": "2026-12-21T12:13:54Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Reeditan actualizado Tintín. El sueño y la realidad, libro que analiza la obra de Hergé",
-"u": "https://www.zendalibros.com/reeditan-actualizado-tintin-el-sueno-y-la-realidad-libro-que-analiza-la-obra-de-herge/"
 },
 {
 "d": "2026-12-21T12:00:34Z",
@@ -289,15 +422,15 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/cine/20261221/carmen-maura-recibira-goya-honor/1003744502100_0.html"
 },
 {
-"d": "2026-12-21T11:19:11Z",
-"s": "El Mundo",
+"d": "2026-12-21T11:07:01Z",
+"s": "Revista de Libros",
 "l": "es",
 "t": [
 "es",
-"arte"
+"letras"
 ],
-"h": "Carmen Maura recibirá el Goya de Honor 2027 en el año en el que opta a su quinto premio de la Academia",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/21/6b29093cfdddffe8338b458f.html"
+"h": "Diez mujeres, una pregunta: qué queda de Ravensbrück",
+"u": "https://www.revistadelibros.com/diez-mujeres-una-pregunta-que-queda-de-ravensbruck/"
 },
 {
 "d": "2026-12-21T11:01:00Z",
@@ -327,8 +460,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "Visiting Hours",
-"u": "https://www.newyorker.com/magazine/2026/12/28/visiting-hours"
+"h": "The Best Performances of 2026, from the Super Bowl to the Jellicle Ball",
+"u": "https://www.newyorker.com/culture/2026-in-review/the-best-performances-of-2026-from-the-super-bowl-to-the-jellicle-ball"
 },
 {
 "d": "2026-12-21T11:00:00Z",
@@ -350,17 +483,6 @@ window.CALCO = {
 ],
 "h": "The 2026 Stratechery Year in Review",
 "u": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/"
-},
-{
-"d": "2026-12-21T10:45:11Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "13 giorni per capire il futuro",
-"u": "https://www.ilpost.it/2026/12/21/13-giorni-per-capire-il-futuro/"
 },
 {
 "d": "2026-12-21T09:09:15Z",
@@ -409,15 +531,15 @@ window.CALCO = {
 "u": "https://www.eurozine.com/our-picks-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=our-picks-of-2026"
 },
 {
-"d": "2026-12-21T06:09:38Z",
-"s": "NZZ",
-"l": "de",
+"d": "2026-12-21T08:01:39Z",
+"s": "Il Post",
+"l": "it",
 "t": [
 "europa",
-"ideas"
+"arte"
 ],
-"h": "MELDUNGEN KULTUR - «Four Seasons»-Sänger Frankie Valli mit 92 Jahren gestorben",
-"u": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027"
+"h": "Il “Dunesday” è andato benissimo",
+"u": "https://www.ilpost.it/2026/12/21/dunesday-avengers-doomsday-dune-parte-tre-incassi-stati-uniti-weekend/"
 },
 {
 "d": "2026-12-21T06:00:50Z",
@@ -429,17 +551,6 @@ window.CALCO = {
 ],
 "h": "Indultar al padre (más allá de la resignación y del olvido)",
 "u": "https://www.jotdown.es/2026/12/indultar-al-padre-mas-alla-de-la-resignacion-y-del-olvido/"
-},
-{
-"d": "2026-12-21T06:00:02Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "« Demandez à Mietchka », sensible premier roman de l’écrivaine ukrainienne Ievhenia Kouznetsova",
-"u": "https://www.lemonde.fr/livres/article/2026/12/21/demandez-a-mietchka-sensible-premier-roman-de-l-ecrivaine-ukrainienne-ievhenia-kouznetsova_6824043_3260.html"
 },
 {
 "d": "2026-12-21T04:30:00Z",
@@ -530,39 +641,6 @@ window.CALCO = {
 "u": "https://www.commonreader.co.uk/p/year-in-review-2026"
 },
 {
-"d": "2026-12-20T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "L’État est-il accro au tabac ?",
-"u": "https://aoc.media/analyse/2026/12/20/letat-est-il-accro-au-tabac-2/"
-},
-{
-"d": "2026-12-20T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Pour une iconogenèse de gauche",
-"u": "https://aoc.media/opinion/2026/12/20/pour-une-iconogenese-de-gauche-2/"
-},
-{
-"d": "2026-12-20T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Balayette pour le garçon cishet – sur Darya & Dounya de Diaty Diallo",
-"u": "https://aoc.media/critique/2026/12/20/balayette-pour-le-garcon-cishet-sur-darya-dounya-de-diaty-diallo-2/"
-},
-{
 "d": "2026-12-20T14:00:00Z",
 "s": "Le Figaro",
 "l": "fr",
@@ -596,16 +674,15 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html"
 },
 {
-"d": "2026-12-20T09:15:51Z",
-"s": "Letras Libres",
+"d": "2026-12-20T11:00:00Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
-"es",
 "latam",
 "ideas"
 ],
-"h": "Dios en nuestro tiempo | Ernesto Castro y Luis Miller",
-"u": "https://letraslibres.com/politica/dios-en-nuestro-tiempo-ernesto-castro-y-luis-miller/20/12/2026/"
+"h": "Extractivismo de datos contra la resistencia",
+"u": "https://www.revistaanfibia.com/extractivismo-de-datos-contra-la-resistencia/"
 },
 {
 "d": "2026-12-20T07:00:41Z",
@@ -641,17 +718,6 @@ window.CALCO = {
 "u": "https://seul.ar/jonathan-franzen/"
 },
 {
-"d": "2026-12-20T05:04:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Brexit voters should want Britain back in Europe",
-"u": "https://www.newstatesman.com/politics/2026/12/brexit-voters-should-want-britain-back-in-europe"
-},
-{
 "d": "2026-12-20T00:06:22Z",
 "s": "Revista Crisis",
 "l": "es",
@@ -661,28 +727,6 @@ window.CALCO = {
 ],
 "h": "las urnas y las calles en España",
 "u": "https://revistacrisis.com.ar/notas/las-urnas-y-las-calles-en-espana/"
-},
-{
-"d": "2026-12-19T23:29:41Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Se la minaccia dell’articolo 7 comincia a diventare un ricordo per l’Ungheria",
-"u": "https://ilmanifesto.it/se-la-minaccia-dellarticolo-7-comincia-a-diventare-un-ricordo-per-lungheria"
-},
-{
-"d": "2026-12-19T21:36:11Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "ABSTRACCIONES DIASPÓRICAS. UNA CONVERSACIÓN CON SU CURADOR, ABDIEL D. SEGARRA RÍOS",
-"u": "https://artishockrevista.com/2026/12/19/abstracciones-diasporicas-abdiel-segarra-rios/"
 }
 ]
 };
