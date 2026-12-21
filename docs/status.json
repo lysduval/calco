@@ -5,23 +5,23 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 15
+  "recientes": 2
  },
  {
   "n": "El País",
   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
   "ok": true,
   "error": null,
-  "entradas": 38,
-  "recientes": 13
+  "entradas": 39,
+  "recientes": 12
  },
  {
   "n": "El País",
   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/opinion/portada",
   "ok": true,
   "error": null,
-  "entradas": 24,
-  "recientes": 19
+  "entradas": 25,
+  "recientes": 20
  },
  {
   "n": "El País",
@@ -29,14 +29,14 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 6
+  "recientes": 4
  },
  {
   "n": "Kaminker",
   "u": "https://kaminker.es/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 16,
+  "ok": false,
+  "error": "URLError: <urlopen error timed out>",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -50,9 +50,9 @@
  {
   "n": "Caimán Cuadernos de Cine",
   "u": "https://www.caimanediciones.es/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 2,
+  "ok": false,
+  "error": "URLError: <urlopen error timed out>",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -93,7 +93,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 14
+  "recientes": 15
  },
  {
   "n": "ABC Cultura",
@@ -101,7 +101,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 18
+  "recientes": 15
  },
  {
   "n": "El Mundo",
@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 57,
-  "recientes": 11
+  "recientes": 10
  },
  {
   "n": "El Cultural",
@@ -117,7 +117,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 12
+  "recientes": 11
  },
  {
   "n": "La Marea",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 35
+  "recientes": 22
  },
  {
   "n": "El Confidencial",
@@ -149,7 +149,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 13
+  "recientes": 12
  },
  {
   "n": "Seúl",
@@ -226,16 +226,16 @@
  {
   "n": "Otra Parte",
   "u": "https://www.revistaotraparte.com/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 12,
+  "ok": false,
+  "error": "URLError: <urlopen error timed out>",
+  "entradas": 0,
   "recientes": 0
  },
  {
   "n": "Esteban Schmidt",
   "u": "https://estebanschmidt.substack.com/feed",
   "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": "HTTPError: HTTP Error 400: Bad Request",
   "entradas": 0,
   "recientes": 0
  },
@@ -245,7 +245,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 2
+  "recientes": 3
  },
  {
   "n": "AOC",
@@ -333,7 +333,7 @@
   "ok": true,
   "error": null,
   "entradas": 59,
-  "recientes": 13
+  "recientes": 11
  },
  {
   "n": "Die Zeit",
@@ -421,7 +421,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 4
+  "recientes": 2
  },
  {
   "n": "Sidecar (New Left Review)",
@@ -445,7 +445,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Engelsberg Ideas",
@@ -546,9 +546,9 @@
  {
   "n": "n+1",
   "u": "https://www.nplusonemag.com/feed/",
-  "ok": true,
-  "error": null,
-  "entradas": 200,
+  "ok": false,
+  "error": "sin entradas",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -698,18 +698,18 @@
  {
   "n": "Counter Craft",
   "u": "https://countercraft.substack.com/feed",
-  "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 20,
+  "recientes": 1
  },
  {
   "n": "Embedded",
   "u": "https://embedded.substack.com/feed",
-  "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "entradas": 0,
-  "recientes": 0
+  "ok": true,
+  "error": null,
+  "entradas": 20,
+  "recientes": 1
  },
  {
   "n": "Clone",
@@ -789,6 +789,6 @@
   "ok": true,
   "error": null,
   "entradas": 24,
-  "recientes": 0
+  "recientes": 4
  }
 ]

@@ -1,6 +1,217 @@
 window.CALCO = {
-"updated": "2026-12-20T23:31:49Z",
+"updated": "2026-12-21T05:36:25Z",
 "tops": [
+{
+"d": "2026-12-21T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘Política en España’, el magisterio de José Ramón Montero al servicio de la democracia",
+"u": "https://elpais.com/babelia/2026-12-21/politica-en-espana-el-magisterio-de-jose-ramon-montero-al-servicio-de-la-democracia.html"
+},
+{
+"d": "2026-12-21T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Breve storia teatrale del presepe",
+"u": "https://www.doppiozero.com/breve-storia-teatrale-del-presepe"
+}
+],
+"links": [
+{
+"d": "2026-12-21T05:31:12Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Wetter: Milde Weihnachtswoche in Niedersachsen – so wird Heiligabend",
+"u": "https://www.zeit.de/news/2026-12/21/milde-weihnachtswoche-in-niedersachsen-so-wird-heiligabend"
+},
+{
+"d": "2026-12-21T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Poutine veut recruter plus d’un demi-million de soldats supplémentaires",
+"u": "https://legrandcontinent.eu/fr/2026/12/21/poutine-veut-recruter-plus-dun-demi-million-de-soldats-supplementaires/"
+},
+{
+"d": "2026-12-21T05:21:50Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Frankie Valli, le chanteur des Four Seasons, est mort",
+"u": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html"
+},
+{
+"d": "2026-12-21T05:15:29Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "GASTKOMMENTAR - «Ausländerkriminalität», «junge Männer», «Chaoten aus dem migrantischen Milieu» – jeder weiss, wer damit gemeint ist. Warum reden Politiker und Medien dann nicht Klartext?",
+"u": "https://www.nzz.ch/feuilleton/medien/auslaenderkriminalitaet-junge-maenner-chaoten-aus-dem-migrantischen-milieu-jeder-weiss-wer-damit-gemeint-ist-warum-reden-politiker-und-medien-dann-nicht-klartext-ld.10090029"
+},
+{
+"d": "2026-12-21T05:00:48Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "European tech policy in 2027: What to expect",
+"u": "https://sifted.eu/articles/european-tech-policy-2027/"
+},
+{
+"d": "2026-12-21T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Leer en Navidad",
+"u": "https://www.lavanguardia.com/cultura/20261221/11713411/leer-navidad.html"
+},
+{
+"d": "2026-12-21T04:45:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Tuvo 8 nominaciones a los Oscar y conquistó a la crítica: disfruta en Amazon Prime Video del duelo interpretativo de Anthony Hopkins y Emma Thompson",
+"u": "https://www.elconfidencial.com/cultura/2026-12-21/8-nominaciones-oscar-amazon-prime-video-anthony-hopkins-emma-thompson-1qrt_4488203/"
+},
+{
+"d": "2026-12-21T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Gloria y tragedia de la rumba que convirtió el extrarradio en leyenda",
+"u": "https://elpais.com/cultura/2026-12-21/gloria-y-tragedia-de-la-rumba-que-convirtio-el-extrarradio-en-leyenda.html"
+},
+{
+"d": "2026-12-21T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘El hombre rebelde’ de Camus: La traición de los revolucionarios",
+"u": "https://theobjective.com/cultura/2026-12-21/el-hombre-rebelde-camus/"
+},
+{
+"d": "2026-12-21T04:00:52Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El regalo de invierno. Especial Liana, de Anna Manso",
+"u": "https://www.zendalibros.com/el-regalo-de-invierno-especial-liana-de-anna-manso/"
+},
+{
+"d": "2026-12-21T03:30:13Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "« Quel livre aimez-vous le plus offrir en 2026 ? » Seize journalistes du « Monde » dévoilent l’ouvrage qu’ils adorent partager",
+"u": "https://www.lemonde.fr/livres/article/2026/12/21/quel-livre-aimez-vous-le-plus-offrir-en-2026-seize-journalistes-du-monde-devoilent-l-ouvrage-qu-ils-adorent-partager_6823877_3260.html"
+},
+{
+"d": "2026-12-21T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Fabio Mauri, gli anni dell'Aquila",
+"u": "https://www.doppiozero.com/fabio-mauri-gli-anni-dellaquila"
+},
+{
+"d": "2026-12-21T02:03:04Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+},
+{
+"d": "2026-12-21T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Fiabe filosofiche scritte e cantate",
+"u": "https://www.doppiozero.com/fiabe-filosofiche-scritte-e-cantate"
+},
+{
+"d": "2026-12-21T01:45:43Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El 27, monarquía del idioma",
+"u": "https://www.abc.es/cultura/angel-antonio-herrera-monarquia-idioma-20261221024543-nt.html"
+},
+{
+"d": "2026-12-21T01:20:41Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La lectura del Corán. A las mujeres que desobedezcan, \"golpeadlas\"",
+"u": "https://www.elespanol.com/el-cultural/opinion/primera_palabra_luis_maria_anson/20261221/lectura-coran-mujeres-desobedezcan-golpeadlas/1003744485528_13.html"
+},
+{
+"d": "2026-12-21T00:04:20Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Andy Burnham’s ADHD politics",
+"u": "https://unherd.com/2026/12/andy-burnhams-adhd-politics/?edition=us"
+},
 {
 "d": "2026-12-20T23:00:35Z",
 "s": "En attendant Nadeau",
@@ -11,63 +222,6 @@ window.CALCO = {
 ],
 "h": "Les fantômes du sida",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/21/les-fantomes-du-sida/"
-},
-{
-"d": "2026-12-20T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "L’État est-il accro au tabac ?",
-"u": "https://aoc.media/analyse/2026/12/20/letat-est-il-accro-au-tabac-2/"
-}
-],
-"links": [
-{
-"d": "2026-12-20T23:11:16Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "21 de diciembre de 1936: Carta de Stalin a Largo Caballero",
-"u": "https://www.zendalibros.com/21-de-diciembre-de-1936-carta-de-stalin-a-largo-caballero/"
-},
-{
-"d": "2026-12-20T23:10:49Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-"u": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden"
-},
-{
-"d": "2026-12-20T23:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El bulo de las bolas anales vibradoras que sacudió al mundo del ajedrez mundial: así nació el escándalo",
-"u": "https://www.elconfidencial.com/cultura/2026-12-21/bulo-ajedrez-bolas-anales-vibradoras-asi-surgio-hans-niemann-magnus-carlsen_4486551/"
-},
-{
-"d": "2026-12-20T22:44:11Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "“Panses, olives... i cols”",
-"u": "https://www.lavanguardia.com/cultura/20261220/11713602/panses-olives-i-cols.html"
 },
 {
 "d": "2026-12-20T22:18:20Z",
@@ -114,15 +268,15 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/2026/12/20/6b27b5bce4d4d80d728b4589.html"
 },
 {
-"d": "2026-12-20T20:00:11Z",
-"s": "Le Monde des livres",
-"l": "fr",
+"d": "2026-12-20T19:43:02Z",
+"s": "Counter Craft",
+"l": "en",
 "t": [
-"europa",
+"eeuu",
 "letras"
 ],
-"h": "« Toujours plus que soi » : Erin Manning et la métaphysique du « plus que »",
-"u": "https://www.lemonde.fr/livres/article/2026/12/20/toujours-plus-que-soi-erin-manning-et-la-metaphysique-du-plus-que_6823784_3260.html"
+"h": "AI Scandals Have Publishing in Its Sports Doping Era",
+"u": "https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its"
 },
 {
 "d": "2026-12-20T19:30:05Z",
@@ -147,17 +301,6 @@ window.CALCO = {
 "u": "https://taz.de/Theaterpremiere-am-Berliner-Maxim-Gorki/!6240047/"
 },
 {
-"d": "2026-12-20T18:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Verge’s 2026 holiday gift guide",
-"u": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
-},
-{
 "d": "2026-12-20T17:42:53Z",
 "s": "FAZ",
 "l": "de",
@@ -169,15 +312,15 @@ window.CALCO = {
 "u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/in-kochschule-schwarz-kochen-juden-fuer-den-fuehrer-201774805.html"
 },
 {
-"d": "2026-12-20T17:00:22Z",
-"s": "Le Monde",
+"d": "2026-12-20T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html"
+"h": "L’État est-il accro au tabac ?",
+"u": "https://aoc.media/analyse/2026/12/20/letat-est-il-accro-au-tabac-2/"
 },
 {
 "d": "2026-12-20T17:00:00Z",
@@ -202,17 +345,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/20/balayette-pour-le-garcon-cishet-sur-darya-dounya-de-diaty-diallo-2/"
 },
 {
-"d": "2026-12-20T15:51:42Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Rosana bate el record mundial de cantidad de gente cantando un villancico a la vez",
-"u": "https://www.abc.es/cultura/musica/rosana-bate-record-mundial-cantidad-gente-cantando-20261220165142-nt.html"
-},
-{
 "d": "2026-12-20T15:43:55Z",
 "s": "Il Post",
 "l": "it",
@@ -222,17 +354,6 @@ window.CALCO = {
 ],
 "h": "Scalare l’Everest da solo, in inverno e senza ossigeno supplementare",
 "u": "https://www.ilpost.it/2026/12/20/everest-inverno-jost-kobusch/"
-},
-{
-"d": "2026-12-20T14:39:04Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "En Serbie, la guerre politique de Poutine change d’échelle",
-"u": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/"
 },
 {
 "d": "2026-12-20T14:13:01Z",
@@ -297,19 +418,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "Jonathan Lethem on the Iconography of the Hardboiled Detective",
-"u": "https://www.newyorker.com/books/this-week-in-fiction/jonathan-lethem-12-28-26"
-},
-{
-"d": "2026-12-20T10:07:52Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "‘El ajedrez de arena’, un ensayo para aprender y gozar con los variados matices de la lidia",
-"u": "https://elpais.com/cultura/2026-12-20/el-ajedrez-de-arena-un-ensayo-para-aprender-y-gozar-con-los-variados-matices-de-la-lidia.html"
+"h": "Jonathan Lethem Reads “Private Detective Hired by Children”",
+"u": "https://www.newyorker.com/podcast/the-writers-voice/jonathan-lethem-reads-private-detective-hired-by-children"
 },
 {
 "d": "2026-12-20T09:34:05Z",
@@ -333,17 +443,6 @@ window.CALCO = {
 ],
 "h": "Dios en nuestro tiempo | Ernesto Castro y Luis Miller",
 "u": "https://letraslibres.com/politica/dios-en-nuestro-tiempo-ernesto-castro-y-luis-miller/20/12/2026/"
-},
-{
-"d": "2026-12-20T09:09:07Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "«Eurotrash» als Roadmovie, Neues von Rapper Kollegah und Dada-Ausstellung im Cabaret Voltaire: Die Kulturtipps der NZZ am Sonntag",
-"u": "https://www.nzz.ch/feuilleton/ein-roadmovie-nach-christian-kracht-neues-von-felix-blume-der-frueher-kollegah-hiess-und-dada-im-cabaret-voltaire-die-kulturtipps-der-nzz-am-sonntag-ld.10094603"
 },
 {
 "d": "2026-12-20T07:00:41Z",
@@ -388,28 +487,6 @@ window.CALCO = {
 ],
 "h": "Brexit voters should want Britain back in Europe",
 "u": "https://www.newstatesman.com/politics/2026/12/brexit-voters-should-want-britain-back-in-europe"
-},
-{
-"d": "2026-12-20T04:30:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Penélope Cruz (52 años): «De niña éramos un poco hippies. Andábamos desnudos y limpiábamos escuchando ópera. Mi madre era peluquera y mi padre, mecánico»",
-"u": "https://theobjective.com/gente/2026-12-20/penelope-cruz-52-anos-de-nina-eramos-un-poco-hippies-andabamos-desnudos-y-limpiabamos-escuchando-opera-mi-madre-era-peluquera-y-mi-padre-mecanico/"
-},
-{
-"d": "2026-12-20T00:47:52Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Lo mejor de la danza de 2026: el año de las grandes creaciones españolas y la resistencia en el escenario",
-"u": "https://www.elespanol.com/el-cultural/escenarios/danza/20261220/mejor-danza-ano-grandes-creaciones-espanolas-resistencia-escenario/1003744496034_0.html"
 },
 {
 "d": "2026-12-20T00:06:22Z",
@@ -478,6 +555,17 @@ window.CALCO = {
 "u": "https://lithub.com/lit-hub-weekly-december-14-18-2026/"
 },
 {
+"d": "2026-12-19T08:00:00Z",
+"s": "Embedded",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Computer Mommy Won’t Save You",
+"u": "https://embedded.substack.com/p/computer-mommy-wont-save-you-2d39a51d"
+},
+{
 "d": "2026-12-19T07:22:54Z",
 "s": "Revista Crisis",
 "l": "es",
@@ -498,104 +586,6 @@ window.CALCO = {
 ],
 "h": "crisis internacional | la soberanía y el poder tecnológico en el cono sur",
 "u": "https://revistacrisis.com.ar/notas/crisis-internacional-la-soberania-y-el-poder-tecnologico-en-el-cono-sur/"
-},
-{
-"d": "2026-12-19T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Giacomo Leopardi, un sepulcro andante",
-"u": "https://elpais.com/babelia/2026-12-19/giacomo-leopardi-un-sepulcro-andante.html"
-},
-{
-"d": "2026-12-19T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los mejores libros infantiles y juveniles para la carta a los Reyes Magos o Papá Noel",
-"u": "https://elpais.com/babelia/2026-12-19/los-mejores-libros-infantiles-y-juveniles-para-la-carta-a-los-reyes-magos-o-papa-noel.html"
-},
-{
-"d": "2026-12-19T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El escritor macho no tiene quien lo lea",
-"u": "https://elpais.com/babelia/2026-12-19/el-escritor-macho-no-tiene-quien-lo-lea.html"
-},
-{
-"d": "2026-12-19T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Carla Lonzi: Cómo es posible que una mujer sepa pensar así",
-"u": "https://elpais.com/babelia/2026-12-19/carla-lonzi-como-es-posible-que-una-mujer-sepa-pensar-asi.html"
-},
-{
-"d": "2026-12-19T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "C’è uno sciamano nel tuo giardino",
-"u": "https://www.doppiozero.com/ce-uno-sciamano-nel-tuo-giardino"
-},
-{
-"d": "2026-12-19T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Affidarsi alle mele. Cézanne e noi",
-"u": "https://www.doppiozero.com/affidarsi-alle-mele-cezanne-e-noi"
-},
-{
-"d": "2026-12-19T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "John Harrison: Benvenuti a Weirdland",
-"u": "https://www.doppiozero.com/john-harrison-benvenuti-weirdland"
-},
-{
-"d": "2026-12-19T00:03:57Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Bring back the cavalry",
-"u": "https://unherd.com/2026/12/bring-back-the-cavalry/?edition=us"
-},
-{
-"d": "2026-12-19T00:00:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Finishing the Job",
-"u": "https://www.equator.org/articles/finishing-the-job"
 }
 ]
 };
