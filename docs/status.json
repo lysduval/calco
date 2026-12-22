@@ -13,7 +13,7 @@
   "ok": true,
   "error": null,
   "entradas": 38,
-  "recientes": 18
+  "recientes": 17
  },
  {
   "n": "El País",
@@ -69,7 +69,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 12
+  "recientes": 11
  },
  {
   "n": "Letras Libres",
@@ -93,7 +93,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 20
+  "recientes": 19
  },
  {
   "n": "ABC Cultura",
@@ -101,7 +101,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 24
+  "recientes": 21
  },
  {
   "n": "El Mundo",
@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 58,
-  "recientes": 18
+  "recientes": 17
  },
  {
   "n": "El Cultural",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 32
+  "recientes": 30
  },
  {
   "n": "El Confidencial",
@@ -149,7 +149,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 14
+  "recientes": 13
  },
  {
   "n": "Seúl",
@@ -173,7 +173,7 @@
   "ok": true,
   "error": null,
   "entradas": 16,
-  "recientes": 1
+  "recientes": 2
  },
  {
   "n": "Revista Crisis",
@@ -181,7 +181,7 @@
   "ok": true,
   "error": null,
   "entradas": 1929,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Nexos",
@@ -261,7 +261,7 @@
   "ok": true,
   "error": null,
   "entradas": 1000,
-  "recientes": 1
+  "recientes": 2
  },
  {
   "n": "Diacritik",
@@ -357,7 +357,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 5
+  "recientes": 6
  },
  {
   "n": "Doppiozero",
@@ -365,7 +365,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 3
+  "recientes": 6
  },
  {
   "n": "Il Foglio",
@@ -381,7 +381,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 42
+  "recientes": 34
  },
  {
   "n": "London Review of Books",
@@ -421,7 +421,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 2
+  "recientes": 5
  },
  {
   "n": "Sidecar (New Left Review)",
@@ -461,7 +461,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 4
+  "recientes": 8
  },
  {
   "n": "The Critic",
@@ -637,7 +637,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 6
+  "recientes": 7
  },
  {
   "n": "Literary Hub",
@@ -717,7 +717,7 @@
   "ok": true,
   "error": null,
   "entradas": 16,
-  "recientes": 7
+  "recientes": 10
  },
  {
   "n": "Ars Technica",
@@ -757,7 +757,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 0
+  "recientes": 1
  },
  {
   "n": "Platformer",

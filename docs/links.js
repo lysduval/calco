@@ -1,63 +1,215 @@
 window.CALCO = {
-"updated": "2026-12-21T22:37:46Z",
+"updated": "2026-12-22T03:55:38Z",
 "tops": [
 {
-"d": "2026-12-21T17:39:04Z",
-"s": "Letras Libres",
+"d": "2026-12-22T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Auerbach dalla Turchia",
+"u": "https://www.doppiozero.com/auerbach-dalla-turchia"
+},
+{
+"d": "2026-12-21T23:26:57Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
-"es",
 "latam",
 "ideas"
 ],
-"h": "Ubú-Hugo, nuestro patafísico",
-"u": "https://letraslibres.com/literatura/ubu-hugo-nuestro-patafisico/21/12/2026/"
-},
-{
-"d": "2026-12-21T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "En prison, qui a le droit de faire preuve ?",
-"u": "https://aoc.media/analyse/2026/12/21/en-prison-qui-a-le-droit-de-faire-preuve-2/"
+"h": "Mendoza: los dueños de la tierra no son los dueños del agua",
+"u": "https://www.revistaanfibia.com/thiel-en-mendoza-los-duenos-de-la-tierra-no-son-los-duenos-del/"
 }
 ],
 "links": [
 {
-"d": "2026-12-21T22:36:00Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Señales de vida",
-"u": "https://www.zendalibros.com/senales-de-vida/"
-},
-{
-"d": "2026-12-21T22:29:08Z",
+"d": "2026-12-22T03:45:04Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
-"u": "https://www.zeit.de/digital/2026-12/cyberangriff-daad-monitoringtool-lernplattform-datenschutz"
+"h": "Ungeklärte Schicksale: Mehr als 1.000 Menschen gelten in Niedersachsen als vermisst",
+"u": "https://www.zeit.de/news/2026-12/22/mehr-als-1-000-menschen-gelten-in-niedersachsen-als-vermisst"
 },
 {
-"d": "2026-12-21T22:28:42Z",
+"d": "2026-12-22T03:30:10Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Les séries de la semaine : « Phony », « Masters of Sex » et « Chronique arctique »",
+"u": "https://www.lemonde.fr/culture/article/2026/12/22/les-series-de-la-semaine-phony-masters-of-sex-et-chronique-arctique_6824272_3246.html"
+},
+{
+"d": "2026-12-22T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Deborah Levy: Gertrude Stein genio a Parigi",
+"u": "https://www.doppiozero.com/deborah-levy-gertrude-stein-genio-parigi"
+},
+{
+"d": "2026-12-22T02:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Harrison Ford, actor, 84 años, y la advertencia que recibió en 1966: \"Chico, nunca vas a triunfar en este negocio\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-22/harrison-ford-advertencia-actor-1966-1qrt_4484800/"
+},
+{
+"d": "2026-12-22T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Pacchetti entomologici",
+"u": "https://www.doppiozero.com/pacchetti-entomologici"
+},
+{
+"d": "2026-12-22T01:48:13Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Abolishing the Lords is a start. Now, finish the revolution",
+"u": "https://www.newstatesman.com/politics/westminster/2026/12/abolishing-the-lords-is-a-start-now-finish-the-revolution"
+},
+{
+"d": "2026-12-22T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los villancicos pop, modernos y estancados: todos quieren su 'hit' navideño pero siguen mandando los clásicos",
+"u": "https://www.elespanol.com/el-cultural/escenarios/musica/20261222/villancicos-pop-modernos-estancados-quieren-hit-navideno-siguen-mandando-clasicos/1003744495295_0.html"
+},
+{
+"d": "2026-12-22T00:36:11Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Chema Madoz, gran retratista de ideas, saca a la luz su 'Manual de un distraído'",
+"u": "https://www.abc.es/cultura/arte/chema-madoz-gran-retratista-ideas-saca-luz-20261222161226-nt.html"
+},
+{
+"d": "2026-12-22T00:03:43Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "The university wars are just beginning",
+"u": "https://unherd.com/2026/12/the-university-wars-are-just-beginning/?edition=us"
+},
+{
+"d": "2026-12-21T23:47:39Z",
+"s": "Simon Willison",
+"l": "en",
+"t": [
+"tech"
+],
+"h": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"u": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+},
+{
+"d": "2026-12-21T23:27:16Z",
 "s": "Artforum",
 "l": "en",
 "t": [
 "eeuu",
 "arte"
 ],
-"h": "Bird Intrusion Forces Saint Louis Art Museum to Close Impressionism Show",
-"u": "https://www.artforum.com/news/bird-intrusion-forces-saint-louis-art-museum-to-close-show-1234766289/"
+"h": "Venice Biennale 2028 Roundup: Six Countries Name Participating Artists",
+"u": "https://www.artforum.com/news/venice-biennale-2028-roundup-six-countries-1234766306/"
+},
+{
+"d": "2026-12-21T23:11:23Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "22 de diciembre de 1936: Detención de un delegado socialista de la Junta",
+"u": "https://www.zendalibros.com/22-de-diciembre-de-1936-detencion-de-un-delegado-socialista-de-la-junta/"
+},
+{
+"d": "2026-12-21T23:11:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "US Rep. Lauren Boebert resigns for head start on private sector",
+"u": "https://www.9news.com/article/news/politics/rep-lauren-boebert-resigns/73-26e23a6c-d7c8-4b29-84a9-a4a1b2a6cd5c"
+},
+{
+"d": "2026-12-21T23:07:36Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Strage di Lampedusa, le ong: «Quel barcone è stato sorvolato»",
+"u": "https://ilmanifesto.it/strage-di-lampedusa-le-ong-quel-barcone-e-stato-sorvolato"
+},
+{
+"d": "2026-12-21T23:05:26Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Nvidia scandal propels Congress to crack down on chip exports",
+"u": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+},
+{
+"d": "2026-12-21T23:00:48Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Rendre compte de la prostitution",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/22/carnet-dun-client-prostitution/"
+},
+{
+"d": "2026-12-21T22:24:17Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Escudellers, año 1969",
+"u": "https://www.lavanguardia.com/cultura/20261221/11714496/escudellers-ano-1969.html"
 },
 {
 "d": "2026-12-21T22:11:56Z",
@@ -91,28 +243,6 @@ window.CALCO = {
 ],
 "h": "Marisa Paredes, la obrera de la cultura que sigue presente en el teatro",
 "u": "https://elpais.com/cultura/2026-12-21/marisa-paredes-la-obrera-de-la-cultura-que-sigue-presente-en-el-teatro.html"
-},
-{
-"d": "2026-12-21T21:42:20Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-"u": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
-},
-{
-"d": "2026-12-21T21:29:24Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort",
-"u": "https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html"
 },
 {
 "d": "2026-12-21T21:28:36Z",
@@ -170,17 +300,6 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
 },
 {
-"d": "2026-12-21T19:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "'La bola negra' ya tiene día de estreno en Movistar Plus+: cuándo y por cuánto puedes ver la película de Los Javis que arrasa en premios",
-"u": "https://www.elconfidencial.com/cultura/2026-12-21/la-bola-negra-estreno-movistar-plus-cuando-cuanto-ver-javis-1qrt_4489738/"
-},
-{
 "d": "2026-12-21T18:58:00Z",
 "s": "taz",
 "l": "de",
@@ -201,39 +320,6 @@ window.CALCO = {
 ],
 "h": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
 "u": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
-},
-{
-"d": "2026-12-21T18:48:41Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere la mecenas y empresaria Isabel Suqué, presidenta del Festival de Peralada",
-"u": "https://www.lavanguardia.com/cultura/20261221/11714306/muere-mecenas-empresaria-isabel-suque-presidenta-festival-peralada.html"
-},
-{
-"d": "2026-12-21T18:44:06Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Roca Rey anuncia su retirada del toreo por tiempo indefinido",
-"u": "https://www.abc.es/cultura/toros/roca-rey-anuncia-retirada-toreo-tiempo-indefinido-20261221145350-nt.html"
-},
-{
-"d": "2026-12-21T18:10:44Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Una grande biblioteca al tramonto: Anna’s Archive offline",
-"u": "https://ilmanifesto.it/una-grande-biblioteca-al-tramonto-annas-archive-offline"
 },
 {
 "d": "2026-12-21T18:08:13Z",
@@ -269,6 +355,18 @@ window.CALCO = {
 "u": "https://www.nexos.com.mx/como-se-podria-violar-en-una-casa-tan-bonita/"
 },
 {
+"d": "2026-12-21T17:39:04Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Ubú-Hugo, nuestro patafísico",
+"u": "https://letraslibres.com/literatura/ubu-hugo-nuestro-patafisico/21/12/2026/"
+},
+{
 "d": "2026-12-21T17:08:00Z",
 "s": "Dazed",
 "l": "en",
@@ -277,6 +375,17 @@ window.CALCO = {
 ],
 "h": "What kind of creative are you really? Take our quiz to find out",
 "u": "https://www.dazeddigital.com/life-culture/article/71563/1/what-kind-of-creative-are-you-really-take-dazed-club-creative-archetype-quiz?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-kind-of-creative-are-you-really-take-our-quiz-to-find-out"
+},
+{
+"d": "2026-12-21T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "En prison, qui a le droit de faire preuve ?",
+"u": "https://aoc.media/analyse/2026/12/21/en-prison-qui-a-le-droit-de-faire-preuve-2/"
 },
 {
 "d": "2026-12-21T17:00:00Z",
@@ -299,17 +408,6 @@ window.CALCO = {
 ],
 "h": "Une femme s’éteint – sur Les Noms de Feliza de Juan Gabriel Vásquez",
 "u": "https://aoc.media/critique/2026/12/21/une-femme-seteint-sur-les-noms-de-feliza-de-juan-gabriel-vasquez-2/"
-},
-{
-"d": "2026-12-21T17:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "2026: The year in politics",
-"u": "https://www.newstatesman.com/podcasts/2026/12/2026-the-year-in-politics"
 },
 {
 "d": "2026-12-21T16:47:05Z",
@@ -343,17 +441,6 @@ window.CALCO = {
 ],
 "h": "James Hannaham has won the 2026 John Dos Passos Prize.",
 "u": "https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/"
-},
-{
-"d": "2026-12-21T14:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Festival apologizes after rogue drone flies into Chainsmokers singer’s head",
-"u": "https://stereogum.com/2574164/festival-apologizes-after-rogue-drone-flies-into-chainsmokers-singers-head/news"
 },
 {
 "d": "2026-12-21T13:34:07Z",
@@ -411,17 +498,6 @@ window.CALCO = {
 "u": "https://engelsbergideas.com/notebook/lee-jae-myung-weak-at-home-strong-abroad/"
 },
 {
-"d": "2026-12-21T11:35:52Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Carmen Maura recibirá el Goya de Honor 2027",
-"u": "https://www.elespanol.com/el-cultural/cine/20261221/carmen-maura-recibira-goya-honor/1003744502100_0.html"
-},
-{
 "d": "2026-12-21T11:07:01Z",
 "s": "Revista de Libros",
 "l": "es",
@@ -460,8 +536,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "The Best Performances of 2026, from the Super Bowl to the Jellicle Ball",
-"u": "https://www.newyorker.com/culture/2026-in-review/the-best-performances-of-2026-from-the-super-bowl-to-the-jellicle-ball"
+"h": "Visiting Hours",
+"u": "https://www.newyorker.com/magazine/2026/12/28/visiting-hours"
 },
 {
 "d": "2026-12-21T11:00:00Z",
@@ -483,6 +559,17 @@ window.CALCO = {
 ],
 "h": "The 2026 Stratechery Year in Review",
 "u": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/"
+},
+{
+"d": "2026-12-21T10:45:11Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "13 giorni per capire il futuro",
+"u": "https://www.ilpost.it/2026/12/21/13-giorni-per-capire-il-futuro/"
 },
 {
 "d": "2026-12-21T09:09:15Z",
@@ -531,17 +618,6 @@ window.CALCO = {
 "u": "https://www.eurozine.com/our-picks-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=our-picks-of-2026"
 },
 {
-"d": "2026-12-21T08:01:39Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il “Dunesday” è andato benissimo",
-"u": "https://www.ilpost.it/2026/12/21/dunesday-avengers-doomsday-dune-parte-tre-incassi-stati-uniti-weekend/"
-},
-{
 "d": "2026-12-21T06:00:50Z",
 "s": "Jot Down",
 "l": "es",
@@ -562,50 +638,6 @@ window.CALCO = {
 ],
 "h": "‘Política en España’, el magisterio de José Ramón Montero al servicio de la democracia",
 "u": "https://elpais.com/babelia/2026-12-21/politica-en-espana-el-magisterio-de-jose-ramon-montero-al-servicio-de-la-democracia.html"
-},
-{
-"d": "2026-12-21T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Breve storia teatrale del presepe",
-"u": "https://www.doppiozero.com/breve-storia-teatrale-del-presepe"
-},
-{
-"d": "2026-12-21T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Fabio Mauri, gli anni dell'Aquila",
-"u": "https://www.doppiozero.com/fabio-mauri-gli-anni-dellaquila"
-},
-{
-"d": "2026-12-21T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Fiabe filosofiche scritte e cantate",
-"u": "https://www.doppiozero.com/fiabe-filosofiche-scritte-e-cantate"
-},
-{
-"d": "2026-12-21T00:04:20Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Andy Burnham’s ADHD politics",
-"u": "https://unherd.com/2026/12/andy-burnhams-adhd-politics/?edition=us"
 },
 {
 "d": "2026-12-20T23:00:35Z",
@@ -716,17 +748,6 @@ window.CALCO = {
 ],
 "h": "Jonathan Franzen",
 "u": "https://seul.ar/jonathan-franzen/"
-},
-{
-"d": "2026-12-20T00:06:22Z",
-"s": "Revista Crisis",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "las urnas y las calles en España",
-"u": "https://revistacrisis.com.ar/notas/las-urnas-y-las-calles-en-espana/"
 }
 ]
 };
