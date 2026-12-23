@@ -1,73 +1,271 @@
 window.CALCO = {
-"updated": "2026-12-23T00:27:54Z",
+"updated": "2026-12-23T07:13:35Z",
 "tops": [
 {
-"d": "2026-12-22T21:41:24Z",
-"s": "Artishock",
+"d": "2026-12-23T04:30:01Z",
+"s": "Babelia",
 "l": "es",
 "t": [
-"latam",
-"arte"
-],
-"h": "LA CASA LLENA DE PÁJAROS Y LA CABEZA SIN BARRER",
-"u": "https://artishockrevista.com/2026/12/22/la-casa-llena-de-pajaros-y-la-cabeza-sin-barrer/"
-},
-{
-"d": "2026-12-22T21:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
+"es",
 "letras"
 ],
-"h": "Capsule temporelle",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/22/capsule-temporelle/"
+"h": "La noche vieja",
+"u": "https://elpais.com/babelia/2026-12-23/la-noche-vieja.html"
+},
+{
+"d": "2026-12-23T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Naomi Klein Astra Taylor, no no",
+"u": "https://www.doppiozero.com/naomi-klein-astra-taylor-no-no"
 }
 ],
 "links": [
 {
-"d": "2026-12-23T00:23:32Z",
+"d": "2026-12-23T07:03:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Clint Eastwood, actor y director de cine: \"Las opiniones son como los culos, todos tenemos uno\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-23/clint-eastwood-frases-celebres-opiniones_4492739/"
+},
+{
+"d": "2026-12-23T07:02:35Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere Clint Eastwood, última hora en directo | Reacciones al fallecimiento de la leyenda de Hollywood",
+"u": "https://www.lavanguardia.com/cultura/20261223/11715392/muere-clint-eastwood-96-anos-actor-director-cine-hollywood-muerte-peliculas-reacciones-ultima-hora-en-directo.html"
+},
+{
+"d": "2026-12-23T07:00:52Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Gustavo Ariel Schwartz: «La condición humana consiste precisamente en creer en lo inútil y en concebir lo imposible»",
+"u": "https://www.jotdown.es/2026/12/gustavo-ariel-schwartz-entrevista/"
+},
+{
+"d": "2026-12-23T07:00:08Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
-"u": "https://www.zeit.de/news/2026-12/23/trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran"
+"h": "Ein Jahrhundertstar: 125. Geburtstag: Die Frau, die sich Marlene Dietrich nannte",
+"u": "https://www.zeit.de/news/2026-12/23/125-geburtstag-die-frau-die-sich-marlene-dietrich-nannte"
 },
 {
-"d": "2026-12-23T00:10:11Z",
-"s": "UnHerd",
-"l": "en",
+"d": "2026-12-23T06:53:20Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Doce meses que se nos desvanecieron entre los dedos",
+"u": "https://www.abc.es/cultura/cultural/doce-meses-desvanecieron-dedos-20261222162250-nt.html"
+},
+{
+"d": "2026-12-23T06:40:45Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Clint Eastwood: las 10 películas para recordar al último gran vaquero de Hollywood",
+"u": "https://theobjective.com/cultura/cine/2026-12-23/clint-eastwood-peliculas-ultimo-vauqero-hollywood/"
+},
+{
+"d": "2026-12-23T06:34:37Z",
+"s": "FAZ",
+"l": "de",
 "t": [
 "europa",
-"ideas"
+"arte"
 ],
-"h": "The first agentic Christmas",
-"u": "https://unherd.com/2026/12/the-first-agentic-christmas/?edition=us"
+"h": "Online-Wettbörsen: Du kannst auf alles wetten, auf Krieg und Frieden und Bigfoot",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/digital-wettboersen-in-usa-wollen-nicht-kontrolliert-werden-accg-201796044.html"
 },
 {
-"d": "2026-12-22T23:39:00Z",
-"s": "Clone",
-"l": "en",
+"d": "2026-12-23T06:14:33Z",
+"s": "El Mundo",
+"l": "es",
 "t": [
-"eeuu",
-"tech"
+"es",
+"arte"
 ],
-"h": "A 35-year-old man went missing early Saturday morning after leaving one of Brooklyn’s biggest nightclubs",
-"u": "https://gothamist.com/news/another-club-goer-goes-missing-at-brooklyn-venue-with-history-of-safety-issues?utm_medium=social&utm_source=twitter&utm_campaign=shared_twitter"
+"h": "El mundo del cine rinde tributo a la leyenda Clint Eastwood: \"No era solo una estrella, era Hollywood\"",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b66c7fc6c83a11b8b45ab.html"
 },
 {
-"d": "2026-12-22T23:30:03Z",
+"d": "2026-12-23T06:11:57Z",
 "s": "Le Monde",
 "l": "fr",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Les films à l’affiche : « Roma Elastica », « The Baltimorons. Noël à Baltimore », « I Play Rocky »…",
-"u": "https://www.lemonde.fr/cinema/article/2026/12/23/les-films-a-l-affiche-roma-elastica-the-baltimorons-noel-a-baltimore-i-play-rocky_6824602_3476.html"
+"h": "EN DIRECT, mort de Clint Eastwood : « nom synonyme de cinéma », homme au « talent remarquable »… Suivez les hommages à la légende du septième art",
+"u": "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-nom-synonyme-de-cinema-homme-au-talent-remarquable-suivez-les-hommages-a-la-legende-du-septieme-art_6824844_3246.html"
+},
+{
+"d": "2026-12-23T06:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Andy Burnham must also focus on the other side of homelessness",
+"u": "https://www.newstatesman.com/spotlight/2026/12/andy-burnham-must-also-focus-on-the-other-side-of-homelessness"
+},
+{
+"d": "2026-12-23T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Où va-t-il neiger à Noël en Europe ?",
+"u": "https://legrandcontinent.eu/fr/2026/12/23/ou-va-t-il-neiger-a-noel-en-europe/"
+},
+{
+"d": "2026-12-23T05:00:26Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "All the new European funds launched in 2026",
+"u": "https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/"
+},
+{
+"d": "2026-12-23T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse ante ellos",
+"u": "https://elpais.com/babelia/2026-12-23/pinacoteca-sonada-cuadros-que-recrean-emociones-la-emocion-de-recrearse-ante-ellos.html"
+},
+{
+"d": "2026-12-23T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Andréi Kurkov, escritor: “En Ucrania, la literatura es terapia, motivación, documentación y contrapropaganda”",
+"u": "https://elpais.com/cultura/2026-12-23/andrei-kurkov-escritor-en-ucrania-la-literatura-es-terapia-motivacion-documentacion-y-contrapropaganda.html"
+},
+{
+"d": "2026-12-23T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Madame Bovary klagt an: Elif Shafak erzählt die Geschichte Gustave Flauberts aus weiblicher Sicht",
+"u": "https://www.nzz.ch/feuilleton/buecher/madame-bovary-klagt-an-elif-shafak-erzaehlt-die-geschichte-gustave-flauberts-aus-weiblicher-sicht-ld.10099506"
+},
+{
+"d": "2026-12-23T04:15:05Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Letizia, de Rubén Amón",
+"u": "https://www.zendalibros.com/letizia-de-ruben-amon/"
+},
+{
+"d": "2026-12-23T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il bianco essenziale di Richard Avedon",
+"u": "https://www.doppiozero.com/il-bianco-essenziale-di-richard-avedon"
+},
+{
+"d": "2026-12-23T02:00:30Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Muere Clint Eastwood a los 96 años: el 'maverick' de Hollywood que conectó lo clásico con la modernidad",
+"u": "https://www.elespanol.com/el-cultural/20261223/muere-clint-eastwood-leyenda-cine-anos/1003744504840_0.html"
+},
+{
+"d": "2026-12-23T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Otello, scene da un naufragio psichico",
+"u": "https://www.doppiozero.com/otello-scene-da-un-naufragio-psichico"
+},
+{
+"d": "2026-12-23T02:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Justin Timberlake Can’t Stop Talking About His Controversies",
+"u": "https://www.newyorker.com/culture/on-television/justin-timberlake-cant-stop-talking-about-his-controversies"
+},
+{
+"d": "2026-12-23T01:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Clint Eastwood, Hollywood icon and Oscar-winning director, dies at 96",
+"u": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-22/clint-eastwood-dead"
+},
+{
+"d": "2026-12-23T00:12:59Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Vermeer’s radical politics",
+"u": "https://unherd.com/2026/12/vermeers-radical-politics/?edition=us"
 },
 {
 "d": "2026-12-22T23:14:44Z",
@@ -79,17 +277,6 @@ window.CALCO = {
 ],
 "h": "NASA schedules emergency spacewalks for space station due to thermal issue",
 "u": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-},
-{
-"d": "2026-12-22T23:11:23Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "23 de diciembre de 1936: Primera transfusión de sangre",
-"u": "https://www.zendalibros.com/23-de-diciembre-de-1936-primera-transfusion-de-sangre/"
 },
 {
 "d": "2026-12-22T23:04:35Z",
@@ -136,6 +323,17 @@ window.CALCO = {
 "u": "https://www.theguardian.com/culture/video/2026/dec/23/the-painstakingly-crafted-eyeballs-on-display-in-a-major-puppet-exhibition-hidden-gems-video"
 },
 {
+"d": "2026-12-22T21:41:24Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "LA CASA LLENA DE PÁJAROS Y LA CABEZA SIN BARRER",
+"u": "https://artishockrevista.com/2026/12/22/la-casa-llena-de-pajaros-y-la-cabeza-sin-barrer/"
+},
+{
 "d": "2026-12-22T21:08:08Z",
 "s": "The Common Reader",
 "l": "en",
@@ -145,6 +343,17 @@ window.CALCO = {
 ],
 "h": "An Iris Murdoch renaissance?",
 "u": "https://www.commonreader.co.uk/p/an-iris-murdoch-renaissance"
+},
+{
+"d": "2026-12-22T21:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Capsule temporelle",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/22/capsule-temporelle/"
 },
 {
 "d": "2026-12-22T20:59:21Z",
@@ -169,28 +378,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/22/coup-detat/"
 },
 {
-"d": "2026-12-22T20:31:44Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Harfouch liest Arno Schmidt: Immer diese Vergangenheiten!",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/hoerbuch/corinna-harfouch-liest-seelandschaft-mit-pocahontas-accg-201777586.html"
-},
-{
-"d": "2026-12-22T20:31:33Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Siente usted a cenar a un pobre (de derechas)",
-"u": "https://www.elmundo.es/cultura/2026/12/22/6b2a49eb21efa0c66d8b4592.html"
-},
-{
 "d": "2026-12-22T19:48:56Z",
 "s": "Jacobin",
 "l": "en",
@@ -213,17 +400,6 @@ window.CALCO = {
 "u": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/"
 },
 {
-"d": "2026-12-22T19:02:48Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid",
-"u": "https://elpais.com/cultura/2026-12-22/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sido-operado-en-madrid.html"
-},
-{
 "d": "2026-12-22T18:45:00Z",
 "s": "taz",
 "l": "de",
@@ -233,28 +409,6 @@ window.CALCO = {
 ],
 "h": "New Wave-Band Ernst: Das fiebrige Drängeln",
 "u": "https://taz.de/New-Wave-Band-Ernst/!6240223/"
-},
-{
-"d": "2026-12-22T18:12:37Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Dans la guerre des puces, Washington ne peut gagner que si l’Europe capitule",
-"u": "https://legrandcontinent.eu/fr/2026/12/22/dans-la-guerre-des-puces-washington-ne-peut-gagner-que-si-leurope-capitule/"
-},
-{
-"d": "2026-12-22T17:35:54Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Una de las mayores editoriales de música demanda a Suno y Anthropic por 1.000 millones de dólares",
-"u": "https://www.abc.es/cultura/musica/mayores-editoriales-musica-demanda-suno-anthropic-1000-20261222183554-nt.html"
 },
 {
 "d": "2026-12-22T17:35:00Z",
@@ -276,17 +430,6 @@ window.CALCO = {
 ],
 "h": "Goteo responde ante el bloqueo de tarjetas por la oleada de ‘hackeos’: más tiempo para el objetivo mínimo y facilidades para donar vía transferencia",
 "u": "https://www.lamarea.com/2026/12/22/goteo-responde-hackeo/"
-},
-{
-"d": "2026-12-22T17:12:32Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Supersubmarina llega al número uno con su disco tributo diez años después del accidente",
-"u": "https://theobjective.com/cultura/musica/2026-12-22/supersubmarina-numero-uno-disco-tributo-diez-anos-accidente/"
 },
 {
 "d": "2026-12-22T17:00:00Z",
@@ -322,17 +465,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/22/parler-martien-sur-la-fille-de-mars-de-carla-demierre-2/"
 },
 {
-"d": "2026-12-22T16:43:06Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Supersubmarina, líder en la lista de discos más vendidos con ‘De las canciones infinitas’",
-"u": "https://www.lavanguardia.com/cultura/20261222/11715153/supersubmarina-lider-lista-discos-mas-vendidos-canciones-infinitas.html"
-},
-{
 "d": "2026-12-22T15:47:30Z",
 "s": "Il Post",
 "l": "it",
@@ -364,17 +496,6 @@ window.CALCO = {
 ],
 "h": "Winter Break: December 22nd to January 4th",
 "u": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
-},
-{
-"d": "2026-12-22T14:32:25Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "All the decacorns in Europe: listed",
-"u": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/"
 },
 {
 "d": "2026-12-22T13:31:47Z",
@@ -410,17 +531,6 @@ window.CALCO = {
 "u": "https://thebaffler.com/latest/our-year-of-the-baffler-2026-webb?utm_source%3Drss-feed%26utm_medium%3Drss%26utm_campaign%3Dfeed"
 },
 {
-"d": "2026-12-22T12:06:58Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Cultura compra por 130.000 euros el fondo de Ana María Matute, con manuscritos, dibujos, fotos y 5.000 cartas",
-"u": "https://www.elespanol.com/el-cultural/letras/20261222/cultura-compra-euros-fondo-ana-maria-matute-manuscritos-dibujos-fotos-cartas/1003744503718_0.html"
-},
-{
 "d": "2026-12-22T12:00:00Z",
 "s": "AnOther",
 "l": "en",
@@ -440,17 +550,6 @@ window.CALCO = {
 ],
 "h": "The Minotaur at Russia’s heart",
 "u": "https://engelsbergideas.com/notebook/the-minotaur-at-russias-heart/"
-},
-{
-"d": "2026-12-22T11:14:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El Ministerio de Cultura adquiere por 130.000 euros el legado personal de Ana María Matute",
-"u": "https://www.elconfidencial.com/cultura/2026-12-22/-legado-personal-de-ana-maria-matute_4491275/"
 },
 {
 "d": "2026-12-22T11:13:23Z",
@@ -476,17 +575,6 @@ window.CALCO = {
 },
 {
 "d": "2026-12-22T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Your Flight Is Delayed for Mysterious Reasons Within Our Control",
-"u": "https://www.newyorker.com/humor/shouts-murmurs/your-flight-is-delayed-for-mysterious-reasons-within-our-control"
-},
-{
-"d": "2026-12-22T11:00:00Z",
 "s": "Aeon",
 "l": "en",
 "t": [
@@ -494,17 +582,6 @@ window.CALCO = {
 ],
 "h": "Mapping our dynamic minds",
 "u": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
-},
-{
-"d": "2026-12-22T10:50:13Z",
-"s": "Caimán Cuadernos de Cine",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La persistencia de la mirada",
-"u": "https://www.caimanediciones.es/la-persistencia-de-la-mirada/"
 },
 {
 "d": "2026-12-22T09:00:00Z",
@@ -554,17 +631,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/revista/fogonazos-del-pasado/22/12/2026/"
 },
 {
-"d": "2026-12-22T06:43:26Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "‘Ted Lasso’: psicología del maestro ignorante (1)",
-"u": "https://www.jotdown.es/2026/12/ted-lasso-psicologia-maestro-ignorante-1/"
-},
-{
 "d": "2026-12-22T06:00:25Z",
 "s": "A*Desk",
 "l": "es",
@@ -596,61 +662,6 @@ window.CALCO = {
 ],
 "h": "Operación Xerox: cómo unos activistas y un cardenal engañaron a la dictadura para documentar la tortura en Brasil",
 "u": "https://elpais.com/babelia/2026-12-22/operacion-xerox-como-unos-activistas-y-un-cardenal-enganaron-a-la-dictadura-para-documentar-la-tortura-en-brasil.html"
-},
-{
-"d": "2026-12-22T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Der Hoodie als neues Bussgewand: Beobachtungen aus dem Alltag der amerikanischen Superreichen",
-"u": "https://www.nzz.ch/feuilleton/der-hoodie-als-neues-bussgewand-beobachtungen-aus-dem-alltag-der-amerikanischen-superreichen-ld.10098481"
-},
-{
-"d": "2026-12-22T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Auerbach dalla Turchia",
-"u": "https://www.doppiozero.com/auerbach-dalla-turchia"
-},
-{
-"d": "2026-12-22T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Deborah Levy: Gertrude Stein genio a Parigi",
-"u": "https://www.doppiozero.com/deborah-levy-gertrude-stein-genio-parigi"
-},
-{
-"d": "2026-12-22T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Pacchetti entomologici",
-"u": "https://www.doppiozero.com/pacchetti-entomologici"
-},
-{
-"d": "2026-12-22T01:48:13Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Abolishing the Lords is a start. Now, finish the revolution",
-"u": "https://www.newstatesman.com/politics/westminster/2026/12/abolishing-the-lords-is-a-start-now-finish-the-revolution"
 },
 {
 "d": "2026-12-22T00:00:00Z",
@@ -729,6 +740,17 @@ window.CALCO = {
 "u": "https://www.nexos.com.mx/como-se-podria-violar-en-una-casa-tan-bonita/"
 },
 {
+"d": "2026-12-21T14:30:50Z",
+"s": "Embedded",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "No—em-dashes are not a sign of AI",
+"u": "https://embedded.substack.com/p/noem-dashes-are-not-a-sign-of-ai"
+},
+{
 "d": "2026-12-21T11:07:01Z",
 "s": "Revista de Libros",
 "l": "es",
@@ -759,17 +781,6 @@ window.CALCO = {
 ],
 "h": "Our picks of 2026",
 "u": "https://www.eurozine.com/our-picks-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=our-picks-of-2026"
-},
-{
-"d": "2026-12-21T04:30:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Política en España’, el magisterio de José Ramón Montero al servicio de la democracia",
-"u": "https://elpais.com/babelia/2026-12-21/politica-en-espana-el-magisterio-de-jose-ramon-montero-al-servicio-de-la-democracia.html"
 }
 ]
 };
