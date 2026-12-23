@@ -1,40 +1,216 @@
 window.CALCO = {
-"updated": "2026-12-22T19:17:28Z",
+"updated": "2026-12-23T00:27:54Z",
 "tops": [
 {
-"d": "2026-12-22T17:00:00Z",
-"s": "AOC",
+"d": "2026-12-22T21:41:24Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "LA CASA LLENA DE PÁJAROS Y LA CABEZA SIN BARRER",
+"u": "https://artishockrevista.com/2026/12/22/la-casa-llena-de-pajaros-y-la-cabeza-sin-barrer/"
+},
+{
+"d": "2026-12-22T21:00:00Z",
+"s": "En attendant Nadeau",
 "l": "fr",
 "t": [
 "europa",
-"ideas"
+"letras"
 ],
-"h": "Au-delà du productivisme ? Une relecture de la crise agricole",
-"u": "https://aoc.media/analyse/2026/12/22/au-dela-du-productivisme-une-relecture-de-la-crise-agricole-2/"
-},
-{
-"d": "2026-12-22T13:31:47Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The wisdom of floods",
-"u": "https://engelsbergideas.com/reviews/the-wisdom-of-floods/"
+"h": "Capsule temporelle",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/22/capsule-temporelle/"
 }
 ],
 "links": [
 {
-"d": "2026-12-22T19:06:26Z",
+"d": "2026-12-23T00:23:32Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "City Chicken: Foltervorwürfe im Hähnchenimperium",
-"u": "https://www.zeit.de/video/2026-12/city-chicken-berlin-sonnenallee-foltervorwuerfe-verbrechen-podcast"
+"h": "USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
+"u": "https://www.zeit.de/news/2026-12/23/trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran"
+},
+{
+"d": "2026-12-23T00:10:11Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "The first agentic Christmas",
+"u": "https://unherd.com/2026/12/the-first-agentic-christmas/?edition=us"
+},
+{
+"d": "2026-12-22T23:39:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "A 35-year-old man went missing early Saturday morning after leaving one of Brooklyn’s biggest nightclubs",
+"u": "https://gothamist.com/news/another-club-goer-goes-missing-at-brooklyn-venue-with-history-of-safety-issues?utm_medium=social&utm_source=twitter&utm_campaign=shared_twitter"
+},
+{
+"d": "2026-12-22T23:30:03Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Les films à l’affiche : « Roma Elastica », « The Baltimorons. Noël à Baltimore », « I Play Rocky »…",
+"u": "https://www.lemonde.fr/cinema/article/2026/12/23/les-films-a-l-affiche-roma-elastica-the-baltimorons-noel-a-baltimore-i-play-rocky_6824602_3476.html"
+},
+{
+"d": "2026-12-22T23:14:44Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "NASA schedules emergency spacewalks for space station due to thermal issue",
+"u": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+},
+{
+"d": "2026-12-22T23:11:23Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "23 de diciembre de 1936: Primera transfusión de sangre",
+"u": "https://www.zendalibros.com/23-de-diciembre-de-1936-primera-transfusion-de-sangre/"
+},
+{
+"d": "2026-12-22T23:04:35Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Campo largo, i punti dell’intesa",
+"u": "https://ilmanifesto.it/campo-largo-punti-programma-intesa"
+},
+{
+"d": "2026-12-22T22:54:35Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+},
+{
+"d": "2026-12-22T22:53:17Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Printed Matter Cancels 2027 LA Art Book Fair",
+"u": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/"
+},
+{
+"d": "2026-12-22T22:46:35Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "The painstakingly crafted eyeballs on display in a major puppet exhibition | Hidden Gems – video",
+"u": "https://www.theguardian.com/culture/video/2026/dec/23/the-painstakingly-crafted-eyeballs-on-display-in-a-major-puppet-exhibition-hidden-gems-video"
+},
+{
+"d": "2026-12-22T21:08:08Z",
+"s": "The Common Reader",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "An Iris Murdoch renaissance?",
+"u": "https://www.commonreader.co.uk/p/an-iris-murdoch-renaissance"
+},
+{
+"d": "2026-12-22T20:59:21Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Retours à Brecht",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/22/brecht-linactuel/"
+},
+{
+"d": "2026-12-22T20:59:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Vivisection d’un coup d’État",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/22/coup-detat/"
+},
+{
+"d": "2026-12-22T20:31:44Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Harfouch liest Arno Schmidt: Immer diese Vergangenheiten!",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/hoerbuch/corinna-harfouch-liest-seelandschaft-mit-pocahontas-accg-201777586.html"
+},
+{
+"d": "2026-12-22T20:31:33Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Siente usted a cenar a un pobre (de derechas)",
+"u": "https://www.elmundo.es/cultura/2026/12/22/6b2a49eb21efa0c66d8b4592.html"
+},
+{
+"d": "2026-12-22T19:48:56Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Colombia’s Far-Right Leader Has Chosen War Over Peace",
+"u": "https://jacobin.com/2026/12/war-espriella-farc-peace-agreement"
+},
+{
+"d": "2026-12-22T19:29:52Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Calgary Flames goalie Devin Cooley traded a puck for some Kierkegaard.",
+"u": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/"
 },
 {
 "d": "2026-12-22T19:02:48Z",
@@ -48,17 +224,6 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/2026-12-22/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sido-operado-en-madrid.html"
 },
 {
-"d": "2026-12-22T18:57:58Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Bargaining for Our Common Planet",
-"u": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels"
-},
-{
 "d": "2026-12-22T18:45:00Z",
 "s": "taz",
 "l": "de",
@@ -70,17 +235,6 @@ window.CALCO = {
 "u": "https://taz.de/New-Wave-Band-Ernst/!6240223/"
 },
 {
-"d": "2026-12-22T18:29:37Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Pre-Raphaelite Painting Thought to Be Copy Is an Original Rossetti",
-"u": "https://www.artforum.com/news/pre-raphaelite-painting-thought-to-be-copy-is-an-original-1234766487/"
-},
-{
 "d": "2026-12-22T18:12:37Z",
 "s": "Le Grand Continent",
 "l": "fr",
@@ -90,28 +244,6 @@ window.CALCO = {
 ],
 "h": "Dans la guerre des puces, Washington ne peut gagner que si l’Europe capitule",
 "u": "https://legrandcontinent.eu/fr/2026/12/22/dans-la-guerre-des-puces-washington-ne-peut-gagner-que-si-leurope-capitule/"
-},
-{
-"d": "2026-12-22T18:00:12Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "« Roma Elastica » : le crépuscule d’une actrice dans une Rome rétro-futuriste",
-"u": "https://www.lemonde.fr/culture/article/2026/12/22/roma-elastica-le-crepuscule-d-une-actrice-dans-une-rome-retro-futuriste_6824553_3246.html"
-},
-{
-"d": "2026-12-22T17:49:44Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-"u": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
 },
 {
 "d": "2026-12-22T17:35:54Z",
@@ -135,17 +267,6 @@ window.CALCO = {
 "u": "https://www.dazeddigital.com/beauty/article/71581/1/so-you-want-to-smell-like-arsenal-midfielder-eberechi-eze-maison-crivelli?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=arsenal-midfielder-eberechi-eze-shares-his-fragrance-secrets"
 },
 {
-"d": "2026-12-22T17:28:24Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Serie „Charité 1831“: Sie bekämpfen die Cholera, doch gemeint ist Corona",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/ard-serie-charite-1831-ist-nicht-historisch-sondern-gestrig-201782642.html"
-},
-{
 "d": "2026-12-22T17:25:03Z",
 "s": "La Marea",
 "l": "es",
@@ -157,17 +278,6 @@ window.CALCO = {
 "u": "https://www.lamarea.com/2026/12/22/goteo-responde-hackeo/"
 },
 {
-"d": "2026-12-22T17:20:26Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-"u": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
-},
-{
 "d": "2026-12-22T17:12:32Z",
 "s": "The Objective",
 "l": "es",
@@ -177,6 +287,17 @@ window.CALCO = {
 ],
 "h": "Supersubmarina llega al número uno con su disco tributo diez años después del accidente",
 "u": "https://theobjective.com/cultura/musica/2026-12-22/supersubmarina-numero-uno-disco-tributo-diez-anos-accidente/"
+},
+{
+"d": "2026-12-22T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Au-delà du productivisme ? Une relecture de la crise agricole",
+"u": "https://aoc.media/analyse/2026/12/22/au-dela-du-productivisme-une-relecture-de-la-crise-agricole-2/"
 },
 {
 "d": "2026-12-22T17:00:00Z",
@@ -201,17 +322,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/22/parler-martien-sur-la-fille-de-mars-de-carla-demierre-2/"
 },
 {
-"d": "2026-12-22T17:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "How Polo Ralph Lauren found a fanbase behind bars",
-"u": "https://www.cnn.com/2026/12/16/style/lo-life-polo-ralph-lauren-prison-fashion"
-},
-{
 "d": "2026-12-22T16:43:06Z",
 "s": "La Vanguardia",
 "l": "es",
@@ -221,28 +331,6 @@ window.CALCO = {
 ],
 "h": "Supersubmarina, líder en la lista de discos más vendidos con ‘De las canciones infinitas’",
 "u": "https://www.lavanguardia.com/cultura/20261222/11715153/supersubmarina-lider-lista-discos-mas-vendidos-canciones-infinitas.html"
-},
-{
-"d": "2026-12-22T16:11:15Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "A prescindere, per dirla con Totò, si voterà",
-"u": "https://ilmanifesto.it/a-prescindere-per-dirla-con-toto-si-votera"
-},
-{
-"d": "2026-12-22T15:51:34Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
-"u": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller"
 },
 {
 "d": "2026-12-22T15:47:30Z",
@@ -289,6 +377,17 @@ window.CALCO = {
 "u": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/"
 },
 {
+"d": "2026-12-22T13:31:47Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "The wisdom of floods",
+"u": "https://engelsbergideas.com/reviews/the-wisdom-of-floods/"
+},
+{
 "d": "2026-12-22T13:10:00Z",
 "s": "MIT Technology Review",
 "l": "en",
@@ -330,17 +429,6 @@ window.CALCO = {
 ],
 "h": "The Best Films of 2026",
 "u": "https://www.anothermag.com/design-living/17707/the-best-films-of-2026"
-},
-{
-"d": "2026-12-22T11:30:47Z",
-"s": "Literary Hub",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Lit Hub Daily: December 22, 2026",
-"u": "https://lithub.com/lit-hub-daily-december-22-2026/"
 },
 {
 "d": "2026-12-22T11:26:02Z",
@@ -419,17 +507,6 @@ window.CALCO = {
 "u": "https://www.caimanediciones.es/la-persistencia-de-la-mirada/"
 },
 {
-"d": "2026-12-22T09:19:43Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Club Kid es la mejor película para estas Navidades",
-"u": "https://www.elmundo.es/cultura/2026/12/22/6b2937cafc6c83a8078b456e.html"
-},
-{
 "d": "2026-12-22T09:00:00Z",
 "s": "Revista Anfibia",
 "l": "es",
@@ -486,17 +563,6 @@ window.CALCO = {
 ],
 "h": "‘Ted Lasso’: psicología del maestro ignorante (1)",
 "u": "https://www.jotdown.es/2026/12/ted-lasso-psicologia-maestro-ignorante-1/"
-},
-{
-"d": "2026-12-22T06:42:28Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los muertos de Escipión",
-"u": "https://www.zendalibros.com/los-muertos-de-escipion/"
 },
 {
 "d": "2026-12-22T06:00:25Z",
@@ -587,17 +653,6 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/politics/westminster/2026/12/abolishing-the-lords-is-a-start-now-finish-the-revolution"
 },
 {
-"d": "2026-12-22T00:03:43Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The university wars are just beginning",
-"u": "https://unherd.com/2026/12/the-university-wars-are-just-beginning/?edition=us"
-},
-{
 "d": "2026-12-22T00:00:00Z",
 "s": "Sidecar (New Left Review)",
 "l": "en",
@@ -628,17 +683,6 @@ window.CALCO = {
 ],
 "h": "Mendoza: los dueños de la tierra no son los dueños del agua",
 "u": "https://www.revistaanfibia.com/thiel-en-mendoza-los-duenos-de-la-tierra-no-son-los-duenos-del/"
-},
-{
-"d": "2026-12-21T23:00:48Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Rendre compte de la prostitution",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/22/carnet-dun-client-prostitution/"
 },
 {
 "d": "2026-12-21T22:00:09Z",
@@ -726,39 +770,6 @@ window.CALCO = {
 ],
 "h": "‘Política en España’, el magisterio de José Ramón Montero al servicio de la democracia",
 "u": "https://elpais.com/babelia/2026-12-21/politica-en-espana-el-magisterio-de-jose-ramon-montero-al-servicio-de-la-democracia.html"
-},
-{
-"d": "2026-12-20T23:00:35Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Les fantômes du sida",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/21/les-fantomes-du-sida/"
-},
-{
-"d": "2026-12-20T22:55:07Z",
-"s": "Revista de Libros",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los años de plata",
-"u": "https://www.revistadelibros.com/los-anos-de-plata/"
-},
-{
-"d": "2026-12-20T22:18:20Z",
-"s": "The Common Reader",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Year in Review, 2026",
-"u": "https://www.commonreader.co.uk/p/year-in-review-2026"
 }
 ]
 };
