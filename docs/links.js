@@ -1,6 +1,292 @@
 window.CALCO = {
-"updated": "2026-12-23T14:53:35Z",
+"updated": "2026-12-23T20:39:46Z",
 "tops": [
+{
+"d": "2026-12-23T20:39:50Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-23T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Lire le siècle",
+"u": "https://aoc.media/analyse/2026/12/23/lire-le-siecle-2/"
+}
+],
+"links": [
+{
+"d": "2026-12-23T20:31:43Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Guterres-Nachfolge: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
+"u": "https://www.zeit.de/news/2026-12/23/un-pollard-als-uebergangs-generalsekretaerin-bestaetigt"
+},
+{
+"d": "2026-12-23T20:28:22Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Todas las películas que son Navidad",
+"u": "https://www.elmundo.es/cultura/2026/12/23/6b2baef9fc6c83975b8b4575.html"
+},
+{
+"d": "2026-12-23T20:19:41Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Doomsday, Indeed",
+"u": "https://jacobin.com/2026/12/avengers-doomsday-marvel-film-review"
+},
+{
+"d": "2026-12-23T20:01:16Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "„Emily in Paris“: Wird es am Ende doch der Koch?",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/emily-in-paris-letzte-staffel-auf-netflix-das-grosse-finale-naht-201801677.html"
+},
+{
+"d": "2026-12-23T19:56:02Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il Patto che uccide",
+"u": "https://ilmanifesto.it/il-patto-che-uccide"
+},
+{
+"d": "2026-12-23T19:47:40Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Clint Eastwood Kept Surprising Us",
+"u": "https://www.newyorker.com/culture/postscript/clint-eastwood-kept-surprising-us"
+},
+{
+"d": "2026-12-23T19:28:13Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Destellos en un año tibio",
+"u": "https://www.abc.es/cultura/cultural/destellos-ano-tibio-20261222141232-nt.html"
+},
+{
+"d": "2026-12-23T19:22:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Zum Tod von Clint Eastwood: Ein zäher Antiheld",
+"u": "https://taz.de/Zum-Tod-von-Clint-Eastwood/!6240847/"
+},
+{
+"d": "2026-12-23T19:00:10Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "One of the most intricate planetary missions ever stung by its own complexity",
+"u": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+},
+{
+"d": "2026-12-23T19:00:09Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
+"u": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html"
+},
+{
+"d": "2026-12-23T18:47:35Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+"u": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
+},
+{
+"d": "2026-12-23T18:23:35Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+"u": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/"
+},
+{
+"d": "2026-12-23T18:20:04Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Clint Eastwood: herencias del clasicismo",
+"u": "https://www.lavanguardia.com/cultura/20261223/11716020/clint-eastwood-herencias-clasicismo.html"
+},
+{
+"d": "2026-12-23T18:16:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Sofia Castellon is the designer behind Charli xcx’s viral SNL look",
+"u": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look"
+},
+{
+"d": "2026-12-23T18:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Dans « Le Maillon fort », l’écrivain et résistant Nuto Revelli redonne voix au chœur des paysannes du Piémont",
+"u": "https://www.lemonde.fr/livres/article/2026/12/23/dans-le-maillon-fort-l-ecrivain-et-resistant-nuto-revelli-redonne-voix-au-ch-ur-des-paysannes-du-piemont_6824912_3260.html"
+},
+{
+"d": "2026-12-23T17:52:22Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El Tribunal de Cuentas alerta del poco uso y la falta de control del Bono Cultural Joven",
+"u": "https://theobjective.com/cultura/2026-12-23/tribunal-cuentas-uso-bono-cultural/"
+},
+{
+"d": "2026-12-23T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Canicules et boule de neige",
+"u": "https://aoc.media/opinion/2026/12/23/canicules-et-boule-de-neige-2/"
+},
+{
+"d": "2026-12-23T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Les mères, prisons des filles – sur Faire la peau de Louise Chennevière",
+"u": "https://aoc.media/critique/2026/12/23/les-meres-prisons-des-filles-sur-faire-la-peau-de-louise-chenneviere-2/"
+},
+{
+"d": "2026-12-23T17:00:00Z",
+"s": "MIT Technology Review",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The problem with crop-based jet fuel",
+"u": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+},
+{
+"d": "2026-12-23T16:49:11Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+"u": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91"
+},
+{
+"d": "2026-12-23T16:47:39Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Aquí no yace el Bueno: la última lápida en el cementerio burgalés de Sad Hill",
+"u": "https://elpais.com/cultura/cine/2026-12-23/el-dia-mas-triste-en-el-cementerio-de-el-bueno-el-feo-y-el-malo-ha-muerto-clint-eastwood.html"
+},
+{
+"d": "2026-12-23T15:53:59Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Beautiful bird photos inside",
+"u": "https://www.404media.co/beautiful-bird-photos-inside/"
+},
+{
+"d": "2026-12-23T15:19:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El día que Clint Eastwood se burló de Marlon Brando en los Oscar por su protesta por el maltrato indígena: ocurrió en 1973 y le llamaron racista",
+"u": "https://www.elconfidencial.com/cultura/2026-12-23/clint-eastwood-se-burlo-marlon-brando-oscar-protesta-indigena-1973-1qrt_4493383/"
+},
+{
+"d": "2026-12-23T15:01:58Z",
+"s": "Revista Anfibia",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Lo que te salva es el cine",
+"u": "https://www.revistaanfibia.com/the-holiday-lo-que-te-salva-es-el-cine/"
+},
 {
 "d": "2026-12-23T14:50:08Z",
 "s": "Engelsberg Ideas",
@@ -13,182 +299,15 @@ window.CALCO = {
 "u": "https://engelsbergideas.com/notebook/tolstoys-debt-to-dickens/"
 },
 {
-"d": "2026-12-23T09:04:38Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Marc Bloch, historiador total",
-"u": "https://letraslibres.com/revista/marc-bloch-historiador-total/23/12/2026/"
-}
-],
-"links": [
-{
-"d": "2026-12-23T14:48:07Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Terrorverdacht in Südbaden: Knapp vereitelter Brandanschlag – Rüstungsfirmen im Visier",
-"u": "https://www.zeit.de/news/2026-12/23/verfassungsschutz-warnt-vor-mehr-russischen-angriffen"
-},
-{
-"d": "2026-12-23T14:41:35Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Slate's sub-$25k electric truck goes into production",
-"u": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/"
-},
-{
-"d": "2026-12-23T14:41:02Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
-"u": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/"
-},
-{
-"d": "2026-12-23T14:33:39Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Mort de Clint Eastwood : la sélection des meilleurs films du cinéaste à voir ou à revoir",
-"u": "https://www.lemonde.fr/culture/article/2026/12/23/mort-de-clint-eastwood-la-selection-des-meilleurs-films-du-cineaste-a-voir-ou-a-revoir_6824882_3246.html"
-},
-{
-"d": "2026-12-23T14:33:13Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Clint Eastwood y su huella en España: cuando Dios se apareció en Sad Hill",
-"u": "https://www.abc.es/cultura/guillermo-de-oliveira-clint-eastwood-dios-aparecio-sad-hill-20261223131147-nt.html"
-},
-{
-"d": "2026-12-23T14:18:40Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Die Pläne der AfD: Reform ja, Abrissbirne nein",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/was-sagen-die-laender-ueber-die-medienpolitik-der-afd-201801934.html"
-},
-{
-"d": "2026-12-23T14:13:01Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Five Books on Democracy",
-"u": "https://jacobin.com/2026/12/five-books-on-democracy-by-anand-gopal"
-},
-{
-"d": "2026-12-23T14:03:21Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Friend’s AI pendant is now $999 per month",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-},
-{
-"d": "2026-12-23T14:00:00Z",
+"d": "2026-12-23T14:39:00Z",
 "s": "Clone",
 "l": "en",
 "t": [
 "eeuu",
 "tech"
 ],
-"h": "Brooklyn club confirms missing man is dead after NYPD finds body in Newtown Creek",
-"u": "https://gothamist.com/news/body-found-in-newtown-creek-where-brooklyn-club-goer-went-missing"
-},
-{
-"d": "2026-12-23T13:55:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Theater im Bremer Bürgerpark: Unter Bürgern – ein Abend im Park",
-"u": "https://taz.de/Theater-im-Bremer-Buergerpark/!6204689/"
-},
-{
-"d": "2026-12-23T13:43:29Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Clint Eastwood, el filósofo pistolero, el cineasta que superó a sus maestros",
-"u": "https://elpais.com/cultura/cine/2026-12-23/clint-eastwood-el-filosofo-pistolero-el-cineasta-que-supero-a-sus-maestros.html"
-},
-{
-"d": "2026-12-23T13:39:03Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Clint Eastwood, la mirada de un héroe crepuscular",
-"u": "https://theobjective.com/cultura/cine/2026-12-23/clint-eastwood-mirada-heroe-crepuscular/"
-},
-{
-"d": "2026-12-23T13:16:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Clint Eastwood, el votante de esa derecha social y humanista que ya no existe en Estados Unidos (y que gusta a los demócratas)",
-"u": "https://www.elconfidencial.com/cultura/2026-12-23/clint-eastwood-politica_4493165/"
-},
-{
-"d": "2026-12-23T13:10:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Download: Science’s existential AI crisis and the right to know",
-"u": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
-},
-{
-"d": "2026-12-23T13:08:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "Pigs in blankets? Matières Fécales’ holiday campaign has some porky guests",
-"u": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=pigs-in-blankets-matieres-fecales-holiday-campaign-has-some-porky-guests"
+"h": "“It’s bizarrely transfixing, like watching your mirror reflection twitch between kind and evil.”",
+"u": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/"
 },
 {
 "d": "2026-12-23T12:39:18Z",
@@ -200,28 +319,6 @@ window.CALCO = {
 ],
 "h": "Lucie Duff Gordon’s letters from Luxor",
 "u": "https://engelsbergideas.com/portraits/lucie-duff-gordons-letters-from-luxor/"
-},
-{
-"d": "2026-12-23T12:24:27Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Clint Eastwood, actor y director",
-"u": "https://www.lavanguardia.com/cultura/cine/20261223/11715716/clint-eastwood-peliculas.html"
-},
-{
-"d": "2026-12-23T12:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Ten Kids’ Books You Can Read Infinity Times",
-"u": "https://www.newyorker.com/books/what-were-reading/ten-kids-books-you-can-read-infinity-times"
 },
 {
 "d": "2026-12-23T11:51:36Z",
@@ -342,15 +439,16 @@ window.CALCO = {
 "u": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/"
 },
 {
-"d": "2026-12-23T09:00:30Z",
-"s": "The Guardian",
-"l": "en",
+"d": "2026-12-23T09:04:38Z",
+"s": "Letras Libres",
+"l": "es",
 "t": [
-"europa",
-"letras"
+"es",
+"latam",
+"ideas"
 ],
-"h": "Hope House by Joe Bond review – an uplifting debut of troubled teens",
-"u": "https://www.theguardian.com/books/2026/dec/23/hope-house-by-joe-bond-review-an-uplifting-debut-of-troubled-teens"
+"h": "Marc Bloch, historiador total",
+"u": "https://letraslibres.com/revista/marc-bloch-historiador-total/23/12/2026/"
 },
 {
 "d": "2026-12-23T08:58:41Z",
@@ -375,17 +473,6 @@ window.CALCO = {
 ],
 "h": "Sánchez: un pato cojo que colea",
 "u": "https://letraslibres.com/politica/sanchez-un-pato-cojo-que-colea/23/12/2026/"
-},
-{
-"d": "2026-12-23T08:40:02Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html"
 },
 {
 "d": "2026-12-23T07:00:52Z",
@@ -428,7 +515,7 @@ window.CALCO = {
 "es",
 "letras"
 ],
-"h": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse ante ellos",
+"h": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse en ellos",
 "u": "https://elpais.com/babelia/2026-12-23/pinacoteca-sonada-cuadros-que-recrean-emociones-la-emocion-de-recrearse-ante-ellos.html"
 },
 {
@@ -485,28 +572,6 @@ window.CALCO = {
 ],
 "h": "Don’t let the rationalists ruin Christmas",
 "u": "https://unherd.com/2026/12/dont-let-the-rationalists-ruin-christmas/?edition=us"
-},
-{
-"d": "2026-12-22T23:04:35Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Campo largo, i punti dell’intesa",
-"u": "https://ilmanifesto.it/campo-largo-punti-programma-intesa"
-},
-{
-"d": "2026-12-22T22:53:17Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Printed Matter Cancels 2027 LA Art Book Fair",
-"u": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/"
 },
 {
 "d": "2026-12-22T21:41:24Z",
@@ -573,39 +638,6 @@ window.CALCO = {
 ],
 "h": "Goteo responde ante el bloqueo de tarjetas por la oleada de ‘hackeos’: más tiempo para el objetivo mínimo y facilidades para donar vía transferencia",
 "u": "https://www.lamarea.com/2026/12/22/goteo-responde-hackeo/"
-},
-{
-"d": "2026-12-22T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Au-delà du productivisme ? Une relecture de la crise agricole",
-"u": "https://aoc.media/analyse/2026/12/22/au-dela-du-productivisme-une-relecture-de-la-crise-agricole-2/"
-},
-{
-"d": "2026-12-22T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La fraternité ou la vie suffisamment bonne",
-"u": "https://aoc.media/opinion/2026/12/22/la-fraternite-ou-la-vie-suffisamment-bonne-2/"
-},
-{
-"d": "2026-12-22T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Parler martien – sur La Fille de Mars de Carla Demierre",
-"u": "https://aoc.media/critique/2026/12/22/parler-martien-sur-la-fille-de-mars-de-carla-demierre-2/"
 },
 {
 "d": "2026-12-22T15:04:04Z",
@@ -717,17 +749,6 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/thiel-en-mendoza-los-duenos-de-la-tierra-no-son-los-duenos-del/"
 },
 {
-"d": "2026-12-21T22:00:09Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Les brèves critiques du « Monde des livres » : Agnès Desarthe, Anne Gossot, Diane Jeffrey, Pierre Perroton, Roland Topor…",
-"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/21/les-breves-critiques-du-monde-des-livres-agnes-desarthe-anne-gossot-diane-jeffrey-pierre-perroton-roland-topor_6824139_5473203.html"
-},
-{
 "d": "2026-12-21T21:23:36Z",
 "s": "lundimatin",
 "l": "fr",
@@ -737,28 +758,6 @@ window.CALCO = {
 ],
 "h": "Le plus beau métier du monde",
 "u": "https://lundi.am/Le-plus-beau-metier-du-monde"
-},
-{
-"d": "2026-12-21T20:31:18Z",
-"s": "The Honest Broker",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Forecast: What’s Coming in 2027",
-"u": "https://www.honest-broker.com/p/forecast-whats-coming-in-2027"
-},
-{
-"d": "2026-12-21T17:56:20Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "¿Cómo se podría violar en una casa tan bonita?",
-"u": "https://www.nexos.com.mx/como-se-podria-violar-en-una-casa-tan-bonita/"
 }
 ]
 };
