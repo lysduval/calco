@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-23T20:39:46Z",
+"updated": "2026-12-24T01:26:46Z",
 "tops": [
 {
-"d": "2026-12-23T20:39:50Z",
+"d": "2026-12-24T00:59:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,28 +12,183 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
-"d": "2026-12-23T17:00:00Z",
-"s": "AOC",
-"l": "fr",
+"d": "2026-12-24T00:50:12Z",
+"s": "Letras Libres",
+"l": "es",
 "t": [
-"europa",
+"es",
+"latam",
 "ideas"
 ],
-"h": "Lire le siècle",
-"u": "https://aoc.media/analyse/2026/12/23/lire-le-siecle-2/"
+"h": "Clint Eastwood nunca dio un paso sin sus botas",
+"u": "https://letraslibres.com/cine-tv/clint-eastwood-nunca-dio-un-paso-sin-sus-botas/23/12/2026/"
 }
 ],
 "links": [
 {
-"d": "2026-12-23T20:31:43Z",
+"d": "2026-12-24T01:01:51Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Guterres-Nachfolge: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
-"u": "https://www.zeit.de/news/2026-12/23/un-pollard-als-uebergangs-generalsekretaerin-bestaetigt"
+"h": "Notfall im Landkreis Osnabrück: Mehrere Personen durch Kohlenmonoxid schwer verletzt",
+"u": "https://www.zeit.de/news/2026-12/24/mehrere-personen-durch-kohlenmonoxid-schwer-verletzt"
+},
+{
+"d": "2026-12-24T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los 10 mejores videojuegos de 2026: 'GTA VI' y otras nueve joyas a la sombra del mastodonte de Rockstar",
+"u": "https://www.elespanol.com/el-cultural/blogs/homo_ludens/20261224/mejores-videojuegos-gta-vi-joyas-sombra-mastodonte-rockstar/1003744506103_12.html"
+},
+{
+"d": "2026-12-24T00:06:03Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El 'milagro' de la bella durmiente de Badajoz que despertó una Nochebuena",
+"u": "https://www.abc.es/cultura/milagro-bella-durmiente-badajoz-desperto-nochebuena-20261224010520-nt.html"
+},
+{
+"d": "2026-12-24T00:04:52Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "The case for re-enchantment",
+"u": "https://unherd.com/2026/12/the-case-for-re-enchantment/?edition=us"
+},
+{
+"d": "2026-12-23T23:56:44Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Com seria el concert d'Any Nou si l'haguessin inventat els catalans?",
+"u": "https://www.lavanguardia.com/encatala/20261224/11715895/com-seria-concert-d-any-nou-l-haguessin-inventat-els-catalans-peyu-arnau-tordera-banda.html"
+},
+{
+"d": "2026-12-23T23:25:39Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "The Paradox of Clint Eastwood",
+"u": "https://jacobin.com/2026/12/clint-eastwood-obit"
+},
+{
+"d": "2026-12-23T23:11:55Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "24 de diciembre de 1936: El quintacolumnista y los poetas",
+"u": "https://www.zendalibros.com/24-de-diciembre-de-1936-el-quintacolumnista-y-los-poetas/"
+},
+{
+"d": "2026-12-23T23:10:59Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "In Memoriam: Clint Eastwood",
+"u": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+},
+{
+"d": "2026-12-23T23:07:03Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Bufale, i «data center» della mozzarella dop",
+"u": "https://ilmanifesto.it/bufale-i-data-center-della-mozzarella-dop"
+},
+{
+"d": "2026-12-23T23:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Notes d’une traductrice",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/24/notes-dune-traductrice/"
+},
+{
+"d": "2026-12-23T23:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The bard of the Rio Grande",
+"u": "https://www.texasmonthly.com/news-politics/paddling-rio-grande-lower-canyons/?utm_source=texasmonthly&utm_medium=webcta&utm_campaign=giftstory&gift_code=MTAwNTQ5Njs3ZWY5YTkwNi03Mjg2LTRhYTYtYjVjNS02YmI2ZGQxOWMyZjU7MjAyNjEyMjE="
+},
+{
+"d": "2026-12-23T22:07:44Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "MAURO GUZMÁN: TRASHGUZMANÍA 2001-2030",
+"u": "https://artishockrevista.com/2026/12/23/mauro-guzman-trashguzmania-2001-2030/"
+},
+{
+"d": "2026-12-23T21:40:44Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+"u": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+},
+{
+"d": "2026-12-23T21:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "« Chaque matin est un nouveau départ, je voyage, j’explore » : Blanche de Richemont, l’infatigable exploratrice",
+"u": "https://www.lefigaro.fr/livres/chaque-matin-est-un-nouveau-depart-je-voyage-j-explore-blanche-de-richemont-l-infatigable-exploratrice-20261223"
+},
+{
+"d": "2026-12-23T20:54:45Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Defender el plurilingüismo, defender España",
+"u": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html"
 },
 {
 "d": "2026-12-23T20:28:22Z",
@@ -47,17 +202,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/2026/12/23/6b2baef9fc6c83975b8b4575.html"
 },
 {
-"d": "2026-12-23T20:19:41Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Doomsday, Indeed",
-"u": "https://jacobin.com/2026/12/avengers-doomsday-marvel-film-review"
-},
-{
 "d": "2026-12-23T20:01:16Z",
 "s": "FAZ",
 "l": "de",
@@ -67,17 +211,6 @@ window.CALCO = {
 ],
 "h": "„Emily in Paris“: Wird es am Ende doch der Koch?",
 "u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/emily-in-paris-letzte-staffel-auf-netflix-das-grosse-finale-naht-201801677.html"
-},
-{
-"d": "2026-12-23T19:56:02Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il Patto che uccide",
-"u": "https://ilmanifesto.it/il-patto-che-uccide"
 },
 {
 "d": "2026-12-23T19:47:40Z",
@@ -91,17 +224,6 @@ window.CALCO = {
 "u": "https://www.newyorker.com/culture/postscript/clint-eastwood-kept-surprising-us"
 },
 {
-"d": "2026-12-23T19:28:13Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Destellos en un año tibio",
-"u": "https://www.abc.es/cultura/cultural/destellos-ano-tibio-20261222141232-nt.html"
-},
-{
 "d": "2026-12-23T19:22:00Z",
 "s": "taz",
 "l": "de",
@@ -113,18 +235,7 @@ window.CALCO = {
 "u": "https://taz.de/Zum-Tod-von-Clint-Eastwood/!6240847/"
 },
 {
-"d": "2026-12-23T19:00:10Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "One of the most intricate planetary missions ever stung by its own complexity",
-"u": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
-},
-{
-"d": "2026-12-23T19:00:09Z",
+"d": "2026-12-23T19:00:07Z",
 "s": "Le Monde",
 "l": "fr",
 "t": [
@@ -133,17 +244,6 @@ window.CALCO = {
 ],
 "h": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
 "u": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html"
-},
-{
-"d": "2026-12-23T18:47:35Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-"u": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
 },
 {
 "d": "2026-12-23T18:23:35Z",
@@ -155,17 +255,6 @@ window.CALCO = {
 ],
 "h": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
 "u": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/"
-},
-{
-"d": "2026-12-23T18:20:04Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Clint Eastwood: herencias del clasicismo",
-"u": "https://www.lavanguardia.com/cultura/20261223/11716020/clint-eastwood-herencias-clasicismo.html"
 },
 {
 "d": "2026-12-23T18:16:00Z",
@@ -198,6 +287,28 @@ window.CALCO = {
 ],
 "h": "El Tribunal de Cuentas alerta del poco uso y la falta de control del Bono Cultural Joven",
 "u": "https://theobjective.com/cultura/2026-12-23/tribunal-cuentas-uso-bono-cultural/"
+},
+{
+"d": "2026-12-23T17:48:29Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il film svolta di Clint Eastwood",
+"u": "https://www.ilpost.it/2026/12/23/film-svolta-clint-eastwood/"
+},
+{
+"d": "2026-12-23T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Lire le siècle",
+"u": "https://aoc.media/analyse/2026/12/23/lire-le-siecle-2/"
 },
 {
 "d": "2026-12-23T17:00:00Z",
@@ -244,17 +355,6 @@ window.CALCO = {
 "u": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91"
 },
 {
-"d": "2026-12-23T16:47:39Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Aquí no yace el Bueno: la última lápida en el cementerio burgalés de Sad Hill",
-"u": "https://elpais.com/cultura/cine/2026-12-23/el-dia-mas-triste-en-el-cementerio-de-el-bueno-el-feo-y-el-malo-ha-muerto-clint-eastwood.html"
-},
-{
 "d": "2026-12-23T15:53:59Z",
 "s": "404 Media",
 "l": "en",
@@ -297,17 +397,6 @@ window.CALCO = {
 ],
 "h": "Tolstoy’s debt to Dickens",
 "u": "https://engelsbergideas.com/notebook/tolstoys-debt-to-dickens/"
-},
-{
-"d": "2026-12-23T14:39:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "“It’s bizarrely transfixing, like watching your mirror reflection twitch between kind and evil.”",
-"u": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/"
 },
 {
 "d": "2026-12-23T12:39:18Z",
@@ -354,17 +443,6 @@ window.CALCO = {
 "u": "https://lithub.com/lit-hub-daily-december-23-2026/"
 },
 {
-"d": "2026-12-23T11:27:40Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Bye, Clint",
-"u": "https://www.zendalibros.com/bye-clint-eastwood-adios-al-ultimo-clasico-del-cine/"
-},
-{
 "d": "2026-12-23T11:01:00Z",
 "s": "Aeon",
 "l": "en",
@@ -375,17 +453,6 @@ window.CALCO = {
 "u": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
 },
 {
-"d": "2026-12-23T11:00:19Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il ruolo più importante della carriera di Clint Eastwood",
-"u": "https://www.ilpost.it/2026/12/23/eastwood-uomo-senza-nome/"
-},
-{
 "d": "2026-12-23T11:00:00Z",
 "s": "Rest of World",
 "l": "en",
@@ -394,17 +461,6 @@ window.CALCO = {
 ],
 "h": "How grassroots workers are taking back AI power",
 "u": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-23T10:50:37Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Adiós a Clint Eastwood, el cineasta enamorado del wéstern y el jazz que retrató Estados Unidos",
-"u": "https://www.elespanol.com/el-cultural/cine/20261223/adios-clint-eastwood-cineasta-enamorado-western-jazz-retrato-unidos/1003744505162_12.html"
 },
 {
 "d": "2026-12-23T10:38:25Z",
@@ -437,30 +493,6 @@ window.CALCO = {
 ],
 "h": "AI companies are raising billions for products few want",
 "u": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/"
-},
-{
-"d": "2026-12-23T09:04:38Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Marc Bloch, historiador total",
-"u": "https://letraslibres.com/revista/marc-bloch-historiador-total/23/12/2026/"
-},
-{
-"d": "2026-12-23T08:58:41Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "La religión desaparece (muy despacio)",
-"u": "https://letraslibres.com/revista/la-religion-desaparece-muy-despacio/23/12/2026/"
 },
 {
 "d": "2026-12-23T08:48:46Z",
@@ -563,17 +595,6 @@ window.CALCO = {
 "u": "https://www.doppiozero.com/otello-scene-da-un-naufragio-psichico"
 },
 {
-"d": "2026-12-23T00:03:28Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Don’t let the rationalists ruin Christmas",
-"u": "https://unherd.com/2026/12/dont-let-the-rationalists-ruin-christmas/?edition=us"
-},
-{
 "d": "2026-12-22T21:41:24Z",
 "s": "Artishock",
 "l": "es",
@@ -616,17 +637,6 @@ window.CALCO = {
 ],
 "h": "Retours à Brecht",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/22/brecht-linactuel/"
-},
-{
-"d": "2026-12-22T20:59:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Vivisection d’un coup d’État",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/22/coup-detat/"
 },
 {
 "d": "2026-12-22T17:25:03Z",
@@ -684,6 +694,18 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/bukele-en-haiti/"
 },
 {
+"d": "2026-12-22T08:36:55Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "Pero sería un bribón",
+"u": "https://letraslibres.com/literatura/pero-seria-un-bribon/22/12/2026/"
+},
+{
 "d": "2026-12-22T06:00:25Z",
 "s": "A*Desk",
 "l": "es",
@@ -715,49 +737,6 @@ window.CALCO = {
 ],
 "h": "Operación Xerox: cómo unos activistas y un cardenal engañaron a la dictadura para documentar la tortura en Brasil",
 "u": "https://elpais.com/babelia/2026-12-22/operacion-xerox-como-unos-activistas-y-un-cardenal-enganaron-a-la-dictadura-para-documentar-la-tortura-en-brasil.html"
-},
-{
-"d": "2026-12-22T00:00:00Z",
-"s": "Sidecar (New Left Review)",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Sophia Goodfriend: “Continuities”",
-"u": "https://newleftreview.org/sidecar/posts/continuities"
-},
-{
-"d": "2026-12-21T23:47:39Z",
-"s": "Simon Willison",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-"u": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-},
-{
-"d": "2026-12-21T23:26:57Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Mendoza: los dueños de la tierra no son los dueños del agua",
-"u": "https://www.revistaanfibia.com/thiel-en-mendoza-los-duenos-de-la-tierra-no-son-los-duenos-del/"
-},
-{
-"d": "2026-12-21T21:23:36Z",
-"s": "lundimatin",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Le plus beau métier du monde",
-"u": "https://lundi.am/Le-plus-beau-metier-du-monde"
 }
 ]
 };
