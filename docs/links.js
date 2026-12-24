@@ -1,6 +1,194 @@
 window.CALCO = {
-"updated": "2026-12-24T16:28:16Z",
+"updated": "2026-12-24T21:58:13Z",
 "tops": [
+{
+"d": "2026-12-24T21:32:53Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-24T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Ce que les retraité.e.s font aux campagnes",
+"u": "https://aoc.media/analyse/2026/12/24/ce-que-les-retraite-e-s-font-aux-campagnes/"
+}
+],
+"links": [
+{
+"d": "2026-12-24T21:51:25Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Brand in Neugereut: Zwei Balkone brennen - Feuerwehr rettet Bewohner",
+"u": "https://www.zeit.de/news/2026-12/24/zwei-balkone-brennen-feuerwehr-rettet-bewohner"
+},
+{
+"d": "2026-12-24T20:38:09Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il finale di “Una poltrona per due”, spiegato",
+"u": "https://www.ilpost.it/2026/12/24/spiegazione-finale-una-poltrona-per-due/"
+},
+{
+"d": "2026-12-24T20:22:26Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Espíritu de equipo",
+"u": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html"
+},
+{
+"d": "2026-12-24T19:53:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Louis Garrel protagoniza 'Sucederá esta noche': \"El cine debe celebrar la sensualidad de la existencia\"",
+"u": "https://www.elespanol.com/el-cultural/cine/20261224/louis-garrel-protagoniza-sucedera-noche-cine-debe-celebrar-sensualidad-existencia/1003744505452_0.html"
+},
+{
+"d": "2026-12-24T18:44:38Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+"u": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+},
+{
+"d": "2026-12-24T18:00:19Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "« Avec l’examen d’un poème de Sappho, d’un roman d’Héliodore et d’un dialogue de Platon, Anne Carson part sur les traces d’une analogie antique entre la quête d’amour et la recherche de la connaissance »",
+"u": "https://www.lemonde.fr/livres/article/2026/12/24/avec-l-examen-d-un-poeme-de-sappho-d-un-roman-d-heliodore-et-d-un-dialogue-de-platon-anne-carson-part-sur-les-traces-d-une-analogie-antique-entre-la-quete-d-amour-et-la-recherche-de-la-connaissance_6825122_3260.html"
+},
+{
+"d": "2026-12-24T18:00:17Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »",
+"u": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html"
+},
+{
+"d": "2026-12-24T18:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+},
+{
+"d": "2026-12-24T17:54:36Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "David Firmstone obituary",
+"u": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary"
+},
+{
+"d": "2026-12-24T17:08:23Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Ainhoa Arteta: «Ahora ya no le tengo miedo a la muerte»",
+"u": "https://www.abc.es/cultura/musica/ainhoa-arteta-miedo-muerte-20261222180638-nt.html"
+},
+{
+"d": "2026-12-24T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pour un droit à l’opacité des artistes",
+"u": "https://aoc.media/opinion/2026/12/24/pour-un-droit-a-lopacite-des-artistes-2/"
+},
+{
+"d": "2026-12-24T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Qui soupçonnerait les enfants ? – sur N’efface pas mes cercles d’Emma Marsantes",
+"u": "https://aoc.media/critique/2026/12/24/qui-soupconnerait-les-enfants-sur-nefface-pas-mes-cercles-demma-marsantes-2/"
+},
+{
+"d": "2026-12-24T16:25:34Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Übersetzen in Straelen: Auf der Kuhstraße zur Weltliteratur",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/wiedereroeffnet-das-europaeische-uebersetzerkollegium-in-straelen-accg-201753486.html"
+},
+{
+"d": "2026-12-24T16:16:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "“You still loved me but that was no longer a priority.”",
+"u": "https://www.newnewsinews.com/issue10/continuous"
+},
+{
+"d": "2026-12-24T16:07:17Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Los museos municipales de Barcelona reciben casi a 3,6 millones de visitantes en el 2026",
+"u": "https://www.lavanguardia.com/local/barcelona/20261224/11716716/museos-municipales-barcelona-reciben-3-6-millones-visitantes-2026.html"
+},
 {
 "d": "2026-12-24T16:05:12Z",
 "s": "Otra Parte",
@@ -13,30 +201,6 @@ window.CALCO = {
 "u": "https://www.revistaotraparte.com/cine-y-tv/minotauro/?utm_source=rss&utm_medium=rss&utm_campaign=minotauro"
 },
 {
-"d": "2026-12-24T15:58:39Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Panic reality show",
-"u": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/"
-}
-],
-"links": [
-{
-"d": "2026-12-24T16:25:20Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Unwetter: Starker Wind beeinträchtigt Luftverkehr an US-Ostküste",
-"u": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste"
-},
-{
 "d": "2026-12-24T16:04:54Z",
 "s": "Otra Parte",
 "l": "es",
@@ -45,7 +209,7 @@ window.CALCO = {
 "letras"
 ],
 "h": "Blue Heron o cómo medir el vuelo de una garza azul a la luz de un proyector",
-"u": "https://www.revistaotraparte.com/revista-otra-parte/blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector/?utm_source=rss&utm_medium=rss&utm_campaign=blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector"
+"u": "https://www.revistaotraparte.com/discusion/blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector/?utm_source=rss&utm_medium=rss&utm_campaign=blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector"
 },
 {
 "d": "2026-12-24T16:03:28Z",
@@ -59,91 +223,15 @@ window.CALCO = {
 "u": "https://www.revistaotraparte.com/literatura-iberoamericana/raider-tozo/?utm_source=rss&utm_medium=rss&utm_campaign=raider-tozo"
 },
 {
-"d": "2026-12-24T16:00:22Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort",
-"u": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html"
-},
-{
-"d": "2026-12-24T15:50:58Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Proust-Fragebogen: Ihr größter Fehler, Malakoff Kowalski?",
-"u": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/ihr-groesster-fehler-malakoff-kowalski-accg-201795049.html"
-},
-{
-"d": "2026-12-24T15:45:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "“She excavated molecular samples of air, soil, dust, and volcanic strata with archaeologists at Pompeii.”",
-"u": "https://www.wmagazine.com/beauty/sissel-tolaas-perfume-artwork-exhibition-interview?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null"
-},
-{
-"d": "2026-12-24T15:31:23Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2026-12-24T15:30:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-"u": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
-},
-{
-"d": "2026-12-24T15:00:26Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Wintering by Katherine May audiobook review – finding joy in the season",
-"u": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season"
-},
-{
-"d": "2026-12-24T15:00:23Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-"u": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-},
-{
-"d": "2026-12-24T14:45:57Z",
-"s": "El País",
+"d": "2026-12-24T15:58:39Z",
+"s": "Revista Anfibia",
 "l": "es",
 "t": [
-"es",
+"latam",
 "ideas"
 ],
-"h": "Peridis: ya no toca",
-"u": "https://elpais.com/opinion/2026-12-24/peridis-ya-no-toca.html"
+"h": "Panic reality show",
+"u": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/"
 },
 {
 "d": "2026-12-24T14:35:00Z",
@@ -200,17 +288,6 @@ window.CALCO = {
 "u": "https://www.dazeddigital.com/art-photography/article/71582/1/serendipity-arts-festival-india-goa-science-museum-gaming-warfare-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=serendipity-highlights-from-india-s-monumental-arts-festival"
 },
 {
-"d": "2026-12-24T13:05:59Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Whatsapp sube al escenario (★★★✩✩)",
-"u": "https://www.lavanguardia.com/cultura/20261224/11716620/whatsapp-sube-escenario.html"
-},
-{
 "d": "2026-12-24T12:36:49Z",
 "s": "Jacobin",
 "l": "en",
@@ -261,8 +338,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "Daily Cartoon: Thursday, December 24th",
-"u": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh"
+"h": "Notes from a Year in Obsessive Listening",
+"u": "https://www.newyorker.com/culture/2026-in-review/notes-from-a-year-in-obsessive-listening"
 },
 {
 "d": "2026-12-24T10:49:33Z",
@@ -274,17 +351,6 @@ window.CALCO = {
 ],
 "h": "Entrevista Tyler Taormina (versión ampliada de Caimán CdC nº 217)",
 "u": "https://www.caimanediciones.es/entrevista-tyler-taormina-version-ampliada-de-caiman-cdc-no-217/"
-},
-{
-"d": "2026-12-24T10:33:34Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El año de Tomás Rufo en Toroslam: Pamplona como faro de su temporada",
-"u": "https://www.abc.es/cultura/toros/sevilla/ano-tomas-rufo-toroslam-pamplona-faro-temporada-20261224113042-nts.html"
 },
 {
 "d": "2026-12-24T10:31:45Z",
@@ -330,17 +396,6 @@ window.CALCO = {
 "u": "https://www.lamarea.com/2026/12/24/puedes-verlo-todo/"
 },
 {
-"d": "2026-12-24T08:39:37Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "A la manera de Clint",
-"u": "https://www.elespanol.com/el-cultural/cine/20261224/manera-clint/1003744506450_12.html"
-},
-{
 "d": "2026-12-24T07:43:36Z",
 "s": "Engelsberg Ideas",
 "l": "en",
@@ -361,17 +416,6 @@ window.CALCO = {
 ],
 "h": "¿Quién le quita el polvo al fantasma de la señora?",
 "u": "https://www.jotdown.es/2026/12/fantasma-literatura-gotica-servicio-senora/"
-},
-{
-"d": "2026-12-24T06:00:08Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Grand prix du roman de l’Académie française, « Le Rappel des oiseaux », de Sébastien Lapaque, suit un héros rêveur sous le patronage de François d’Assise",
-"u": "https://www.lemonde.fr/livres/article/2026/12/24/grand-prix-du-roman-de-l-academie-francaise-le-rappel-des-oiseaux-de-sebastien-lapaque-suit-un-heros-reveur-sous-le-patronage-de-francois-d-assise_6825049_3260.html"
 },
 {
 "d": "2026-12-24T05:31:31Z",
@@ -584,50 +628,6 @@ window.CALCO = {
 "u": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/"
 },
 {
-"d": "2026-12-23T17:48:29Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il film svolta di Clint Eastwood",
-"u": "https://www.ilpost.it/2026/12/23/film-svolta-clint-eastwood/"
-},
-{
-"d": "2026-12-23T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Lire le siècle",
-"u": "https://aoc.media/analyse/2026/12/23/lire-le-siecle-2/"
-},
-{
-"d": "2026-12-23T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Canicules et boule de neige",
-"u": "https://aoc.media/opinion/2026/12/23/canicules-et-boule-de-neige-2/"
-},
-{
-"d": "2026-12-23T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Les mères, prisons des filles – sur Faire la peau de Louise Chennevière",
-"u": "https://aoc.media/critique/2026/12/23/les-meres-prisons-des-filles-sur-faire-la-peau-de-louise-chenneviere-2/"
-},
-{
 "d": "2026-12-23T15:01:58Z",
 "s": "Revista Anfibia",
 "l": "es",
@@ -692,50 +692,6 @@ window.CALCO = {
 ],
 "h": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse en ellos",
 "u": "https://elpais.com/babelia/2026-12-23/pinacoteca-sonada-cuadros-que-recrean-emociones-la-emocion-de-recrearse-ante-ellos.html"
-},
-{
-"d": "2026-12-22T21:41:24Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "LA CASA LLENA DE PÁJAROS Y LA CABEZA SIN BARRER",
-"u": "https://artishockrevista.com/2026/12/22/la-casa-llena-de-pajaros-y-la-cabeza-sin-barrer/"
-},
-{
-"d": "2026-12-22T21:08:08Z",
-"s": "The Common Reader",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "An Iris Murdoch renaissance?",
-"u": "https://www.commonreader.co.uk/p/an-iris-murdoch-renaissance"
-},
-{
-"d": "2026-12-22T21:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Capsule temporelle",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/22/capsule-temporelle/"
-},
-{
-"d": "2026-12-22T20:59:21Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Retours à Brecht",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/22/brecht-linactuel/"
 }
 ]
 };
