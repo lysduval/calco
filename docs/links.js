@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-24T01:26:46Z",
+"updated": "2026-12-24T08:49:04Z",
 "tops": [
 {
-"d": "2026-12-24T00:59:58Z",
+"d": "2026-12-24T08:17:53Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -10,6 +10,283 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-24T07:43:36Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "How Christianity parted ways with Judaism",
+"u": "https://engelsbergideas.com/essays/how-christianity-parted-ways-with-judaism/"
+}
+],
+"links": [
+{
+"d": "2026-12-24T08:43:22Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Weihnachten ohne Schnee: Mild, windig und regnerisch an Heiligabend",
+"u": "https://www.zeit.de/news/2026-12/24/mild-windig-und-regnerisch-an-heiligabend"
+},
+{
+"d": "2026-12-24T08:41:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Podcast „Der Bruch“: Wie bringt man die Eltern zum Reden über die Wendezeit?",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/hoerbuch/podcast-kolumne-der-bruch-wie-bricht-man-das-schweigen-accg-201784376.html"
+},
+{
+"d": "2026-12-24T08:36:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Christliche Bildkunst: Als Peter Paul Rubens das Leben fand",
+"u": "https://taz.de/Christliche-Bildkunst/!6238484/"
+},
+{
+"d": "2026-12-24T08:25:13Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Publicó una novela de terror en 2013 y, 12 años después, lo detienen por un crimen que supuestamente inspiró: “No tiene ni pies ni cabeza”",
+"u": "https://www.lavanguardia.com/cultura/20261224/11716283/publico-novela-terror-2013-12-anos-detienen-crimen-supuestamente-inspiro-pies-cabeza.html"
+},
+{
+"d": "2026-12-24T08:00:58Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
+"u": "https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026"
+},
+{
+"d": "2026-12-24T08:00:06Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Un jour, une visite pour préparer le bac : faire un tour du monde artistique au siège de l’Unesco",
+"u": "https://www.lemonde.fr/intimites/article/2026/12/24/un-jour-une-visite-pour-preparer-le-bac-faire-un-tour-du-monde-artistique-au-siege-de-l-unesco_6825052_6190330.html"
+},
+{
+"d": "2026-12-24T07:58:45Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Arqueología de la bondad",
+"u": "https://www.lamarea.com/2026/12/24/arqueologia-de-la-bondad/"
+},
+{
+"d": "2026-12-24T07:17:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La televisión estatal china retira 'Dune' de su parrilla en plena polémica por unas declaraciones sobre 'Dune 3'",
+"u": "https://www.elconfidencial.com/cultura/2026-12-24/china-cancela-estreno-dune-dalai-lama-1tps_4493657/"
+},
+{
+"d": "2026-12-24T07:00:37Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "¿Quién le quita el polvo al fantasma de la señora?",
+"u": "https://www.jotdown.es/2026/12/fantasma-literatura-gotica-servicio-senora/"
+},
+{
+"d": "2026-12-24T06:00:08Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Grand prix du roman de l’Académie française, « Le Rappel des oiseaux », de Sébastien Lapaque, suit un héros rêveur sous le patronage de François d’Assise",
+"u": "https://www.lemonde.fr/livres/article/2026/12/24/grand-prix-du-roman-de-l-academie-francaise-le-rappel-des-oiseaux-de-sebastien-lapaque-suit-un-heros-reveur-sous-le-patronage-de-francois-d-assise_6825049_3260.html"
+},
+{
+"d": "2026-12-24T05:31:31Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Clint siempre disparó primero",
+"u": "https://www.zendalibros.com/clint-siempre-disparo-primero/"
+},
+{
+"d": "2026-12-24T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pour négocier avec Poutine, les Ukrainiens font confiance à l’Europe, pas à Trump",
+"u": "https://legrandcontinent.eu/fr/2026/12/24/pour-negocier-avec-poutine-les-ukrainiens-font-confiance-a-leurope-pas-a-trump/"
+},
+{
+"d": "2026-12-24T05:00:55Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "How did Sifted’s predictions for 2026 go?",
+"u": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/"
+},
+{
+"d": "2026-12-24T04:45:00Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
+"u": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html"
+},
+{
+"d": "2026-12-24T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘A cada pas’, la libertad poética de la payasa",
+"u": "https://elpais.com/babelia/2026-12-24/a-cada-pas-la-libertad-poetica-de-la-payasa.html"
+},
+{
+"d": "2026-12-24T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los mejores libros de fotografía de 2026",
+"u": "https://elpais.com/babelia/2026-12-24/los-mejores-libros-de-fotografia-de-2026.html"
+},
+{
+"d": "2026-12-24T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Un Jesús oriental transformado por copistas y traductores",
+"u": "https://elpais.com/babelia/2026-12-24/un-jesus-oriental-transformado-por-copistas-y-traductores.html"
+},
+{
+"d": "2026-12-24T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Timberlake»: Eigentlich wollte der Pop-Star sein Comeback feiern. Jetzt sorgt der Flop für Spannung",
+"u": "https://www.nzz.ch/feuilleton/musik/timberlake-eigentlich-wollte-der-pop-star-sein-comeback-feiern-jetzt-sorgt-der-flop-fuer-spannung-ld.10098674"
+},
+{
+"d": "2026-12-24T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Para una tarde de sofá con palomitas, manta y Netflix en Navidad: las cinco mejores películas de menos de 120 minutos de Antonio de la Torre",
+"u": "https://theobjective.com/cultura/cine/2026-12-24/para-una-tarde-de-sofa-con-palomitas-manta-y-netflix-en-navidad-las-cinco-mejores-peliculas-de-menos-de-120-minutos-de-antonio-de-la-torre/"
+},
+{
+"d": "2026-12-24T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Bologna: P2 e neofascismo",
+"u": "https://www.doppiozero.com/bologna-p2-e-neofascismo"
+},
+{
+"d": "2026-12-24T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "You Can See Everything: Cherchez la femme",
+"u": "https://www.doppiozero.com/you-can-see-everything-cherchez-la-femme"
+},
+{
+"d": "2026-12-24T02:00:02Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Inside Burnham’s battle to end rough sleeping",
+"u": "https://www.newstatesman.com/politics/society/2026/12/inside-burnhams-battle-to-end-rough-sleeping"
+},
+{
+"d": "2026-12-24T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il Gatto Selvatico 9. Gela: realtà e condizione umana",
+"u": "https://www.doppiozero.com/il-gatto-selvatico-9-gela-realta-e-condizione-umana"
+},
+{
+"d": "2026-12-24T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los 10 mejores videojuegos de 2026: 'GTA VI' y otras nueve joyas a la sombra del mastodonte de Rockstar",
+"u": "https://www.elespanol.com/el-cultural/blogs/homo_ludens/20261224/mejores-videojuegos-gta-vi-joyas-sombra-mastodonte-rockstar/1003744506103_12.html"
 },
 {
 "d": "2026-12-24T00:50:12Z",
@@ -22,30 +299,6 @@ window.CALCO = {
 ],
 "h": "Clint Eastwood nunca dio un paso sin sus botas",
 "u": "https://letraslibres.com/cine-tv/clint-eastwood-nunca-dio-un-paso-sin-sus-botas/23/12/2026/"
-}
-],
-"links": [
-{
-"d": "2026-12-24T01:01:51Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Notfall im Landkreis Osnabrück: Mehrere Personen durch Kohlenmonoxid schwer verletzt",
-"u": "https://www.zeit.de/news/2026-12/24/mehrere-personen-durch-kohlenmonoxid-schwer-verletzt"
-},
-{
-"d": "2026-12-24T01:00:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los 10 mejores videojuegos de 2026: 'GTA VI' y otras nueve joyas a la sombra del mastodonte de Rockstar",
-"u": "https://www.elespanol.com/el-cultural/blogs/homo_ludens/20261224/mejores-videojuegos-gta-vi-joyas-sombra-mastodonte-rockstar/1003744506103_12.html"
 },
 {
 "d": "2026-12-24T00:06:03Z",
@@ -70,15 +323,15 @@ window.CALCO = {
 "u": "https://unherd.com/2026/12/the-case-for-re-enchantment/?edition=us"
 },
 {
-"d": "2026-12-23T23:56:44Z",
-"s": "La Vanguardia",
-"l": "es",
+"d": "2026-12-23T23:31:00Z",
+"s": "Clone",
+"l": "en",
 "t": [
-"es",
-"arte"
+"eeuu",
+"tech"
 ],
-"h": "Com seria el concert d'Any Nou si l'haguessin inventat els catalans?",
-"u": "https://www.lavanguardia.com/encatala/20261224/11715895/com-seria-concert-d-any-nou-l-haguessin-inventat-els-catalans-peyu-arnau-tordera-banda.html"
+"h": "Record shopping with Christina Hendricks",
+"u": "https://slate.com/life/2026/12/christina-hendricks-spotify-mad-men-good-girls-dj-set.html"
 },
 {
 "d": "2026-12-23T23:25:39Z",
@@ -90,17 +343,6 @@ window.CALCO = {
 ],
 "h": "The Paradox of Clint Eastwood",
 "u": "https://jacobin.com/2026/12/clint-eastwood-obit"
-},
-{
-"d": "2026-12-23T23:11:55Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "24 de diciembre de 1936: El quintacolumnista y los poetas",
-"u": "https://www.zendalibros.com/24-de-diciembre-de-1936-el-quintacolumnista-y-los-poetas/"
 },
 {
 "d": "2026-12-23T23:10:59Z",
@@ -136,17 +378,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/24/notes-dune-traductrice/"
 },
 {
-"d": "2026-12-23T23:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The bard of the Rio Grande",
-"u": "https://www.texasmonthly.com/news-politics/paddling-rio-grande-lower-canyons/?utm_source=texasmonthly&utm_medium=webcta&utm_campaign=giftstory&gift_code=MTAwNTQ5Njs3ZWY5YTkwNi03Mjg2LTRhYTYtYjVjNS02YmI2ZGQxOWMyZjU7MjAyNjEyMjE="
-},
-{
 "d": "2026-12-23T22:07:44Z",
 "s": "Artishock",
 "l": "es",
@@ -180,17 +411,6 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/chaque-matin-est-un-nouveau-depart-je-voyage-j-explore-blanche-de-richemont-l-infatigable-exploratrice-20261223"
 },
 {
-"d": "2026-12-23T20:54:45Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Defender el plurilingüismo, defender España",
-"u": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html"
-},
-{
 "d": "2026-12-23T20:28:22Z",
 "s": "El Mundo",
 "l": "es",
@@ -202,17 +422,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/2026/12/23/6b2baef9fc6c83975b8b4575.html"
 },
 {
-"d": "2026-12-23T20:01:16Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "„Emily in Paris“: Wird es am Ende doch der Koch?",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/emily-in-paris-letzte-staffel-auf-netflix-das-grosse-finale-naht-201801677.html"
-},
-{
 "d": "2026-12-23T19:47:40Z",
 "s": "The New Yorker",
 "l": "en",
@@ -222,28 +431,6 @@ window.CALCO = {
 ],
 "h": "Clint Eastwood Kept Surprising Us",
 "u": "https://www.newyorker.com/culture/postscript/clint-eastwood-kept-surprising-us"
-},
-{
-"d": "2026-12-23T19:22:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Zum Tod von Clint Eastwood: Ein zäher Antiheld",
-"u": "https://taz.de/Zum-Tod-von-Clint-Eastwood/!6240847/"
-},
-{
-"d": "2026-12-23T19:00:07Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
-"u": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html"
 },
 {
 "d": "2026-12-23T18:23:35Z",
@@ -265,28 +452,6 @@ window.CALCO = {
 ],
 "h": "Sofia Castellon is the designer behind Charli xcx’s viral SNL look",
 "u": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look"
-},
-{
-"d": "2026-12-23T18:00:09Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Dans « Le Maillon fort », l’écrivain et résistant Nuto Revelli redonne voix au chœur des paysannes du Piémont",
-"u": "https://www.lemonde.fr/livres/article/2026/12/23/dans-le-maillon-fort-l-ecrivain-et-resistant-nuto-revelli-redonne-voix-au-ch-ur-des-paysannes-du-piemont_6824912_3260.html"
-},
-{
-"d": "2026-12-23T17:52:22Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El Tribunal de Cuentas alerta del poco uso y la falta de control del Bono Cultural Joven",
-"u": "https://theobjective.com/cultura/2026-12-23/tribunal-cuentas-uso-bono-cultural/"
 },
 {
 "d": "2026-12-23T17:48:29Z",
@@ -344,17 +509,6 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
 },
 {
-"d": "2026-12-23T16:49:11Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
-"u": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91"
-},
-{
 "d": "2026-12-23T15:53:59Z",
 "s": "404 Media",
 "l": "en",
@@ -364,17 +518,6 @@ window.CALCO = {
 ],
 "h": "Beautiful bird photos inside",
 "u": "https://www.404media.co/beautiful-bird-photos-inside/"
-},
-{
-"d": "2026-12-23T15:19:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El día que Clint Eastwood se burló de Marlon Brando en los Oscar por su protesta por el maltrato indígena: ocurrió en 1973 y le llamaron racista",
-"u": "https://www.elconfidencial.com/cultura/2026-12-23/clint-eastwood-se-burlo-marlon-brando-oscar-protesta-indigena-1973-1qrt_4493383/"
 },
 {
 "d": "2026-12-23T15:01:58Z",
@@ -408,28 +551,6 @@ window.CALCO = {
 ],
 "h": "Lucie Duff Gordon’s letters from Luxor",
 "u": "https://engelsbergideas.com/portraits/lucie-duff-gordons-letters-from-luxor/"
-},
-{
-"d": "2026-12-23T11:51:36Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Pour gagner la guerre de demain il faut tout changer",
-"u": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
-},
-{
-"d": "2026-12-23T11:36:57Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Christmas with Fanny and Alexander",
-"u": "https://engelsbergideas.com/notebook/christmas-with-fanny-and-alexander/"
 },
 {
 "d": "2026-12-23T11:30:23Z",
@@ -484,17 +605,6 @@ window.CALCO = {
 "u": "https://www.anothermag.com/fashion-beauty/17704/fendi-cruise-collection-2027-another-magazine-autumn-winter-2026"
 },
 {
-"d": "2026-12-23T10:00:30Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "AI companies are raising billions for products few want",
-"u": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/"
-},
-{
 "d": "2026-12-23T08:48:46Z",
 "s": "Letras Libres",
 "l": "es",
@@ -505,28 +615,6 @@ window.CALCO = {
 ],
 "h": "Sánchez: un pato cojo que colea",
 "u": "https://letraslibres.com/politica/sanchez-un-pato-cojo-que-colea/23/12/2026/"
-},
-{
-"d": "2026-12-23T07:00:52Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Gustavo Ariel Schwartz: «La condición humana consiste precisamente en creer en lo inútil y en concebir lo imposible»",
-"u": "https://www.jotdown.es/2026/12/gustavo-ariel-schwartz-entrevista/"
-},
-{
-"d": "2026-12-23T06:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Andy Burnham must also focus on the other side of homelessness",
-"u": "https://www.newstatesman.com/spotlight/2026/12/andy-burnham-must-also-focus-on-the-other-side-of-homelessness"
 },
 {
 "d": "2026-12-23T04:30:01Z",
@@ -549,50 +637,6 @@ window.CALCO = {
 ],
 "h": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse en ellos",
 "u": "https://elpais.com/babelia/2026-12-23/pinacoteca-sonada-cuadros-que-recrean-emociones-la-emocion-de-recrearse-ante-ellos.html"
-},
-{
-"d": "2026-12-23T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Madame Bovary klagt an: Elif Shafak erzählt die Geschichte Gustave Flauberts aus weiblicher Sicht",
-"u": "https://www.nzz.ch/feuilleton/buecher/madame-bovary-klagt-an-elif-shafak-erzaehlt-die-geschichte-gustave-flauberts-aus-weiblicher-sicht-ld.10099506"
-},
-{
-"d": "2026-12-23T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Naomi Klein Astra Taylor, no no",
-"u": "https://www.doppiozero.com/naomi-klein-astra-taylor-no-no"
-},
-{
-"d": "2026-12-23T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il bianco essenziale di Richard Avedon",
-"u": "https://www.doppiozero.com/il-bianco-essenziale-di-richard-avedon"
-},
-{
-"d": "2026-12-23T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Otello, scene da un naufragio psichico",
-"u": "https://www.doppiozero.com/otello-scene-da-un-naufragio-psichico"
 },
 {
 "d": "2026-12-22T21:41:24Z",
@@ -639,17 +683,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/22/brecht-linactuel/"
 },
 {
-"d": "2026-12-22T17:25:03Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Goteo responde ante el bloqueo de tarjetas por la oleada de ‘hackeos’: más tiempo para el objetivo mínimo y facilidades para donar vía transferencia",
-"u": "https://www.lamarea.com/2026/12/22/goteo-responde-hackeo/"
-},
-{
 "d": "2026-12-22T15:04:04Z",
 "s": "Stratechery",
 "l": "en",
@@ -692,51 +725,6 @@ window.CALCO = {
 ],
 "h": "“Después de Dios está Bukele”",
 "u": "https://www.revistaanfibia.com/bukele-en-haiti/"
-},
-{
-"d": "2026-12-22T08:36:55Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Pero sería un bribón",
-"u": "https://letraslibres.com/literatura/pero-seria-un-bribon/22/12/2026/"
-},
-{
-"d": "2026-12-22T06:00:25Z",
-"s": "A*Desk",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Latencia y confabulación",
-"u": "https://a-desk.org/magazine/latencia-y-confabulacion/"
-},
-{
-"d": "2026-12-22T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘¿Yo?’, de Peter Flamm: una joya literaria del arte degenerado",
-"u": "https://elpais.com/babelia/2026-12-22/yo-de-peter-flamm-una-joya-literaria-del-arte-degenerado.html"
-},
-{
-"d": "2026-12-22T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Operación Xerox: cómo unos activistas y un cardenal engañaron a la dictadura para documentar la tortura en Brasil",
-"u": "https://elpais.com/babelia/2026-12-22/operacion-xerox-como-unos-activistas-y-un-cardenal-enganaron-a-la-dictadura-para-documentar-la-tortura-en-brasil.html"
 }
 ]
 };
