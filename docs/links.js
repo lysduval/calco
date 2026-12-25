@@ -1,8 +1,19 @@
 window.CALCO = {
-"updated": "2026-12-24T21:58:13Z",
+"updated": "2026-12-25T02:33:22Z",
 "tops": [
 {
-"d": "2026-12-24T21:32:53Z",
+"d": "2026-12-25T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "F.S. Fitzgerald, tenero è il tacchino",
+"u": "https://www.doppiozero.com/fs-fitzgerald-tenero-e-il-tacchino"
+},
+{
+"d": "2026-12-25T02:03:15Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -10,30 +21,96 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2026-12-24T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Ce que les retraité.e.s font aux campagnes",
-"u": "https://aoc.media/analyse/2026/12/24/ce-que-les-retraite-e-s-font-aux-campagnes/"
 }
 ],
 "links": [
 {
-"d": "2026-12-24T21:51:25Z",
+"d": "2026-12-25T02:21:36Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Brand in Neugereut: Zwei Balkone brennen - Feuerwehr rettet Bewohner",
-"u": "https://www.zeit.de/news/2026-12/24/zwei-balkone-brennen-feuerwehr-rettet-bewohner"
+"h": "Regimekonflikt: USA wollen binnen Wochen über Militäreinsatz in Kuba entscheiden",
+"u": "https://www.zeit.de/politik/ausland/2026-12/militaereinsatz-kuba-usa-donald-trump-marco-rubio"
+},
+{
+"d": "2026-12-25T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il furto delle storie di Natale",
+"u": "https://www.doppiozero.com/il-furto-delle-storie-di-natale"
+},
+{
+"d": "2026-12-25T01:55:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Coraggio…",
+"u": "https://www.doppiozero.com/coraggio-3"
+},
+{
+"d": "2026-12-25T00:55:09Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Laetitia Colombani: «Las sociedades matriarcales siempre son más igualitarias, no invierten la dominación»",
+"u": "https://www.abc.es/cultura/laetitia-colombani-sociedades-matriarcales-siempre-igualitarias-invierten-20261026015406-nt.html"
+},
+{
+"d": "2026-12-25T00:03:24Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Wishing you a goutish Christmas",
+"u": "https://unherd.com/2026/12/wishing-you-a-goutish-christmas/?edition=us"
+},
+{
+"d": "2026-12-24T23:11:55Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "25 de diciembre de 1936: La cena de Navidad de los Mañas",
+"u": "https://www.zendalibros.com/25-de-diciembre-de-1936-la-cena-de-navidad-de-los-manas/"
+},
+{
+"d": "2026-12-24T23:00:50Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Averroès et son grand intellect",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/25/averroes-et-son-grand-intellect/"
+},
+{
+"d": "2026-12-24T23:00:43Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Une archéologie de Pétrarque",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/25/une-archeologie-de-petrarque/"
 },
 {
 "d": "2026-12-24T20:38:09Z",
@@ -124,15 +201,15 @@ window.CALCO = {
 "u": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary"
 },
 {
-"d": "2026-12-24T17:08:23Z",
-"s": "ABC Cultura",
-"l": "es",
+"d": "2026-12-24T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"es",
-"letras"
+"europa",
+"ideas"
 ],
-"h": "Ainhoa Arteta: «Ahora ya no le tengo miedo a la muerte»",
-"u": "https://www.abc.es/cultura/musica/ainhoa-arteta-miedo-muerte-20261222180638-nt.html"
+"h": "Ce que les retraité.e.s font aux campagnes",
+"u": "https://aoc.media/analyse/2026/12/24/ce-que-les-retraite-e-s-font-aux-campagnes/"
 },
 {
 "d": "2026-12-24T17:00:00Z",
@@ -338,8 +415,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "Notes from a Year in Obsessive Listening",
-"u": "https://www.newyorker.com/culture/2026-in-review/notes-from-a-year-in-obsessive-listening"
+"h": "Daily Cartoon: Thursday, December 24th",
+"u": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh"
 },
 {
 "d": "2026-12-24T10:49:33Z",
@@ -418,17 +495,6 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/fantasma-literatura-gotica-servicio-senora/"
 },
 {
-"d": "2026-12-24T05:31:31Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Clint siempre disparó primero",
-"u": "https://www.zendalibros.com/clint-siempre-disparo-primero/"
-},
-{
 "d": "2026-12-24T05:00:55Z",
 "s": "Sifted",
 "l": "en",
@@ -495,39 +561,6 @@ window.CALCO = {
 "u": "https://theobjective.com/cultura/cine/2026-12-24/para-una-tarde-de-sofa-con-palomitas-manta-y-netflix-en-navidad-las-cinco-mejores-peliculas-de-menos-de-120-minutos-de-antonio-de-la-torre/"
 },
 {
-"d": "2026-12-24T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Bologna: P2 e neofascismo",
-"u": "https://www.doppiozero.com/bologna-p2-e-neofascismo"
-},
-{
-"d": "2026-12-24T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "You Can See Everything: Cherchez la femme",
-"u": "https://www.doppiozero.com/you-can-see-everything-cherchez-la-femme"
-},
-{
-"d": "2026-12-24T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il Gatto Selvatico 9. Gela: realtà e condizione umana",
-"u": "https://www.doppiozero.com/il-gatto-selvatico-9-gela-realta-e-condizione-umana"
-},
-{
 "d": "2026-12-24T00:50:12Z",
 "s": "Letras Libres",
 "l": "es",
@@ -538,17 +571,6 @@ window.CALCO = {
 ],
 "h": "Clint Eastwood nunca dio un paso sin sus botas",
 "u": "https://letraslibres.com/cine-tv/clint-eastwood-nunca-dio-un-paso-sin-sus-botas/23/12/2026/"
-},
-{
-"d": "2026-12-24T00:04:52Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The case for re-enchantment",
-"u": "https://unherd.com/2026/12/the-case-for-re-enchantment/?edition=us"
 },
 {
 "d": "2026-12-24T00:00:00Z",

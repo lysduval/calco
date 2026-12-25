@@ -117,7 +117,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 18
+  "recientes": 14
  },
  {
   "n": "La Marea",
@@ -149,7 +149,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 14
+  "recientes": 13
  },
  {
   "n": "Seúl",
@@ -261,7 +261,7 @@
   "ok": true,
   "error": null,
   "entradas": 1000,
-  "recientes": 1
+  "recientes": 3
  },
  {
   "n": "Diacritik",
@@ -381,7 +381,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 50
+  "recientes": 48
  },
  {
   "n": "London Review of Books",
@@ -413,7 +413,7 @@
   "ok": true,
   "error": null,
   "entradas": 23,
-  "recientes": 5
+  "recientes": 4
  },
  {
   "n": "New Statesman",
@@ -461,7 +461,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 8
+  "recientes": 7
  },
  {
   "n": "The Critic",
@@ -605,7 +605,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 19
+  "recientes": 18
  },
  {
   "n": "The New Yorker",
@@ -637,7 +637,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 5
+  "recientes": 4
  },
  {
   "n": "Literary Hub",
@@ -717,7 +717,7 @@
   "ok": true,
   "error": null,
   "entradas": 24,
-  "recientes": 19
+  "recientes": 16
  },
  {
   "n": "Ars Technica",
@@ -725,7 +725,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 18
+  "recientes": 16
  },
  {
   "n": "404 Media",
