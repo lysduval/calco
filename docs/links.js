@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-25T17:43:12Z",
+"updated": "2026-12-25T22:51:19Z",
 "tops": [
 {
-"d": "2026-12-25T17:24:23Z",
+"d": "2026-12-25T22:09:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,31 +12,42 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-25T17:00:00Z",
-"s": "AOC",
-"l": "fr",
+"d": "2026-12-25T21:49:00Z",
+"s": "Artishock",
+"l": "es",
 "t": [
-"europa",
-"ideas"
+"latam",
+"arte"
 ],
-"h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
-"u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
+"h": "INDEPENDENCIA: CINCO FORMAS DE INTERROGAR EL PRESENTE. COLECCIÓN PROYECTO BACHUÉ",
+"u": "https://artishockrevista.com/2026/12/25/independencia-cinco-formas-de-interrogar-el-presente-coleccion-proyecto-bachue/"
 }
 ],
 "links": [
 {
-"d": "2026-12-25T17:26:05Z",
+"d": "2026-12-25T22:40:05Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Mis libros favoritos de 2026",
+"u": "https://www.zendalibros.com/mis-libros-favoritos-de-2026/"
+},
+{
+"d": "2026-12-25T22:37:10Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Kriminalität: Grüne und Linke kritisieren öffentliche Fahndung bei Bagatelldelikten",
-"u": "https://www.zeit.de/politik/deutschland/2026-12/oeffentlichkeitsfahndung-kleinkriminelle-ueberwachungskameras"
+"h": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
+"u": "https://www.zeit.de/news/2026-12/25/kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet"
 },
 {
-"d": "2026-12-25T17:24:23Z",
+"d": "2026-12-25T22:09:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -44,6 +55,116 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-25T21:46:46Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Lichtverschmutzung: Für den Steinmarder wird es ungemütlich",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/wie-lichtverschmutzung-der-tierwelt-schadet-accg-201706788.html"
+},
+{
+"d": "2026-12-25T21:30:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Meryl Streep es el león Aslan en la nueva 'Narnia', pero en España no la oirás: Netflix ha elegido la voz de un hombre",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-25/meryl-streep-leon-aslan-narnia-greta-gerwig-1qrt_4490912/"
+},
+{
+"d": "2026-12-25T20:32:09Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Vengadores: Doomsday, obra maestra",
+"u": "https://www.elmundo.es/cultura/2026/12/25/6b2bb54321efa0330f8b4574.html"
+},
+{
+"d": "2026-12-25T20:18:19Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Wie gut ist die «Harry Potter»-Serie auf HBO Max?",
+"u": "https://www.nzz.ch/feuilleton/kino-fernsehen-streaming/wie-gut-ist-die-harry-potter-serie-auf-hbo-max-ld.10099837"
+},
+{
+"d": "2026-12-25T20:11:35Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Quevedo anuncia que actuará en los carnavales de Tenerife y Gran Canaria en 2027",
+"u": "https://theobjective.com/cultura/musica/2026-12-25/quevedo-actuara-carnavales-tenerife-gran-canaria-2027/"
+},
+{
+"d": "2026-12-25T20:00:15Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Morante de la Puebla toreará seis tardes en la Real Maestranza de Sevilla en 2027",
+"u": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-torerara-seis-tardes-real-maestranza-20261225194955-nts.html"
+},
+{
+"d": "2026-12-25T20:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Nine days after fatal police shooting in Oregon, still no answers",
+"u": "https://kutv.com/news/local/nine-days-after-fatal-police-shooting-in-oregon-still-no-answers"
+},
+{
+"d": "2026-12-25T19:59:25Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "CNT convoca una huelga para el día 31 de diciembre en los teatros Goya y Condal de Barcelona",
+"u": "https://www.lavanguardia.com/cultura/20261225/11717037/cnt-convoca-huelga-dia-31-diciembre-teatros-goya-condal-barcelona.html"
+},
+{
+"d": "2026-12-25T18:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Trois livres de poche savoureux conseillés par François Angelier : Jean-Claude Ribaut, Yvan Amar et Lafcadio Hearn",
+"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/25/trois-livres-de-poche-savoureux-conseilles-par-francois-angelier-jean-claude-ribaut-yvan-amar-et-lafcadio-hearn_6825298_5473203.html"
+},
+{
+"d": "2026-12-25T18:00:06Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html"
 },
 {
 "d": "2026-12-25T17:24:22Z",
@@ -57,48 +178,26 @@ window.CALCO = {
 "u": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/"
 },
 {
-"d": "2026-12-25T17:20:25Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Carta a un productor de Netflix",
-"u": "https://www.abc.es/cultura/maria-jose-solano-carta-productor-netflix-20261225182024-nt.html"
-},
-{
-"d": "2026-12-25T17:00:11Z",
-"s": "Le Monde",
+"d": "2026-12-25T17:00:00Z",
+"s": "AOC",
 "l": "fr",
 "t": [
 "europa",
-"arte"
+"ideas"
 ],
-"h": "En Ecosse, le charme insolite des bureaux de poste immortalisé par le photographe Douglas Corrance",
-"u": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html"
+"h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
+"u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
 },
 {
-"d": "2026-12-25T15:31:30Z",
-"s": "FAZ",
-"l": "de",
+"d": "2026-12-25T14:12:59Z",
+"s": "Il Post",
+"l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Was kommt 2027?: Trump baut Washington zum zweiten Mar-a-Lago um",
-"u": "https://www.faz.net/aktuell/feuilleton/debatten/trumps-bauprojekte-2027-ballsaal-triumphbogen-kennedy-center-accg-201790220.html"
-},
-{
-"d": "2026-12-25T13:32:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El artista Iñárritu ayuda a empatizar con la realidad de un migrante en una exposición de Fundación Telefónica",
-"u": "https://www.elconfidencial.com/cultura/2026-12-25/carne-arena-realidad-virtual-inarritu-1hms-1svm_4494014/"
+"h": "Un anno di facce note",
+"u": "https://www.ilpost.it/2026/12/25/un-anno-di-facce-note-8/"
 },
 {
 "d": "2026-12-25T13:05:05Z",
@@ -167,28 +266,6 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
 },
 {
-"d": "2026-12-25T09:30:06Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html"
-},
-{
-"d": "2026-12-25T08:00:00Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Benito Pérez Galdós, escritor, sobre los excesos de la Navidad: \"El delirio de la gula, la calentura de la lotería y el tétanos de las propinas\"",
-"u": "https://www.elmundo.es/cultura/literatura/2026/12/25/6b2bd633e4d4d8994c8b4593.html"
-},
-{
 "d": "2026-12-25T07:00:36Z",
 "s": "Jot Down",
 "l": "es",
@@ -198,17 +275,6 @@ window.CALCO = {
 ],
 "h": "A la sombra del sol",
 "u": "https://www.jotdown.es/2026/12/a-la-sombra-del-sol-eclipses-universo/"
-},
-{
-"d": "2026-12-25T05:00:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Marian Márquez: “Me interpela mucho la belleza en un mundo que la necesita”",
-"u": "https://www.lavanguardia.com/cultura/20261225/11716813/marian-marquez-me-interpela-belleza-mundo-necesita.html"
 },
 {
 "d": "2026-12-25T05:00:00Z",
@@ -253,39 +319,6 @@ window.CALCO = {
 ],
 "h": "Buenas intenciones y 82 estrenos en rojo y verde: la imparable industria del cine navideño",
 "u": "https://elpais.com/cultura/cine/2026-12-25/buenas-intenciones-y-82-estrenos-en-rojo-y-verde-la-imparable-industria-del-cine-navideno.html"
-},
-{
-"d": "2026-12-25T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Warren Buffett ist tot – sein Vermächtnis liegt auch im Steak",
-"u": "https://www.nzz.ch/feuilleton/warren-buffett-ist-tot-sein-vermaechtnis-liegt-auch-im-steak-ld.10098442"
-},
-{
-"d": "2026-12-25T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Luis Landero, escritor español y Premio Nacional de las Letras: «La verdadera felicidad tiene tres ‘patas’: la salud, no preocuparse por el dinero y tener suficiente tiempo libre»",
-"u": "https://theobjective.com/lifestyle/2026-12-25/luis-landero-escritor-espanol-y-premio-nacional-de-las-letras-la-verdadera-felicidad-tiene-tres-patas-una-es-salud-otra-es-no-pensar-en-el-dinero-y-la-ultima-es-tener-tiempo-libre/"
-},
-{
-"d": "2026-12-25T04:00:54Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Zenda recomienda: El futuro gran artista visita el balneario de las almas, de Peiyang Xu",
-"u": "https://www.zendalibros.com/zenda-recomienda-el-futuro-gran-artista-visita-el-balneario-de-las-almas-de-peiyang-xu/"
 },
 {
 "d": "2026-12-25T02:10:00Z",
@@ -354,17 +387,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/25/une-archeologie-de-petrarque/"
 },
 {
-"d": "2026-12-24T20:38:09Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il finale di “Una poltrona per due”, spiegato",
-"u": "https://www.ilpost.it/2026/12/24/spiegazione-finale-una-poltrona-per-due/"
-},
-{
 "d": "2026-12-24T19:53:00Z",
 "s": "El Cultural",
 "l": "es",
@@ -396,17 +418,6 @@ window.CALCO = {
 ],
 "h": "Pour un droit à l’opacité des artistes",
 "u": "https://aoc.media/opinion/2026/12/24/pour-un-droit-a-lopacite-des-artistes-2/"
-},
-{
-"d": "2026-12-24T16:16:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "“You still loved me but that was no longer a priority.”",
-"u": "https://www.newnewsinews.com/issue10/continuous"
 },
 {
 "d": "2026-12-24T16:05:12Z",
@@ -647,39 +658,6 @@ window.CALCO = {
 ],
 "h": "Notes d’une traductrice",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/24/notes-dune-traductrice/"
-},
-{
-"d": "2026-12-23T22:07:44Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "MAURO GUZMÁN: TRASHGUZMANÍA 2001-2030",
-"u": "https://artishockrevista.com/2026/12/23/mauro-guzman-trashguzmania-2001-2030/"
-},
-{
-"d": "2026-12-23T21:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "« Chaque matin est un nouveau départ, je voyage, j’explore » : Blanche de Richemont, l’infatigable exploratrice",
-"u": "https://www.lefigaro.fr/livres/chaque-matin-est-un-nouveau-depart-je-voyage-j-explore-blanche-de-richemont-l-infatigable-exploratrice-20261223"
-},
-{
-"d": "2026-12-23T18:23:35Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
-"u": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/"
 }
 ]
 };
