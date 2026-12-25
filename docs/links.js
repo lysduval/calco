@@ -1,6 +1,226 @@
 window.CALCO = {
-"updated": "2026-12-25T02:33:22Z",
+"updated": "2026-12-25T10:27:00Z",
 "tops": [
+{
+"d": "2026-12-25T09:59:58Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "My Uncle From Burkina Faso",
+"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
+},
+{
+"d": "2026-12-25T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘¡Chéjov, Chéjov!’: Unas lonchas de jamón de oso, cortadas por Javier Bardem",
+"u": "https://elpais.com/babelia/2026-12-25/chejov-chejov-unas-lonchas-de-jamon-de-oso-cortadas-por-javier-bardem.html"
+}
+],
+"links": [
+{
+"d": "2026-12-25T10:16:26Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Fast drei Promille: Betrunkener Mann liegt an Heiligabend in fremdem Garten",
+"u": "https://www.zeit.de/news/2026-12/25/betrunkener-mann-liegt-an-heiligabend-in-fremdem-garten"
+},
+{
+"d": "2026-12-25T10:06:30Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Retrospektive: Trommeln in der UN-Vollversammlung",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/retrospektive-der-dokumentarfilm-soundtrack-to-a-coup-d-etat-accg-201795333.html"
+},
+{
+"d": "2026-12-25T10:00:00Z",
+"s": "MIT Technology Review",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Tiny trackers are unlocking the lives of insects",
+"u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+},
+{
+"d": "2026-12-25T09:59:58Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-25T09:30:06Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html"
+},
+{
+"d": "2026-12-25T08:00:10Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "« Las Vegas en pleine Alsace ! » : le Royal Palace de Kirrwiller, quarante-six ans de cabaret et une volonté de rivaliser avec le Moulin-Rouge",
+"u": "https://www.lemonde.fr/culture/article/2026/12/25/las-vegas-en-pleine-alsace-le-royal-palace-de-kirrwiller-quarante-six-ans-de-cabaret-et-une-volonte-de-rivaliser-avec-le-moulin-rouge_6825241_3246.html"
+},
+{
+"d": "2026-12-25T08:00:00Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Benito Pérez Galdós, escritor, sobre los excesos de la Navidad: \"El delirio de la gula, la calentura de la lotería y el tétanos de las propinas\"",
+"u": "https://www.elmundo.es/cultura/literatura/2026/12/25/6b2bd633e4d4d8994c8b4593.html"
+},
+{
+"d": "2026-12-25T07:16:36Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Laetitia Colombani: «Las sociedades matriarcales siempre son más igualitarias, no invierten la dominación»",
+"u": "https://www.abc.es/cultura/laetitia-colombani-sociedades-matriarcales-siempre-igualitarias-invierten-20261026015406-nt.html"
+},
+{
+"d": "2026-12-25T07:00:48Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+"u": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist"
+},
+{
+"d": "2026-12-25T07:00:36Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "A la sombra del sol",
+"u": "https://www.jotdown.es/2026/12/a-la-sombra-del-sol-eclipses-universo/"
+},
+{
+"d": "2026-12-25T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Marian Márquez: “Me interpela mucho la belleza en un mundo que la necesita”",
+"u": "https://www.lavanguardia.com/cultura/20261225/11716813/marian-marquez-me-interpela-belleza-mundo-necesita.html"
+},
+{
+"d": "2026-12-25T05:00:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "En Pologne, le temps consacré à la religion à Noël a été divisé par deux en vingt ans",
+"u": "https://legrandcontinent.eu/fr/2026/12/25/en-pologne-le-temps-consacre-a-la-religion-a-noel-a-ete-divise-par-deux-en-vingt-ans/"
+},
+{
+"d": "2026-12-25T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Miki Leal o las horas felices",
+"u": "https://elpais.com/babelia/2026-12-25/miki-leal-o-las-horas-felices.html"
+},
+{
+"d": "2026-12-25T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Buenas intenciones y 82 estrenos en rojo y verde: la imparable industria del cine navideño",
+"u": "https://elpais.com/cultura/cine/2026-12-25/buenas-intenciones-y-82-estrenos-en-rojo-y-verde-la-imparable-industria-del-cine-navideno.html"
+},
+{
+"d": "2026-12-25T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Warren Buffett ist tot – sein Vermächtnis liegt auch im Steak",
+"u": "https://www.nzz.ch/feuilleton/warren-buffett-ist-tot-sein-vermaechtnis-liegt-auch-im-steak-ld.10098442"
+},
+{
+"d": "2026-12-25T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Luis Landero, escritor español y Premio Nacional de las Letras: «La verdadera felicidad tiene tres ‘patas’: la salud, no preocuparse por el dinero y tener suficiente tiempo libre»",
+"u": "https://theobjective.com/lifestyle/2026-12-25/luis-landero-escritor-espanol-y-premio-nacional-de-las-letras-la-verdadera-felicidad-tiene-tres-patas-una-es-salud-otra-es-no-pensar-en-el-dinero-y-la-ultima-es-tener-tiempo-libre/"
+},
+{
+"d": "2026-12-25T04:00:54Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Zenda recomienda: El futuro gran artista visita el balneario de las almas, de Peiyang Xu",
+"u": "https://www.zendalibros.com/zenda-recomienda-el-futuro-gran-artista-visita-el-balneario-de-las-almas-de-peiyang-xu/"
+},
+{
+"d": "2026-12-25T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Annunciazione, Artemisia Gentileschi",
+"u": "https://www.doppiozero.com/annunciazione-artemisia-gentileschi"
+},
 {
 "d": "2026-12-25T02:05:00Z",
 "s": "Doppiozero",
@@ -11,29 +231,6 @@ window.CALCO = {
 ],
 "h": "F.S. Fitzgerald, tenero è il tacchino",
 "u": "https://www.doppiozero.com/fs-fitzgerald-tenero-e-il-tacchino"
-},
-{
-"d": "2026-12-25T02:03:15Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-}
-],
-"links": [
-{
-"d": "2026-12-25T02:21:36Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Regimekonflikt: USA wollen binnen Wochen über Militäreinsatz in Kuba entscheiden",
-"u": "https://www.zeit.de/politik/ausland/2026-12/militaereinsatz-kuba-usa-donald-trump-marco-rubio"
 },
 {
 "d": "2026-12-25T02:00:00Z",
@@ -47,48 +244,15 @@ window.CALCO = {
 "u": "https://www.doppiozero.com/il-furto-delle-storie-di-natale"
 },
 {
-"d": "2026-12-25T01:55:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Coraggio…",
-"u": "https://www.doppiozero.com/coraggio-3"
-},
-{
-"d": "2026-12-25T00:55:09Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Laetitia Colombani: «Las sociedades matriarcales siempre son más igualitarias, no invierten la dominación»",
-"u": "https://www.abc.es/cultura/laetitia-colombani-sociedades-matriarcales-siempre-igualitarias-invierten-20261026015406-nt.html"
-},
-{
-"d": "2026-12-25T00:03:24Z",
+"d": "2026-12-25T00:03:57Z",
 "s": "UnHerd",
 "l": "en",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Wishing you a goutish Christmas",
-"u": "https://unherd.com/2026/12/wishing-you-a-goutish-christmas/?edition=us"
-},
-{
-"d": "2026-12-24T23:11:55Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "25 de diciembre de 1936: La cena de Navidad de los Mañas",
-"u": "https://www.zendalibros.com/25-de-diciembre-de-1936-la-cena-de-navidad-de-los-manas/"
+"h": "How Facebook saved my hometown",
+"u": "https://unherd.com/2026/12/how-facebook-saved-my-hometown/?edition=us"
 },
 {
 "d": "2026-12-24T23:00:50Z",
@@ -124,17 +288,6 @@ window.CALCO = {
 "u": "https://www.ilpost.it/2026/12/24/spiegazione-finale-una-poltrona-per-due/"
 },
 {
-"d": "2026-12-24T20:22:26Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Espíritu de equipo",
-"u": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html"
-},
-{
 "d": "2026-12-24T19:53:00Z",
 "s": "El Cultural",
 "l": "es",
@@ -157,28 +310,6 @@ window.CALCO = {
 "u": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
 },
 {
-"d": "2026-12-24T18:00:19Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "« Avec l’examen d’un poème de Sappho, d’un roman d’Héliodore et d’un dialogue de Platon, Anne Carson part sur les traces d’une analogie antique entre la quête d’amour et la recherche de la connaissance »",
-"u": "https://www.lemonde.fr/livres/article/2026/12/24/avec-l-examen-d-un-poeme-de-sappho-d-un-roman-d-heliodore-et-d-un-dialogue-de-platon-anne-carson-part-sur-les-traces-d-une-analogie-antique-entre-la-quete-d-amour-et-la-recherche-de-la-connaissance_6825122_3260.html"
-},
-{
-"d": "2026-12-24T18:00:17Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »",
-"u": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html"
-},
-{
 "d": "2026-12-24T18:00:00Z",
 "s": "The Verge",
 "l": "en",
@@ -188,17 +319,6 @@ window.CALCO = {
 ],
 "h": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-},
-{
-"d": "2026-12-24T17:54:36Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "David Firmstone obituary",
-"u": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary"
 },
 {
 "d": "2026-12-24T17:00:00Z",
@@ -234,17 +354,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/24/qui-soupconnerait-les-enfants-sur-nefface-pas-mes-cercles-demma-marsantes-2/"
 },
 {
-"d": "2026-12-24T16:25:34Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Übersetzen in Straelen: Auf der Kuhstraße zur Weltliteratur",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/wiedereroeffnet-das-europaeische-uebersetzerkollegium-in-straelen-accg-201753486.html"
-},
-{
 "d": "2026-12-24T16:16:00Z",
 "s": "Clone",
 "l": "en",
@@ -254,17 +363,6 @@ window.CALCO = {
 ],
 "h": "“You still loved me but that was no longer a priority.”",
 "u": "https://www.newnewsinews.com/issue10/continuous"
-},
-{
-"d": "2026-12-24T16:07:17Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Los museos municipales de Barcelona reciben casi a 3,6 millones de visitantes en el 2026",
-"u": "https://www.lavanguardia.com/local/barcelona/20261224/11716716/museos-municipales-barcelona-reciben-3-6-millones-visitantes-2026.html"
 },
 {
 "d": "2026-12-24T16:05:12Z",
@@ -311,6 +409,17 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/"
 },
 {
+"d": "2026-12-24T15:41:36Z",
+"s": "Counter Craft",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "A Counter Craft Year-End Writing Round-Up",
+"u": "https://countercraft.substack.com/p/a-counter-craft-year-end-writing"
+},
+{
 "d": "2026-12-24T14:35:00Z",
 "s": "taz",
 "l": "de",
@@ -344,17 +453,6 @@ window.CALCO = {
 "u": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/"
 },
 {
-"d": "2026-12-24T14:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Élection présidentielle 2027 : un guide pratique pour les repas de Noël",
-"u": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
-},
-{
 "d": "2026-12-24T13:19:00Z",
 "s": "Dazed",
 "l": "en",
@@ -374,17 +472,6 @@ window.CALCO = {
 ],
 "h": "The Specter Haunting Scrooge",
 "u": "https://jacobin.com/2026/12/scrooge-christmas-dickens-engels-labor"
-},
-{
-"d": "2026-12-24T11:55:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Clint Eastwood ya tiene su cruz en el cementerio Sad Hill: una inscripción, el mítico poncho y su sombrero",
-"u": "https://www.elconfidencial.com/cultura/2026-12-24/clint-eastwood-cruz-sad-hill-1tps_4493748/"
 },
 {
 "d": "2026-12-24T11:27:01Z",
@@ -415,19 +502,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "Daily Cartoon: Thursday, December 24th",
-"u": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh"
-},
-{
-"d": "2026-12-24T10:49:33Z",
-"s": "Caimán Cuadernos de Cine",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Entrevista Tyler Taormina (versión ampliada de Caimán CdC nº 217)",
-"u": "https://www.caimanediciones.es/entrevista-tyler-taormina-version-ampliada-de-caiman-cdc-no-217/"
+"h": "Jean Cocteau, Cinema’s Greatest Polymath",
+"u": "https://www.newyorker.com/culture/the-front-row/jean-cocteau-cinemas-greatest-polymath"
 },
 {
 "d": "2026-12-24T10:31:45Z",
@@ -451,17 +527,6 @@ window.CALCO = {
 "u": "https://www.anothermag.com/fashion-beauty/17694/joshua-ewusie-autumn-winter-2026-interview-london"
 },
 {
-"d": "2026-12-24T10:00:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "AI is giving people an extreme case of future shock",
-"u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-},
-{
 "d": "2026-12-24T09:50:53Z",
 "s": "La Marea",
 "l": "es",
@@ -482,17 +547,6 @@ window.CALCO = {
 ],
 "h": "How Christianity parted ways with Judaism",
 "u": "https://engelsbergideas.com/essays/how-christianity-parted-ways-with-judaism/"
-},
-{
-"d": "2026-12-24T07:00:37Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "¿Quién le quita el polvo al fantasma de la señora?",
-"u": "https://www.jotdown.es/2026/12/fantasma-literatura-gotica-servicio-senora/"
 },
 {
 "d": "2026-12-24T05:00:55Z",
@@ -537,28 +591,6 @@ window.CALCO = {
 ],
 "h": "Un Jesús oriental (transformado por copistas y traductores)",
 "u": "https://elpais.com/babelia/2026-12-24/un-jesus-oriental-transformado-por-copistas-y-traductores.html"
-},
-{
-"d": "2026-12-24T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "«Timberlake»: Eigentlich wollte der Pop-Star sein Comeback feiern. Jetzt sorgt der Flop für Spannung",
-"u": "https://www.nzz.ch/feuilleton/musik/timberlake-eigentlich-wollte-der-pop-star-sein-comeback-feiern-jetzt-sorgt-der-flop-fuer-spannung-ld.10098674"
-},
-{
-"d": "2026-12-24T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Para una tarde de sofá con palomitas, manta y Netflix en Navidad: las cinco mejores películas de menos de 120 minutos de Antonio de la Torre",
-"u": "https://theobjective.com/cultura/cine/2026-12-24/para-una-tarde-de-sofa-con-palomitas-manta-y-netflix-en-navidad-las-cinco-mejores-peliculas-de-menos-de-120-minutos-de-antonio-de-la-torre/"
 },
 {
 "d": "2026-12-24T00:50:12Z",
@@ -628,17 +660,6 @@ window.CALCO = {
 "u": "https://www.lefigaro.fr/livres/chaque-matin-est-un-nouveau-depart-je-voyage-j-explore-blanche-de-richemont-l-infatigable-exploratrice-20261223"
 },
 {
-"d": "2026-12-23T20:28:22Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Todas las películas que son Navidad",
-"u": "https://www.elmundo.es/cultura/2026/12/23/6b2baef9fc6c83975b8b4575.html"
-},
-{
 "d": "2026-12-23T18:23:35Z",
 "s": "Artforum",
 "l": "en",
@@ -680,40 +701,6 @@ window.CALCO = {
 ],
 "h": "How grassroots workers are taking back AI power",
 "u": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-23T08:48:46Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Sánchez: un pato cojo que colea",
-"u": "https://letraslibres.com/politica/sanchez-un-pato-cojo-que-colea/23/12/2026/"
-},
-{
-"d": "2026-12-23T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La noche vieja",
-"u": "https://elpais.com/babelia/2026-12-23/la-noche-vieja.html"
-},
-{
-"d": "2026-12-23T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse en ellos",
-"u": "https://elpais.com/babelia/2026-12-23/pinacoteca-sonada-cuadros-que-recrean-emociones-la-emocion-de-recrearse-ante-ellos.html"
 }
 ]
 };
