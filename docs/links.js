@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-26T09:54:15Z",
+"updated": "2026-12-26T16:21:42Z",
 "tops": [
 {
-"d": "2026-12-26T09:41:54Z",
+"d": "2026-12-26T15:43:22Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -25,18 +25,51 @@ window.CALCO = {
 ],
 "links": [
 {
-"d": "2026-12-26T09:45:58Z",
+"d": "2026-12-26T16:12:36Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Unfall in Winzer: Betrunkener Traktorfahrer stürzt in Graben",
-"u": "https://www.zeit.de/news/2026-12/26/betrunkener-traktorfahrer-stuerzt-in-graben"
+"h": "Flughafen München: Bundesinnenministerium bestätigt Abschiebung nach Syrien",
+"u": "https://www.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl"
 },
 {
-"d": "2026-12-26T09:41:54Z",
+"d": "2026-12-26T16:10:38Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Solidarity Isn’t the Same as Being an “Ally”",
+"u": "https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship"
+},
+{
+"d": "2026-12-26T15:46:02Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Annet Schaaps Kinderbuch: So leicht kommst du mir nicht davon!",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/annet-schaaps-kinderbuch-eliza-und-der-ruf-der-schwaene-accg-201785859.html"
+},
+{
+"d": "2026-12-26T15:45:18Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los creadores de 'Murdle' y 'Murdoku' explican por qué triunfan también en Navidad",
+"u": "https://www.abc.es/cultura/creadores-murdle-murdoku-explican-triunfan-navidad-20261226010009-nt.html"
+},
+{
+"d": "2026-12-26T15:43:22Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -44,6 +77,138 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-26T15:35:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The end of empathy",
+"u": "https://www.noemamag.com/the-end-of-empathy/"
+},
+{
+"d": "2026-12-26T15:30:04Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html"
+},
+{
+"d": "2026-12-26T14:27:33Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere Ideshi Hino, aclamado autor de manga de terror",
+"u": "https://www.lavanguardia.com/cultura/20261226/11717176/muere-idoshi-hino-aclamado-autor-manga-terror.html"
+},
+{
+"d": "2026-12-26T13:00:10Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Cultura compra el archivo de Ana María Matute por 130.000 euros",
+"u": "https://theobjective.com/cultura/2026-12-26/cultura-compra-archivo-matute/"
+},
+{
+"d": "2026-12-26T13:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Robert Laffont publiera un roman conçu avec de l’IA : entre littérature et intelligence artificielle, les digues sont-elles en train de céder ?",
+"u": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226"
+},
+{
+"d": "2026-12-26T13:00:00Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
+"u": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/"
+},
+{
+"d": "2026-12-26T13:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "One company says Congress just gave it a green light for deep-sea mining",
+"u": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+},
+{
+"d": "2026-12-26T11:30:54Z",
+"s": "Literary Hub",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Lit Hub Weekly: December 21 – 25, 2026",
+"u": "https://lithub.com/lit-hub-weekly-december-21-25-2026/"
+},
+{
+"d": "2026-12-26T11:07:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Noël est fabriqué à Yiwu et à Shenzhen",
+"u": "https://legrandcontinent.eu/fr/2026/12/26/noel-est-fabrique-a-yiwu-et-a-shenzhen/"
+},
+{
+"d": "2026-12-26T11:00:20Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
+"u": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia"
+},
+{
+"d": "2026-12-26T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Luca Guadagnino Believes in Imperfection",
+"u": "https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection"
+},
+{
+"d": "2026-12-26T10:59:10Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "What to expect from politics in 2027",
+"u": "https://www.newstatesman.com/podcasts/politics-podcast/2026/12/what-to-expect-from-politics-in-2027-2"
 },
 {
 "d": "2026-12-26T09:36:56Z",
@@ -68,28 +233,6 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html"
 },
 {
-"d": "2026-12-26T09:30:04Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html"
-},
-{
-"d": "2026-12-26T09:30:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "'Cuento de Navidad' de Charles Dickens",
-"u": "https://www.lavanguardia.com/cultura/20261226/11717051/cuento-navidad-charles-dickens.html"
-},
-{
 "d": "2026-12-26T09:30:00Z",
 "s": "El Confidencial",
 "l": "es",
@@ -101,39 +244,6 @@ window.CALCO = {
 "u": "https://www.elconfidencial.com/cultura/cine/2026-12-26/yenesi-nominada-goya-bola-negra-morir-tranquila-1qrt_4490717/"
 },
 {
-"d": "2026-12-26T09:28:51Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Hyuganatsu, la revolución del autor de manga que se disfraza de jabalí",
-"u": "https://www.abc.es/cultura/hyuganatsu-revolucion-autor-manga-disfraza-jabali-20261224010017-nt.html"
-},
-{
-"d": "2026-12-26T09:00:18Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "The big books quiz of 2026",
-"u": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026"
-},
-{
-"d": "2026-12-26T08:31:25Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Pourquoi la Finlande n’invoque pas l’article 5 après l’intrusion d’un missile russe ?",
-"u": "https://legrandcontinent.eu/fr/2026/12/26/pourquoi-la-finlande-na-t-elle-pas-invoque-larticle-5-apres-lintrusion-dun-missile-russe/"
-},
-{
 "d": "2026-12-26T08:05:00Z",
 "s": "Dazed",
 "l": "en",
@@ -142,28 +252,6 @@ window.CALCO = {
 ],
 "h": "For SS27, iets frans... explores the creative lives of the surf community",
 "u": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community"
-},
-{
-"d": "2026-12-26T08:03:37Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Frankfurter Anthologie: Ronald S. Thomas: „Weihnacht (Noel)“",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/frankfurter-anthologie/ein-weihnachtsgedicht-von-ronald-s-thomas-in-der-frankfurter-anthologie-accg-201781505.html"
-},
-{
-"d": "2026-12-26T07:05:59Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Philippa Perry: “We’re getting more and more individualistic”",
-"u": "https://www.newstatesman.com/the-weekend-interview/2026/12/philippa-perry-were-getting-more-and-more-individualistic"
 },
 {
 "d": "2026-12-26T06:00:47Z",
@@ -243,17 +331,6 @@ window.CALCO = {
 "u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/der-weihnachts-tatort-aus-koeln-blickt-hinter-die-fassade-einer-vorbildlichen-familie-ld.10098565"
 },
 {
-"d": "2026-12-26T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los valores de Fernando Savater",
-"u": "https://theobjective.com/cultura/2026-12-26/sostiene-savater-valores-fernando-savater/"
-},
-{
 "d": "2026-12-26T04:00:49Z",
 "s": "Zenda",
 "l": "es",
@@ -307,6 +384,17 @@ window.CALCO = {
 ],
 "h": "Margarita García Robayo: \"Si me acostara cada noche colmada de gratificación y dicha, no escribiría nada\"",
 "u": "https://www.elespanol.com/el-cultural/letras/20261226/margarita-garcia-robayo-acostara-noche-colmada-gratificacion-dicha-no-escribiria/1003744492662_0.html"
+},
+{
+"d": "2026-12-26T00:17:23Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El negocio del streaming para las tres grandes discográficas: un 70% de las escuchas son suyas con solo el 3,8% de las canciones",
+"u": "https://www.elmundo.es/cultura/musica/2026/12/25/6b2bb7b421efa07b6e8b4576.html"
 },
 {
 "d": "2026-12-26T00:04:10Z",
@@ -364,39 +452,6 @@ window.CALCO = {
 "u": "https://artishockrevista.com/2026/12/25/independencia-cinco-formas-de-interrogar-el-presente-coleccion-proyecto-bachue/"
 },
 {
-"d": "2026-12-25T20:32:09Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Vengadores: Doomsday, obra maestra",
-"u": "https://www.elmundo.es/cultura/2026/12/25/6b2bb54321efa0330f8b4574.html"
-},
-{
-"d": "2026-12-25T20:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Nine days after fatal police shooting in Oregon, still no answers",
-"u": "https://kutv.com/news/local/nine-days-after-fatal-police-shooting-in-oregon-still-no-answers"
-},
-{
-"d": "2026-12-25T17:24:22Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Christmas Open Thread: What Is Your Family Using AI For?",
-"u": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/"
-},
-{
 "d": "2026-12-25T17:00:00Z",
 "s": "AOC",
 "l": "fr",
@@ -419,28 +474,6 @@ window.CALCO = {
 "u": "https://www.ilpost.it/2026/12/25/un-anno-di-facce-note-8/"
 },
 {
-"d": "2026-12-25T13:05:05Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Hallmark Invites Big Capital Home for the Holidays",
-"u": "https://jacobin.com/2026/12/film-hallmark-christmas-tech-capital"
-},
-{
-"d": "2026-12-25T13:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-"u": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
-},
-{
 "d": "2026-12-25T11:00:28Z",
 "s": "Ars Technica",
 "l": "en",
@@ -450,17 +483,6 @@ window.CALCO = {
 ],
 "h": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
 "u": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-},
-{
-"d": "2026-12-25T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "A Christmas Reflection on Private Miracles and Public Tyranny",
-"u": "https://www.newyorker.com/culture/2026-in-review/a-christmas-reflection-on-private-miracles-and-public-tyranny"
 },
 {
 "d": "2026-12-25T10:00:00Z",
@@ -494,114 +516,6 @@ window.CALCO = {
 ],
 "h": "Pour un droit à l’opacité des artistes",
 "u": "https://aoc.media/opinion/2026/12/24/pour-un-droit-a-lopacite-des-artistes-2/"
-},
-{
-"d": "2026-12-24T16:05:12Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Minotauro",
-"u": "https://www.revistaotraparte.com/cine-y-tv/minotauro/?utm_source=rss&utm_medium=rss&utm_campaign=minotauro"
-},
-{
-"d": "2026-12-24T16:04:54Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Blue Heron o cómo medir el vuelo de una garza azul a la luz de un proyector",
-"u": "https://www.revistaotraparte.com/discusion/blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector/?utm_source=rss&utm_medium=rss&utm_campaign=blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector"
-},
-{
-"d": "2026-12-24T16:03:28Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "Raider Tōzō",
-"u": "https://www.revistaotraparte.com/literatura-iberoamericana/raider-tozo/?utm_source=rss&utm_medium=rss&utm_campaign=raider-tozo"
-},
-{
-"d": "2026-12-24T15:58:39Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Panic reality show",
-"u": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/"
-},
-{
-"d": "2026-12-24T14:35:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Graphic Novel „Der Leib Christi“: Vorsicht, der Teufel hört mit",
-"u": "https://taz.de/Graphic-Novel-Der-Leib-Christi/!6235403/"
-},
-{
-"d": "2026-12-24T11:27:01Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "What the world watches at Christmas",
-"u": "https://engelsbergideas.com/notebook/what-the-world-watches-at-christmas/"
-},
-{
-"d": "2026-12-24T11:01:00Z",
-"s": "Aeon",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Gatorville",
-"u": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
-},
-{
-"d": "2026-12-24T10:49:33Z",
-"s": "Caimán Cuadernos de Cine",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Entrevista Tyler Taormina (versión ampliada de Caimán CdC nº 217)",
-"u": "https://www.caimanediciones.es/entrevista-tyler-taormina-version-ampliada-de-caiman-cdc-no-217/"
-},
-{
-"d": "2026-12-24T10:31:45Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Clint Eastwood’s greatest Western is the greatest of them all",
-"u": "https://engelsbergideas.com/notebook/clint-eastwoods-greatest-western-is-the-greatest-of-them-all/"
-},
-{
-"d": "2026-12-24T10:00:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "AnOther Loves: Ewusie’s Modern Heirlooms",
-"u": "https://www.anothermag.com/fashion-beauty/17694/joshua-ewusie-autumn-winter-2026-interview-london"
 }
 ]
 };
