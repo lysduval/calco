@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-26T16:21:42Z",
+"updated": "2026-12-26T20:51:33Z",
 "tops": [
 {
-"d": "2026-12-26T15:43:22Z",
+"d": "2026-12-26T20:44:40Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,28 +12,104 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-26T04:30:01Z",
-"s": "Babelia",
-"l": "es",
+"d": "2026-12-26T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"es",
-"letras"
+"europa",
+"ideas"
 ],
-"h": "Adiós al ‘Trampantojo’ de Max",
-"u": "https://elpais.com/babelia/2026-12-26/adios-al-trampantojo-de-max.html"
+"h": "X, la biographie",
+"u": "https://aoc.media/fiction/2026/12/26/x-la-biographie/"
 }
 ],
 "links": [
 {
-"d": "2026-12-26T16:12:36Z",
+"d": "2026-12-26T20:44:40Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-26T20:43:59Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Flughafen München: Bundesinnenministerium bestätigt Abschiebung nach Syrien",
-"u": "https://www.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl"
+"h": "Kriminalität: Schüsse in Dresden - Großeinsatz der Polizei",
+"u": "https://www.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei"
+},
+{
+"d": "2026-12-26T19:55:53Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Morante de la Puebla disfruta de la Navidad en Roma y está «preparado» para las seis tardes que toreará en Sevilla en 2027",
+"u": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-disfruta-navidad-roma-preparado-seis-20261226205552-nts.html"
+},
+{
+"d": "2026-12-26T19:46:44Z",
+"s": "The Honest Broker",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "How I Fought the YouTube Algorithm (and Won)",
+"u": "https://www.honest-broker.com/p/how-i-fought-the-youtube-algorithm"
+},
+{
+"d": "2026-12-26T18:24:27Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Nobody needed a new Harry Potter",
+"u": "https://www.newstatesman.com/culture/tv/2026/12/nobody-needed-a-new-harry-potter"
+},
+{
+"d": "2026-12-26T18:10:54Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "César Jiménez reaparecerá en Illescas el 13 de marzo en sustitución de Roca Rey",
+"u": "https://www.elmundo.es/cultura/toros/2026/12/26/6b300322fc6c8381698b4584.html"
+},
+{
+"d": "2026-12-26T18:00:01Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
+"u": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html"
+},
+{
+"d": "2026-12-26T17:00:13Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html"
 },
 {
 "d": "2026-12-26T16:10:38Z",
@@ -58,27 +134,6 @@ window.CALCO = {
 "u": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/annet-schaaps-kinderbuch-eliza-und-der-ruf-der-schwaene-accg-201785859.html"
 },
 {
-"d": "2026-12-26T15:45:18Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los creadores de 'Murdle' y 'Murdoku' explican por qué triunfan también en Navidad",
-"u": "https://www.abc.es/cultura/creadores-murdle-murdoku-explican-triunfan-navidad-20261226010009-nt.html"
-},
-{
-"d": "2026-12-26T15:43:22Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
 "d": "2026-12-26T15:35:00Z",
 "s": "Clone",
 "l": "en",
@@ -88,17 +143,6 @@ window.CALCO = {
 ],
 "h": "The end of empathy",
 "u": "https://www.noemamag.com/the-end-of-empathy/"
-},
-{
-"d": "2026-12-26T15:30:04Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html"
 },
 {
 "d": "2026-12-26T14:27:33Z",
@@ -196,19 +240,8 @@ window.CALCO = {
 "eeuu",
 "letras"
 ],
-"h": "Luca Guadagnino Believes in Imperfection",
-"u": "https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection"
-},
-{
-"d": "2026-12-26T10:59:10Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "What to expect from politics in 2027",
-"u": "https://www.newstatesman.com/podcasts/politics-podcast/2026/12/what-to-expect-from-politics-in-2027-2"
+"h": "How Julianne Moore Plays a Bad Actress",
+"u": "https://www.newyorker.com/culture/the-new-yorker-interview/how-julianne-moore-plays-a-bad-actress"
 },
 {
 "d": "2026-12-26T09:36:56Z",
@@ -265,15 +298,15 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/hunting-the-wren-lankum/"
 },
 {
-"d": "2026-12-26T05:00:28Z",
-"s": "Le Monde des livres",
-"l": "fr",
+"d": "2026-12-26T04:30:01Z",
+"s": "Babelia",
+"l": "es",
 "t": [
-"europa",
+"es",
 "letras"
 ],
-"h": "« Stephen King » : comment Guy Astic et Frank Lafond ont passé au crible tous les mondes du maître de l’horreur",
-"u": "https://www.lemonde.fr/livres/article/2026/12/26/stephen-king-comment-guy-astic-et-frank-lafond-ont-passe-au-crible-tous-les-mondes-du-maitre-de-l-horreur_6825468_3260.html"
+"h": "Adiós al ‘Trampantojo’ de Max",
+"u": "https://elpais.com/babelia/2026-12-26/adios-al-trampantojo-de-max.html"
 },
 {
 "d": "2026-12-26T04:30:01Z",
@@ -386,17 +419,6 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/letras/20261226/margarita-garcia-robayo-acostara-noche-colmada-gratificacion-dicha-no-escribiria/1003744492662_0.html"
 },
 {
-"d": "2026-12-26T00:17:23Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El negocio del streaming para las tres grandes discográficas: un 70% de las escuchas son suyas con solo el 3,8% de las canciones",
-"u": "https://www.elmundo.es/cultura/musica/2026/12/25/6b2bb7b421efa07b6e8b4576.html"
-},
-{
 "d": "2026-12-26T00:04:10Z",
 "s": "UnHerd",
 "l": "en",
@@ -494,28 +516,6 @@ window.CALCO = {
 ],
 "h": "Tiny trackers are unlocking the lives of insects",
 "u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-},
-{
-"d": "2026-12-24T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Ce que les retraité.e.s font aux campagnes",
-"u": "https://aoc.media/analyse/2026/12/24/ce-que-les-retraite-e-s-font-aux-campagnes/"
-},
-{
-"d": "2026-12-24T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Pour un droit à l’opacité des artistes",
-"u": "https://aoc.media/opinion/2026/12/24/pour-un-droit-a-lopacite-des-artistes-2/"
 }
 ]
 };

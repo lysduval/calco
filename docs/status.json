@@ -21,7 +21,7 @@
   "ok": true,
   "error": null,
   "entradas": 26,
-  "recientes": 12
+  "recientes": 11
  },
  {
   "n": "El País",
@@ -34,9 +34,9 @@
  {
   "n": "Kaminker",
   "u": "https://kaminker.es/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 16,
   "recientes": 0
  },
  {
@@ -50,9 +50,9 @@
  {
   "n": "Caimán Cuadernos de Cine",
   "u": "https://www.caimanediciones.es/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 2,
   "recientes": 0
  },
  {
@@ -101,7 +101,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 16
+  "recientes": 17
  },
  {
   "n": "El Mundo",
@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 56,
-  "recientes": 10
+  "recientes": 9
  },
  {
   "n": "El Cultural",
@@ -117,7 +117,7 @@
   "ok": true,
   "error": null,
   "entradas": 30,
-  "recientes": 11
+  "recientes": 5
  },
  {
   "n": "La Marea",
@@ -226,9 +226,9 @@
  {
   "n": "Otra Parte",
   "u": "https://www.revistaotraparte.com/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 12,
   "recientes": 0
  },
  {
@@ -253,7 +253,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 4
+  "recientes": 2
  },
  {
   "n": "En attendant Nadeau",
@@ -293,7 +293,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 10
+  "recientes": 9
  },
  {
   "n": "Le Monde",
@@ -325,7 +325,7 @@
   "ok": true,
   "error": null,
   "entradas": 46,
-  "recientes": 17
+  "recientes": 16
  },
  {
   "n": "NZZ",
@@ -341,7 +341,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 15
+  "recientes": 14
  },
  {
   "n": "taz",
@@ -357,7 +357,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 5
+  "recientes": 3
  },
  {
   "n": "Doppiozero",
@@ -413,7 +413,7 @@
   "ok": true,
   "error": null,
   "entradas": 23,
-  "recientes": 5
+  "recientes": 4
  },
  {
   "n": "New Statesman",
@@ -421,7 +421,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 2
+  "recientes": 3
  },
  {
   "n": "Sidecar (New Left Review)",
@@ -685,7 +685,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 0
+  "recientes": 1
  },
  {
   "n": "The Common Reader",
@@ -725,7 +725,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "404 Media",
@@ -781,7 +781,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 6
+  "recientes": 5
  },
  {
   "n": "Sifted",
