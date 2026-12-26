@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-25T22:51:19Z",
+"updated": "2026-12-26T02:58:10Z",
 "tops": [
 {
-"d": "2026-12-25T22:09:58Z",
+"d": "2026-12-26T02:09:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -10,6 +10,139 @@ window.CALCO = {
 ],
 "h": "My Uncle From Burkina Faso",
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
+},
+{
+"d": "2026-12-26T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Dress code 32. 100% vera pelle",
+"u": "https://www.doppiozero.com/dress-code-32-100-vera-pelle"
+}
+],
+"links": [
+{
+"d": "2026-12-26T02:09:58Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-26T02:02:54Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Verteidigung: Finnland: Mutmaßliche Luftraumverletzung durch Russland",
+"u": "https://www.zeit.de/news/2026-12/26/finnland-mutmassliche-luftraumverletzung-durch-russland"
+},
+{
+"d": "2026-12-26T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Alain Urrutia e il Morandi strappato",
+"u": "https://www.doppiozero.com/alain-urrutia-e-il-morandi-strappato"
+},
+{
+"d": "2026-12-26T01:35:42Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Margarita García Robayo: \"Si me acostara cada noche colmada de gratificación y dicha, no escribiría nada\"",
+"u": "https://www.elespanol.com/el-cultural/letras/20261226/margarita-garcia-robayo-acostara-noche-colmada-gratificacion-dicha-no-escribiria/1003744492662_0.html"
+},
+{
+"d": "2026-12-26T01:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Matt Johnson, director de cine, 41 años: \"Las películas de Christopher Nolan me parecen frías y sin vida\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-26/matt-johnson-director-peliculas-frias-christopher-nolan-1qrt_4492961/"
+},
+{
+"d": "2026-12-26T00:14:20Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La fiebre de Harry Potter en los adultos que nunca recibieron su carta de Hogwarts",
+"u": "https://www.abc.es/cultura/libros/fiebre-harry-potter-adultos-nunca-recibieron-carta-20261224171313-nt.html"
+},
+{
+"d": "2026-12-26T00:04:10Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Fifties war films expose Britain’s soul",
+"u": "https://unherd.com/2026/12/fifties-war-films-expose-britains-soul/?edition=us"
+},
+{
+"d": "2026-12-25T23:11:20Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "26 de diciembre de 1936: La dimisión de Carrillo",
+"u": "https://www.zendalibros.com/26-de-diciembre-de-1936-la-dimision-de-carrillo/"
+},
+{
+"d": "2026-12-25T23:00:59Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "L’enfance à charge",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/26/lenfance-a-charge/"
+},
+{
+"d": "2026-12-25T23:00:30Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "La promeneuse funéraire",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/26/la-promeneuse-funeraire/"
+},
+{
+"d": "2026-12-25T23:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Petits laboratoires macabres",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/26/petits-laboratoires-macabres/"
 },
 {
 "d": "2026-12-25T21:49:00Z",
@@ -21,40 +154,6 @@ window.CALCO = {
 ],
 "h": "INDEPENDENCIA: CINCO FORMAS DE INTERROGAR EL PRESENTE. COLECCIÓN PROYECTO BACHUÉ",
 "u": "https://artishockrevista.com/2026/12/25/independencia-cinco-formas-de-interrogar-el-presente-coleccion-proyecto-bachue/"
-}
-],
-"links": [
-{
-"d": "2026-12-25T22:40:05Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Mis libros favoritos de 2026",
-"u": "https://www.zendalibros.com/mis-libros-favoritos-de-2026/"
-},
-{
-"d": "2026-12-25T22:37:10Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-"u": "https://www.zeit.de/news/2026-12/25/kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet"
-},
-{
-"d": "2026-12-25T22:09:58Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
 "d": "2026-12-25T21:46:46Z",
@@ -66,17 +165,6 @@ window.CALCO = {
 ],
 "h": "Lichtverschmutzung: Für den Steinmarder wird es ungemütlich",
 "u": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/wie-lichtverschmutzung-der-tierwelt-schadet-accg-201706788.html"
-},
-{
-"d": "2026-12-25T21:30:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Meryl Streep es el león Aslan en la nueva 'Narnia', pero en España no la oirás: Netflix ha elegido la voz de un hombre",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-25/meryl-streep-leon-aslan-narnia-greta-gerwig-1qrt_4490912/"
 },
 {
 "d": "2026-12-25T20:32:09Z",
@@ -110,17 +198,6 @@ window.CALCO = {
 ],
 "h": "Quevedo anuncia que actuará en los carnavales de Tenerife y Gran Canaria en 2027",
 "u": "https://theobjective.com/cultura/musica/2026-12-25/quevedo-actuara-carnavales-tenerife-gran-canaria-2027/"
-},
-{
-"d": "2026-12-25T20:00:15Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Morante de la Puebla toreará seis tardes en la Real Maestranza de Sevilla en 2027",
-"u": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-torerara-seis-tardes-real-maestranza-20261225194955-nts.html"
 },
 {
 "d": "2026-12-25T20:00:00Z",
@@ -187,6 +264,17 @@ window.CALCO = {
 ],
 "h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
 "u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
+},
+{
+"d": "2026-12-25T15:30:46Z",
+"s": "Embedded",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "vlogmas 2026",
+"u": "https://embedded.substack.com/p/vlogmas-2026"
 },
 {
 "d": "2026-12-25T14:12:59Z",
@@ -332,72 +420,6 @@ window.CALCO = {
 "u": "https://www.doppiozero.com/annunciazione-artemisia-gentileschi"
 },
 {
-"d": "2026-12-25T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "F.S. Fitzgerald, tenero è il tacchino",
-"u": "https://www.doppiozero.com/fs-fitzgerald-tenero-e-il-tacchino"
-},
-{
-"d": "2026-12-25T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il furto delle storie di Natale",
-"u": "https://www.doppiozero.com/il-furto-delle-storie-di-natale"
-},
-{
-"d": "2026-12-25T00:03:57Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "How Facebook saved my hometown",
-"u": "https://unherd.com/2026/12/how-facebook-saved-my-hometown/?edition=us"
-},
-{
-"d": "2026-12-24T23:00:50Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Averroès et son grand intellect",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/25/averroes-et-son-grand-intellect/"
-},
-{
-"d": "2026-12-24T23:00:43Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Une archéologie de Pétrarque",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/25/une-archeologie-de-petrarque/"
-},
-{
-"d": "2026-12-24T19:53:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Louis Garrel protagoniza 'Sucederá esta noche': \"El cine debe celebrar la sensualidad de la existencia\"",
-"u": "https://www.elespanol.com/el-cultural/cine/20261224/louis-garrel-protagoniza-sucedera-noche-cine-debe-celebrar-sensualidad-existencia/1003744505452_0.html"
-},
-{
 "d": "2026-12-24T17:00:00Z",
 "s": "AOC",
 "l": "fr",
@@ -464,6 +486,17 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/"
 },
 {
+"d": "2026-12-24T15:41:36Z",
+"s": "Counter Craft",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "A Counter Craft Year-End Writing Round-Up",
+"u": "https://countercraft.substack.com/p/a-counter-craft-year-end-writing"
+},
+{
 "d": "2026-12-24T14:35:00Z",
 "s": "taz",
 "l": "de",
@@ -515,17 +548,6 @@ window.CALCO = {
 ],
 "h": "Gatorville",
 "u": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
-},
-{
-"d": "2026-12-24T10:49:33Z",
-"s": "Caimán Cuadernos de Cine",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Entrevista Tyler Taormina (versión ampliada de Caimán CdC nº 217)",
-"u": "https://www.caimanediciones.es/entrevista-tyler-taormina-version-ampliada-de-caiman-cdc-no-217/"
 },
 {
 "d": "2026-12-24T10:31:45Z",
@@ -613,51 +635,6 @@ window.CALCO = {
 ],
 "h": "Un Jesús oriental (transformado por copistas y traductores)",
 "u": "https://elpais.com/babelia/2026-12-24/un-jesus-oriental-transformado-por-copistas-y-traductores.html"
-},
-{
-"d": "2026-12-24T00:50:12Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Clint Eastwood nunca dio un paso sin sus botas",
-"u": "https://letraslibres.com/cine-tv/clint-eastwood-nunca-dio-un-paso-sin-sus-botas/23/12/2026/"
-},
-{
-"d": "2026-12-24T00:00:00Z",
-"s": "Sidecar (New Left Review)",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Brais Fernández: “Exploiting Failure”",
-"u": "https://newleftreview.org/sidecar/posts/exploiting-failure"
-},
-{
-"d": "2026-12-23T23:07:03Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Bufale, i «data center» della mozzarella dop",
-"u": "https://ilmanifesto.it/bufale-i-data-center-della-mozzarella-dop"
-},
-{
-"d": "2026-12-23T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Notes d’une traductrice",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/24/notes-dune-traductrice/"
 }
 ]
 };
