@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-27T19:44:02Z",
+"updated": "2026-12-27T23:50:11Z",
 "tops": [
 {
-"d": "2026-12-27T19:00:33Z",
+"d": "2026-12-27T23:03:00Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,18 +12,138 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-27T17:00:00Z",
-"s": "AOC",
+"d": "2026-12-27T23:00:50Z",
+"s": "En attendant Nadeau",
 "l": "fr",
 "t": [
 "europa",
-"ideas"
+"letras"
 ],
-"h": "De la langue parfaite aux algorithmes queers",
-"u": "https://aoc.media/analyse/2026/12/27/de-la-langue-parfaite-aux-algorithmes-queers-2/"
+"h": "Désillusions éperdues",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/28/desillusions-eperdues/"
 }
 ],
 "links": [
+{
+"d": "2026-12-27T23:41:34Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "KI-Chips: Trump will Gesetz für Exportkontrollen von Chips nicht unterzeichnen",
+"u": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-usa-china-donald-trump-nvidia-jensen-huang"
+},
+{
+"d": "2026-12-27T23:38:02Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Who Is HBO’s “Harry Potter” Reboot For?",
+"u": "https://www.newyorker.com/culture/on-television/who-is-hbos-harry-potter-reboot-for"
+},
+{
+"d": "2026-12-27T23:11:39Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "28 de diciembre de 1936: Muere John Cornford",
+"u": "https://www.zendalibros.com/28-de-diciembre-de-1936-muere-john-cornford/"
+},
+{
+"d": "2026-12-27T23:03:00Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-27T22:49:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Las excavaciones arqueológicas hallan en Granada los restos de un posible palacio nazarí",
+"u": "https://theobjective.com/cultura/2026-12-27/excavaciones-arqueologicas-granada-palacio-nazari/"
+},
+{
+"d": "2026-12-27T22:20:49Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La Maestranza se llena de familias para celebrar su festejo más navideño",
+"u": "https://www.abc.es/cultura/toros/sevilla/maestranza-llena-familias-celebrar-festejo-navideno-20261227152842-nts.html"
+},
+{
+"d": "2026-12-27T22:00:07Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Une sélection de livres de poche : Nathalie Azoulai, Albert Camus, Laurent Joly, Sabri Louatah, Stephan Zweig…",
+"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/27/une-selection-de-livres-de-poche-nathalie-azoulai-albert-camus-laurent-joly-sabri-louatah-stephan-zweig_6825909_5473203.html"
+},
+{
+"d": "2026-12-27T21:35:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Prosecutors are now taking another look at one of Italy’s most notorious cold cases",
+"u": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/"
+},
+{
+"d": "2026-12-27T20:56:06Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Cameron: “DiCaprio no quería hacer Titanic porque pensaba que no era lo bastante difícil”",
+"u": "https://www.lavanguardia.com/cultura/20261227/11717799/cameron-dicaprio-queria-titanic-pensaba-dificil.html"
+},
+{
+"d": "2026-12-27T20:50:08Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Was kommt 2027: Hermann Hesse lieben oder hassen?",
+"u": "https://www.faz.net/aktuell/feuilleton/150-jahre-hermann-hesse-kitsch-oder-kult-accg-201777259.html"
+},
+{
+"d": "2026-12-27T20:35:22Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "No puedes verlo todo, tú no",
+"u": "https://www.elmundo.es/cultura/2026/12/27/6b30c79621efa0d70d8b4588.html"
+},
 {
 "d": "2026-12-27T19:30:00Z",
 "s": "Le Figaro",
@@ -47,36 +167,15 @@ window.CALCO = {
 "u": "https://taz.de/Lyrik-von-Ozan-Zakariya-Keskinkilic/!6240683/"
 },
 {
-"d": "2026-12-27T19:02:17Z",
-"s": "Die Zeit",
-"l": "de",
+"d": "2026-12-27T18:55:03Z",
+"s": "Il Post",
+"l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Kontaktabbruch zum Vater: Ich möchte meinen Namen mögen, statt ihn nur auszuhalten",
-"u": "https://www.zeit.de/familie/2026-12/kontaktabbruch-vater-namensaenderung-namensrecht"
-},
-{
-"d": "2026-12-27T19:00:33Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2026-12-27T18:42:56Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Warner Bros. prepara un remake de 'Tienes un email' en la era de la Inteligencia Artificial",
-"u": "https://www.lavanguardia.com/cultura/20261227/11717756/warner-bros-prepara-remake-tienes-email-inteligencia-artificial.html"
+"h": "L’ultimo giorno del più famoso centro commerciale di Parigi",
+"u": "https://www.ilpost.it/2026/12/27/bhv-chiusura-parigi/"
 },
 {
 "d": "2026-12-27T18:04:54Z",
@@ -108,6 +207,17 @@ window.CALCO = {
 "europa",
 "ideas"
 ],
+"h": "De la langue parfaite aux algorithmes queers",
+"u": "https://aoc.media/analyse/2026/12/27/de-la-langue-parfaite-aux-algorithmes-queers-2/"
+},
+{
+"d": "2026-12-27T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
 "h": "Dérèglements commémoratifs",
 "u": "https://aoc.media/opinion/2026/12/27/dereglements-commemoratifs-2/"
 },
@@ -123,17 +233,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/27/catabase-dune-actrice-sur-a-voix-haute-de-polina-panassenko-2/"
 },
 {
-"d": "2026-12-27T16:39:07Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La Maestranza se llena de familias para celebrar su festejo más navideño",
-"u": "https://www.abc.es/cultura/toros/sevilla/maestranza-llena-familias-celebrar-festejo-navideno-20261227152842-nts.html"
-},
-{
 "d": "2026-12-27T16:00:54Z",
 "s": "The Guardian",
 "l": "en",
@@ -143,39 +242,6 @@ window.CALCO = {
 ],
 "h": "Tom Gauld’s bookish board game – cartoon",
 "u": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon"
-},
-{
-"d": "2026-12-27T16:00:09Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "D’une poésie lucide et hantée, « Warszawa » permet à Sophie Marceau de reprendre figure à travers l’écriture",
-"u": "https://www.lemonde.fr/livres/article/2026/12/27/d-une-poesie-lucide-et-hantee-warszawa-permet-a-sophie-marceau-de-reprendre-figure-a-travers-l-ecriture_6825888_3260.html"
-},
-{
-"d": "2026-12-27T15:59:21Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-steht-im-angeblich-letzten-text-von-elfriede-jelinek-accg-201807526.html"
-},
-{
-"d": "2026-12-27T15:10:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Volkswagen is the canary in China’s automotive coal mine",
-"u": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
 },
 {
 "d": "2026-12-27T14:13:01Z",
@@ -198,17 +264,6 @@ window.CALCO = {
 ],
 "h": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
 "u": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-},
-{
-"d": "2026-12-27T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "What the Word of the Year Says About Us",
-"u": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us"
 },
 {
 "d": "2026-12-27T09:56:00Z",
@@ -255,17 +310,6 @@ window.CALCO = {
 "u": "https://kaminker.es/castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres/?utm_source=rss&utm_medium=rss&utm_campaign=castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres"
 },
 {
-"d": "2026-12-27T09:11:01Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "27 de diciembre de 1936: Mola se hace eco de lo que pasa en Madrid",
-"u": "https://www.zendalibros.com/27-de-diciembre-de-1936-mola-se-hace-eco-de-lo-que-pasa-en-madrid/"
-},
-{
 "d": "2026-12-27T07:00:50Z",
 "s": "Seúl",
 "l": "es",
@@ -308,17 +352,6 @@ window.CALCO = {
 ],
 "h": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
 "u": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html"
-},
-{
-"d": "2026-12-27T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La verdadera historia de las 12 uvas de Nochevieja",
-"u": "https://theobjective.com/cultura/2026-12-27/historia-canalla-verdadera-historia-doce-uvas-nochevieja/"
 },
 {
 "d": "2026-12-27T01:00:00Z",
@@ -365,17 +398,6 @@ window.CALCO = {
 "u": "https://www.newstatesman.com/culture/tv/2026/12/nobody-needed-a-new-harry-potter"
 },
 {
-"d": "2026-12-26T18:10:54Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "César Jiménez reaparecerá en Illescas el 13 de marzo en sustitución de Roca Rey",
-"u": "https://www.elmundo.es/cultura/toros/2026/12/26/6b300322fc6c8381698b4584.html"
-},
-{
 "d": "2026-12-26T13:00:00Z",
 "s": "404 Media",
 "l": "en",
@@ -396,17 +418,6 @@ window.CALCO = {
 ],
 "h": "Lit Hub Weekly: December 21 – 25, 2026",
 "u": "https://lithub.com/lit-hub-weekly-december-21-25-2026/"
-},
-{
-"d": "2026-12-26T09:45:54Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Che cosa si dice sui primi episodi della nuova serie di Harry Potter",
-"u": "https://www.ilpost.it/2026/12/26/harry-potter-serie-tv-hbo-recensioni/"
 },
 {
 "d": "2026-12-26T09:36:56Z",
@@ -527,50 +538,6 @@ window.CALCO = {
 ],
 "h": "The old war films that expose Britain’s soul",
 "u": "https://unherd.com/2026/12/fifties-war-films-expose-britains-soul/?edition=us"
-},
-{
-"d": "2026-12-25T23:00:59Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "L’enfance à charge",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/26/lenfance-a-charge/"
-},
-{
-"d": "2026-12-25T23:00:30Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "La promeneuse funéraire",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/26/la-promeneuse-funeraire/"
-},
-{
-"d": "2026-12-25T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Petits laboratoires macabres",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/26/petits-laboratoires-macabres/"
-},
-{
-"d": "2026-12-25T21:49:00Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "INDEPENDENCIA: CINCO FORMAS DE INTERROGAR EL PRESENTE. COLECCIÓN PROYECTO BACHUÉ",
-"u": "https://artishockrevista.com/2026/12/25/independencia-cinco-formas-de-interrogar-el-presente-coleccion-proyecto-bachue/"
 }
 ]
 };

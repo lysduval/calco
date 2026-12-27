@@ -101,15 +101,15 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 13
+  "recientes": 11
  },
  {
   "n": "El Mundo",
   "u": "https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml",
   "ok": true,
   "error": null,
-  "entradas": 56,
-  "recientes": 6
+  "entradas": 54,
+  "recientes": 9
  },
  {
   "n": "El Cultural",
@@ -205,7 +205,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Gatopardo",
@@ -261,7 +261,7 @@
   "ok": true,
   "error": null,
   "entradas": 1000,
-  "recientes": 3
+  "recientes": 1
  },
  {
   "n": "Diacritik",
@@ -285,7 +285,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 8
+  "recientes": 10
  },
  {
   "n": "Le Monde",
@@ -333,7 +333,7 @@
   "ok": true,
   "error": null,
   "entradas": 59,
-  "recientes": 12
+  "recientes": 11
  },
  {
   "n": "Die Zeit",
@@ -357,7 +357,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 2
+  "recientes": 6
  },
  {
   "n": "Doppiozero",
@@ -613,7 +613,7 @@
   "ok": true,
   "error": null,
   "entradas": 41,
-  "recientes": 0
+  "recientes": 1
  },
  {
   "n": "Jacobin",
@@ -716,8 +716,8 @@
   "u": "https://clone.fyi/rss.xml",
   "ok": true,
   "error": null,
-  "entradas": 17,
-  "recientes": 9
+  "entradas": 12,
+  "recientes": 10
  },
  {
   "n": "Ars Technica",
