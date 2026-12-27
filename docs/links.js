@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-27T00:43:52Z",
+"updated": "2026-12-27T07:11:36Z",
 "tops": [
 {
-"d": "2026-12-27T00:19:58Z",
+"d": "2026-12-27T06:19:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -25,29 +25,40 @@ window.CALCO = {
 ],
 "links": [
 {
-"d": "2026-12-27T00:36:10Z",
-"s": "ABC Cultura",
+"d": "2026-12-27T07:00:32Z",
+"s": "Jot Down",
 "l": "es",
 "t": [
 "es",
-"letras"
+"ideas"
 ],
-"h": "Ara Malikian: «La música tiene que emocionar, transformar y sanar»",
-"u": "https://www.abc.es/cultura/musica/ara-malikian-musica-emocionar-transformar-sanar-20261226013522-nt.html"
+"h": "¿Podrías reconocer la localización de estas películas?",
+"u": "https://www.jotdown.es/2026/12/reconocer-localizacion-peliculas/"
 },
 {
-"d": "2026-12-27T00:21:42Z",
+"d": "2026-12-27T07:00:07Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html"
+},
+{
+"d": "2026-12-27T06:57:30Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Deutsche Bahn: Netzagentur-Chef kritisiert Baustellen-Management der Bahn",
-"u": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme"
+"h": "Verkehrsunfall: Taxi fährt an Kreuzung in Graben - vier Verletzte",
+"u": "https://www.zeit.de/news/2026-12/27/taxi-faehrt-an-kreuzung-in-graben-vier-verletzte"
 },
 {
-"d": "2026-12-27T00:19:58Z",
+"d": "2026-12-27T06:19:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -57,15 +68,114 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
-"d": "2026-12-26T23:40:00Z",
+"d": "2026-12-27T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "L’inflation Olivier : ce que le prix d’une salade révèle de l’économie de guerre russe",
+"u": "https://legrandcontinent.eu/fr/2026/12/27/linflation-olivier-ce-que-le-prix-dune-salade-revele-de-leconomie-de-guerre-russe/"
+},
+{
+"d": "2026-12-27T05:00:23Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Les romans préférés des lecteurs du « Monde » en 2026",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html"
+},
+{
+"d": "2026-12-27T05:00:00Z",
 "s": "La Vanguardia",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "Cuarenta años de movida creativa",
-"u": "https://www.lavanguardia.com/cultura/20261227/11717262/cuarenta-anos-movida-creativa.html"
+"h": "El arte con sauna entra",
+"u": "https://www.lavanguardia.com/cultura/20261227/11717351/arte-sauna-serlachius-finlandia-navidad.html"
+},
+{
+"d": "2026-12-27T05:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Woody Allen, director de cine, y la carta que le envió a Jordi Mollá: \"Si no aceptas, tal vez en el futuro podamos trabajar juntos. Solo tengo 90 años\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-27/woody-allen-carta-jordi-molla-1qrt_4493093/"
+},
+{
+"d": "2026-12-27T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
+"u": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html"
+},
+{
+"d": "2026-12-27T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Beim «Tatort» Wien quittieren Harald Krassnitzer und Adele Neuhauser den Dienst – damit geht eine Ära zu Ende",
+"u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/beim-tatort-wien-quittieren-harald-krassnitzer-und-adele-neuhauser-den-dienst-damit-geht-eine-aera-zu-ende-ld.10096583"
+},
+{
+"d": "2026-12-27T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La verdadera historia de las 12 uvas de Nochevieja",
+"u": "https://theobjective.com/cultura/2026-12-27/historia-canalla-verdadera-historia-doce-uvas-nochevieja/"
+},
+{
+"d": "2026-12-27T04:00:52Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La semana en Zenda, en 10 tuits",
+"u": "https://www.zendalibros.com/la-semana-en-zenda-en-10-tuits-diciembre-2026-4/"
+},
+{
+"d": "2026-12-27T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "'Los escalones', las memorias de Sylvester Stallone: la dura forja del destino",
+"u": "https://www.elespanol.com/el-cultural/cine/20261227/escalones-memorias-sylvester-stallone-dura-forja-destino/1003744505769_0.html"
+},
+{
+"d": "2026-12-27T00:36:10Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Ara Malikian: «La música tiene que emocionar, transformar y sanar»",
+"u": "https://www.abc.es/cultura/musica/ara-malikian-musica-emocionar-transformar-sanar-20261226013522-nt.html"
 },
 {
 "d": "2026-12-26T23:04:05Z",
@@ -79,17 +189,6 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/addio-alla-libreta-il-sogno-egualitario-lanciato-da-fidel"
 },
 {
-"d": "2026-12-26T22:52:09Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Cromos de pintores (IV): Murillo",
-"u": "https://www.zendalibros.com/cromos-de-pintores-iv-murillo/"
-},
-{
 "d": "2026-12-26T21:16:38Z",
 "s": "FAZ",
 "l": "de",
@@ -99,17 +198,6 @@ window.CALCO = {
 ],
 "h": "Was kommt 2027: Klar und hell die eigenen Probleme durchbuchstabieren",
 "u": "https://www.faz.net/aktuell/feuilleton/wie-kann-man-kleist-250-jahre-nach-seiner-geburt-verstehen-accg-201799664.html"
-},
-{
-"d": "2026-12-26T21:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Bill Nighy, 77 años, actor de 'Love actually': \"Me escapé a París para ser escritor y acabé mendigando\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-26/bill-nighy-paris-escritor-1qrt_4493023/"
 },
 {
 "d": "2026-12-26T19:46:44Z",
@@ -145,28 +233,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/toros/2026/12/26/6b300322fc6c8381698b4584.html"
 },
 {
-"d": "2026-12-26T18:00:01Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
-"u": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html"
-},
-{
-"d": "2026-12-26T17:00:08Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html"
-},
-{
 "d": "2026-12-26T16:10:38Z",
 "s": "Jacobin",
 "l": "en",
@@ -187,17 +253,6 @@ window.CALCO = {
 ],
 "h": "The end of empathy",
 "u": "https://www.noemamag.com/the-end-of-empathy/"
-},
-{
-"d": "2026-12-26T13:00:10Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Cultura compra el archivo de Ana María Matute por 130.000 euros",
-"u": "https://theobjective.com/cultura/2026-12-26/cultura-compra-archivo-matute/"
 },
 {
 "d": "2026-12-26T13:00:00Z",
@@ -244,17 +299,6 @@ window.CALCO = {
 "u": "https://lithub.com/lit-hub-weekly-december-21-25-2026/"
 },
 {
-"d": "2026-12-26T11:07:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Noël est fabriqué à Yiwu et à Shenzhen",
-"u": "https://legrandcontinent.eu/fr/2026/12/26/noel-est-fabrique-a-yiwu-et-a-shenzhen/"
-},
-{
 "d": "2026-12-26T11:00:20Z",
 "s": "The Guardian",
 "l": "en",
@@ -299,17 +343,6 @@ window.CALCO = {
 "u": "https://www.lamarea.com/2026/12/26/galleteras-laura-sanz/"
 },
 {
-"d": "2026-12-26T09:33:05Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Alba Muñoz, escritora: “Los hombres quieren hijos, lo que no quieren es criarlos”",
-"u": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html"
-},
-{
 "d": "2026-12-26T08:05:00Z",
 "s": "Dazed",
 "l": "en",
@@ -318,17 +351,6 @@ window.CALCO = {
 ],
 "h": "For SS27, iets frans... explores the creative lives of the surf community",
 "u": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community"
-},
-{
-"d": "2026-12-26T06:00:47Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Canciones con historia: «Hunting the Wren», de Lankum",
-"u": "https://www.jotdown.es/2026/12/hunting-the-wren-lankum/"
 },
 {
 "d": "2026-12-26T04:30:01Z",
@@ -386,17 +408,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-12-26/feminismo-gotico-eres-tu.html"
 },
 {
-"d": "2026-12-26T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Der Weihnachts-«Tatort» aus Köln blickt hinter die Fassade einer vorbildlichen Familie",
-"u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/der-weihnachts-tatort-aus-koeln-blickt-hinter-die-fassade-einer-vorbildlichen-familie-ld.10098565"
-},
-{
 "d": "2026-12-26T02:10:00Z",
 "s": "Doppiozero",
 "l": "it",
@@ -428,17 +439,6 @@ window.CALCO = {
 ],
 "h": "Alain Urrutia e il Morandi strappato",
 "u": "https://www.doppiozero.com/alain-urrutia-e-il-morandi-strappato"
-},
-{
-"d": "2026-12-26T01:35:42Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Margarita García Robayo: \"Si me acostara cada noche colmada de gratificación y dicha, no escribiría nada\"",
-"u": "https://www.elespanol.com/el-cultural/letras/20261226/margarita-garcia-robayo-acostara-noche-colmada-gratificacion-dicha-no-escribiria/1003744492662_0.html"
 },
 {
 "d": "2026-12-26T00:04:10Z",
@@ -505,6 +505,17 @@ window.CALCO = {
 ],
 "h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
 "u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
+},
+{
+"d": "2026-12-25T15:30:46Z",
+"s": "Embedded",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "vlogmas 2026",
+"u": "https://embedded.substack.com/p/vlogmas-2026"
 },
 {
 "d": "2026-12-25T11:00:28Z",
