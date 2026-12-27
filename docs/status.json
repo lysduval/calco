@@ -101,7 +101,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 16
+  "recientes": 13
  },
  {
   "n": "El Mundo",
@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 56,
-  "recientes": 8
+  "recientes": 6
  },
  {
   "n": "El Cultural",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 20
+  "recientes": 21
  },
  {
   "n": "El Confidencial",
@@ -245,7 +245,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 6
+  "recientes": 7
  },
  {
   "n": "AOC",
@@ -253,7 +253,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 2
+  "recientes": 4
  },
  {
   "n": "En attendant Nadeau",
@@ -285,7 +285,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 7
+  "recientes": 8
  },
  {
   "n": "Le Monde",
@@ -301,7 +301,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 12
+  "recientes": 10
  },
  {
   "n": "Le Figaro",
@@ -309,7 +309,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 2
+  "recientes": 4
  },
  {
   "n": "Perlentaucher",
@@ -325,7 +325,7 @@
   "ok": true,
   "error": null,
   "entradas": 46,
-  "recientes": 15
+  "recientes": 16
  },
  {
   "n": "NZZ",
@@ -349,7 +349,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 3
+  "recientes": 4
  },
  {
   "n": "Il Post",
@@ -405,7 +405,7 @@
   "ok": true,
   "error": null,
   "entradas": 28,
-  "recientes": 1
+  "recientes": 2
  },
  {
   "n": "The Guardian",
@@ -716,8 +716,8 @@
   "u": "https://clone.fyi/rss.xml",
   "ok": true,
   "error": null,
-  "entradas": 18,
-  "recientes": 5
+  "entradas": 17,
+  "recientes": 9
  },
  {
   "n": "Ars Technica",
@@ -733,7 +733,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "Rest of World",

@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-27T14:32:09Z",
+"updated": "2026-12-27T19:44:02Z",
 "tops": [
 {
-"d": "2026-12-27T13:57:32Z",
+"d": "2026-12-27T19:00:33Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,28 +12,170 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-27T09:20:01Z",
-"s": "Kaminker",
-"l": "es",
+"d": "2026-12-27T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"es",
-"arte"
+"europa",
+"ideas"
 ],
-"h": "Castillos (de arena) en el aire. Ni rastro de Arrakis en Dune: Parte Tres",
-"u": "https://kaminker.es/castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres/?utm_source=rss&utm_medium=rss&utm_campaign=castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres"
+"h": "De la langue parfaite aux algorithmes queers",
+"u": "https://aoc.media/analyse/2026/12/27/de-la-langue-parfaite-aux-algorithmes-queers-2/"
 }
 ],
 "links": [
 {
-"d": "2026-12-27T14:25:59Z",
+"d": "2026-12-27T19:30:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Jean-Michel Dequeker-Fergon : « Incarner la nation et faire vivre la fête, la double vocation des Champs-Élysées »",
+"u": "https://www.lefigaro.fr/livres/jean-michel-dequeker-fergon-incarner-la-nation-et-faire-vivre-la-fete-la-double-vocation-des-champs-elysees-20261227"
+},
+{
+"d": "2026-12-27T19:23:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Lyrik von Ozan Zakariya Keskinkılıç: „verböllerte hashtags, immer-sündenpascha“",
+"u": "https://taz.de/Lyrik-von-Ozan-Zakariya-Keskinkilic/!6240683/"
+},
+{
+"d": "2026-12-27T19:02:17Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Tatjana Tarassowa: Russische Eiskunstlauf-Trainerin Tarassowa ist gestorben",
-"u": "https://www.zeit.de/sport/2026-12/tatjana-tarassowa-eiskunstlauf-trainerin-gestorben"
+"h": "Kontaktabbruch zum Vater: Ich möchte meinen Namen mögen, statt ihn nur auszuhalten",
+"u": "https://www.zeit.de/familie/2026-12/kontaktabbruch-vater-namensaenderung-namensrecht"
+},
+{
+"d": "2026-12-27T19:00:33Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-27T18:42:56Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Warner Bros. prepara un remake de 'Tienes un email' en la era de la Inteligencia Artificial",
+"u": "https://www.lavanguardia.com/cultura/20261227/11717756/warner-bros-prepara-remake-tienes-email-inteligencia-artificial.html"
+},
+{
+"d": "2026-12-27T18:04:54Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "De quoi Bukele libère-t-il Haïti ?",
+"u": "https://legrandcontinent.eu/fr/2026/12/27/de-quoi-bukele-libere-t-il-haiti/"
+},
+{
+"d": "2026-12-27T17:00:05Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« Il n’y a aucune raison de réserver à la langue arabe un régime particulier de suspicion »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/27/il-n-y-a-aucune-raison-de-reserver-a-la-langue-arabe-un-regime-particulier-de-suspicion_6825895_3232.html"
+},
+{
+"d": "2026-12-27T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Dérèglements commémoratifs",
+"u": "https://aoc.media/opinion/2026/12/27/dereglements-commemoratifs-2/"
+},
+{
+"d": "2026-12-27T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Catabase d’une actrice – sur À voix haute de Polina Panassenko",
+"u": "https://aoc.media/critique/2026/12/27/catabase-dune-actrice-sur-a-voix-haute-de-polina-panassenko-2/"
+},
+{
+"d": "2026-12-27T16:39:07Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La Maestranza se llena de familias para celebrar su festejo más navideño",
+"u": "https://www.abc.es/cultura/toros/sevilla/maestranza-llena-familias-celebrar-festejo-navideno-20261227152842-nts.html"
+},
+{
+"d": "2026-12-27T16:00:54Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Tom Gauld’s bookish board game – cartoon",
+"u": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon"
+},
+{
+"d": "2026-12-27T16:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "D’une poésie lucide et hantée, « Warszawa » permet à Sophie Marceau de reprendre figure à travers l’écriture",
+"u": "https://www.lemonde.fr/livres/article/2026/12/27/d-une-poesie-lucide-et-hantee-warszawa-permet-a-sophie-marceau-de-reprendre-figure-a-travers-l-ecriture_6825888_3260.html"
+},
+{
+"d": "2026-12-27T15:59:21Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-steht-im-angeblich-letzten-text-von-elfriede-jelinek-accg-201807526.html"
+},
+{
+"d": "2026-12-27T15:10:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Volkswagen is the canary in China’s automotive coal mine",
+"u": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
 },
 {
 "d": "2026-12-27T14:13:01Z",
@@ -47,28 +189,6 @@ window.CALCO = {
 "u": "https://jacobin.com/2026/12/how-equality-became-egalitarian"
 },
 {
-"d": "2026-12-27T14:00:55Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
-"u": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that"
-},
-{
-"d": "2026-12-27T14:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La Russie vise l’industrie de défense européenne et l’aide militaire à l’Ukraine",
-"u": "https://legrandcontinent.eu/fr/2026/12/27/la-russie-vise-lindustrie-de-defense-europeenne-et-laide-militaire-a-lukraine/"
-},
-{
 "d": "2026-12-27T14:00:00Z",
 "s": "The Verge",
 "l": "en",
@@ -78,82 +198,6 @@ window.CALCO = {
 ],
 "h": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
 "u": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-},
-{
-"d": "2026-12-27T13:57:32Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2026-12-27T13:48:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Ausstellung William Kentridge und Antike: Ob Eurydike aus der Unterwelt hätte zurückkommen wollen?",
-"u": "https://taz.de/Ausstellung-William-Kentridge-und-Antike/!6240351/"
-},
-{
-"d": "2026-12-27T13:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Didier van Cauwelaert : «Je ne pense pas que le bien finira par l’emporter sur le mal, il l’a déjà emporté»",
-"u": "https://www.lefigaro.fr/livres/didier-van-cauwelaert-je-ne-pense-pas-que-le-bien-finira-par-l-emporter-sur-le-mal-il-l-a-deja-emporte-20261227"
-},
-{
-"d": "2026-12-27T13:00:00Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "„Tatort“ aus Wien: Der Wahnsinn dreht sich weiter",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/letzter-tatort-mit-neuhauser-und-krassnitzer-aus-wien-ohne-leiche-201786773.html"
-},
-{
-"d": "2026-12-27T12:05:19Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
-"u": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html"
-},
-{
-"d": "2026-12-27T12:00:05Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Avec « Les Surréelles », Jean-Luc Douin rend justice aux aventurières du surréalisme",
-"u": "https://www.lemonde.fr/livres/article/2026/12/27/avec-les-surreelles-jean-luc-douin-rend-justice-aux-aventurieres-du-surrealisme_6825874_3260.html"
-},
-{
-"d": "2026-12-27T11:58:04Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Cuarenta años de movida creativa",
-"u": "https://www.lavanguardia.com/cultura/20261227/11717262/cuarenta-anos-movida-creativa.html"
 },
 {
 "d": "2026-12-27T11:00:00Z",
@@ -200,6 +244,17 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2026/12/la-maldicion-del-golem-mono-no-aware/"
 },
 {
+"d": "2026-12-27T09:20:01Z",
+"s": "Kaminker",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Castillos (de arena) en el aire. Ni rastro de Arrakis en Dune: Parte Tres",
+"u": "https://kaminker.es/castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres/?utm_source=rss&utm_medium=rss&utm_campaign=castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres"
+},
+{
 "d": "2026-12-27T09:11:01Z",
 "s": "Zenda",
 "l": "es",
@@ -209,17 +264,6 @@ window.CALCO = {
 ],
 "h": "27 de diciembre de 1936: Mola se hace eco de lo que pasa en Madrid",
 "u": "https://www.zendalibros.com/27-de-diciembre-de-1936-mola-se-hace-eco-de-lo-que-pasa-en-madrid/"
-},
-{
-"d": "2026-12-27T07:30:29Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los creadores de 'Murdle' y 'Murdoku' explican por qué triunfan también en Navidad",
-"u": "https://www.abc.es/cultura/creadores-murdle-murdoku-explican-triunfan-navidad-20261226010009-nt.html"
 },
 {
 "d": "2026-12-27T07:00:50Z",
@@ -330,28 +374,6 @@ window.CALCO = {
 ],
 "h": "César Jiménez reaparecerá en Illescas el 13 de marzo en sustitución de Roca Rey",
 "u": "https://www.elmundo.es/cultura/toros/2026/12/26/6b300322fc6c8381698b4584.html"
-},
-{
-"d": "2026-12-26T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "X, la biographie",
-"u": "https://aoc.media/fiction/2026/12/26/x-la-biographie/"
-},
-{
-"d": "2026-12-26T15:35:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The end of empathy",
-"u": "https://www.noemamag.com/the-end-of-empathy/"
 },
 {
 "d": "2026-12-26T13:00:00Z",
@@ -549,17 +571,6 @@ window.CALCO = {
 ],
 "h": "INDEPENDENCIA: CINCO FORMAS DE INTERROGAR EL PRESENTE. COLECCIÓN PROYECTO BACHUÉ",
 "u": "https://artishockrevista.com/2026/12/25/independencia-cinco-formas-de-interrogar-el-presente-coleccion-proyecto-bachue/"
-},
-{
-"d": "2026-12-25T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
-"u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
 }
 ]
 };
