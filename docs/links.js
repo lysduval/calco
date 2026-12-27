@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-26T20:51:33Z",
+"updated": "2026-12-27T00:43:52Z",
 "tops": [
 {
-"d": "2026-12-26T20:44:40Z",
+"d": "2026-12-27T00:19:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -25,7 +25,29 @@ window.CALCO = {
 ],
 "links": [
 {
-"d": "2026-12-26T20:44:40Z",
+"d": "2026-12-27T00:36:10Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Ara Malikian: «La música tiene que emocionar, transformar y sanar»",
+"u": "https://www.abc.es/cultura/musica/ara-malikian-musica-emocionar-transformar-sanar-20261226013522-nt.html"
+},
+{
+"d": "2026-12-27T00:21:42Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Deutsche Bahn: Netzagentur-Chef kritisiert Baustellen-Management der Bahn",
+"u": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme"
+},
+{
+"d": "2026-12-27T00:19:58Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -35,26 +57,59 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
-"d": "2026-12-26T20:43:59Z",
-"s": "Die Zeit",
-"l": "de",
+"d": "2026-12-26T23:40:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Cuarenta años de movida creativa",
+"u": "https://www.lavanguardia.com/cultura/20261227/11717262/cuarenta-anos-movida-creativa.html"
+},
+{
+"d": "2026-12-26T23:04:05Z",
+"s": "il manifesto",
+"l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Kriminalität: Schüsse in Dresden - Großeinsatz der Polizei",
-"u": "https://www.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei"
+"h": "Addio alla “libreta”, il sogno egualitario lanciato da Fidel",
+"u": "https://ilmanifesto.it/addio-alla-libreta-il-sogno-egualitario-lanciato-da-fidel"
 },
 {
-"d": "2026-12-26T19:55:53Z",
-"s": "ABC Cultura",
+"d": "2026-12-26T22:52:09Z",
+"s": "Zenda",
 "l": "es",
 "t": [
 "es",
 "letras"
 ],
-"h": "Morante de la Puebla disfruta de la Navidad en Roma y está «preparado» para las seis tardes que toreará en Sevilla en 2027",
-"u": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-disfruta-navidad-roma-preparado-seis-20261226205552-nts.html"
+"h": "Cromos de pintores (IV): Murillo",
+"u": "https://www.zendalibros.com/cromos-de-pintores-iv-murillo/"
+},
+{
+"d": "2026-12-26T21:16:38Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Was kommt 2027: Klar und hell die eigenen Probleme durchbuchstabieren",
+"u": "https://www.faz.net/aktuell/feuilleton/wie-kann-man-kleist-250-jahre-nach-seiner-geburt-verstehen-accg-201799664.html"
+},
+{
+"d": "2026-12-26T21:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Bill Nighy, 77 años, actor de 'Love actually': \"Me escapé a París para ser escritor y acabé mendigando\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-26/bill-nighy-paris-escritor-1qrt_4493023/"
 },
 {
 "d": "2026-12-26T19:46:44Z",
@@ -97,11 +152,11 @@ window.CALCO = {
 "europa",
 "letras"
 ],
-"h": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
-"u": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html"
+"h": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+"u": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html"
 },
 {
-"d": "2026-12-26T17:00:13Z",
+"d": "2026-12-26T17:00:08Z",
 "s": "Le Monde",
 "l": "fr",
 "t": [
@@ -123,17 +178,6 @@ window.CALCO = {
 "u": "https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship"
 },
 {
-"d": "2026-12-26T15:46:02Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Annet Schaaps Kinderbuch: So leicht kommst du mir nicht davon!",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/annet-schaaps-kinderbuch-eliza-und-der-ruf-der-schwaene-accg-201785859.html"
-},
-{
 "d": "2026-12-26T15:35:00Z",
 "s": "Clone",
 "l": "en",
@@ -143,17 +187,6 @@ window.CALCO = {
 ],
 "h": "The end of empathy",
 "u": "https://www.noemamag.com/the-end-of-empathy/"
-},
-{
-"d": "2026-12-26T14:27:33Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere Ideshi Hino, aclamado autor de manga de terror",
-"u": "https://www.lavanguardia.com/cultura/20261226/11717176/muere-idoshi-hino-aclamado-autor-manga-terror.html"
 },
 {
 "d": "2026-12-26T13:00:10Z",
@@ -244,6 +277,17 @@ window.CALCO = {
 "u": "https://www.newyorker.com/culture/the-new-yorker-interview/how-julianne-moore-plays-a-bad-actress"
 },
 {
+"d": "2026-12-26T09:45:54Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Che cosa si dice sui primi episodi della nuova serie di Harry Potter",
+"u": "https://www.ilpost.it/2026/12/26/harry-potter-serie-tv-hbo-recensioni/"
+},
+{
 "d": "2026-12-26T09:36:56Z",
 "s": "La Marea",
 "l": "es",
@@ -264,17 +308,6 @@ window.CALCO = {
 ],
 "h": "Alba Muñoz, escritora: “Los hombres quieren hijos, lo que no quieren es criarlos”",
 "u": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html"
-},
-{
-"d": "2026-12-26T09:30:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Yenesi, primera actriz trans nominada al Goya, sobre 'La bola negra': \"Ya me puedo morir tranquila formando parte de ella\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-26/yenesi-nominada-goya-bola-negra-morir-tranquila-1qrt_4490717/"
 },
 {
 "d": "2026-12-26T08:05:00Z",
@@ -362,17 +395,6 @@ window.CALCO = {
 ],
 "h": "Der Weihnachts-«Tatort» aus Köln blickt hinter die Fassade einer vorbildlichen Familie",
 "u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/der-weihnachts-tatort-aus-koeln-blickt-hinter-die-fassade-einer-vorbildlichen-familie-ld.10098565"
-},
-{
-"d": "2026-12-26T04:00:49Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El manifiesto comunista, de Karl Marx y Friedrich Engels",
-"u": "https://www.zendalibros.com/el-manifiesto-comunista-de-karl-marx-y-friedrich-engels/"
 },
 {
 "d": "2026-12-26T02:10:00Z",
@@ -483,17 +505,6 @@ window.CALCO = {
 ],
 "h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
 "u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
-},
-{
-"d": "2026-12-25T14:12:59Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Un anno di facce note",
-"u": "https://www.ilpost.it/2026/12/25/un-anno-di-facce-note-8/"
 },
 {
 "d": "2026-12-25T11:00:28Z",
