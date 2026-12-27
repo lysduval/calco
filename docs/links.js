@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-27T07:11:36Z",
+"updated": "2026-12-27T14:32:09Z",
 "tops": [
 {
-"d": "2026-12-27T06:19:58Z",
+"d": "2026-12-27T13:57:32Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,53 +12,75 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-26T17:00:00Z",
-"s": "AOC",
-"l": "fr",
+"d": "2026-12-27T09:20:01Z",
+"s": "Kaminker",
+"l": "es",
 "t": [
-"europa",
-"ideas"
+"es",
+"arte"
 ],
-"h": "X, la biographie",
-"u": "https://aoc.media/fiction/2026/12/26/x-la-biographie/"
+"h": "Castillos (de arena) en el aire. Ni rastro de Arrakis en Dune: Parte Tres",
+"u": "https://kaminker.es/castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres/?utm_source=rss&utm_medium=rss&utm_campaign=castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres"
 }
 ],
 "links": [
 {
-"d": "2026-12-27T07:00:32Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "¿Podrías reconocer la localización de estas películas?",
-"u": "https://www.jotdown.es/2026/12/reconocer-localizacion-peliculas/"
-},
-{
-"d": "2026-12-27T07:00:07Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html"
-},
-{
-"d": "2026-12-27T06:57:30Z",
+"d": "2026-12-27T14:25:59Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Verkehrsunfall: Taxi fährt an Kreuzung in Graben - vier Verletzte",
-"u": "https://www.zeit.de/news/2026-12/27/taxi-faehrt-an-kreuzung-in-graben-vier-verletzte"
+"h": "Tatjana Tarassowa: Russische Eiskunstlauf-Trainerin Tarassowa ist gestorben",
+"u": "https://www.zeit.de/sport/2026-12/tatjana-tarassowa-eiskunstlauf-trainerin-gestorben"
 },
 {
-"d": "2026-12-27T06:19:58Z",
+"d": "2026-12-27T14:13:01Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "How Equality Became Egalitarian",
+"u": "https://jacobin.com/2026/12/how-equality-became-egalitarian"
+},
+{
+"d": "2026-12-27T14:00:55Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
+"u": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that"
+},
+{
+"d": "2026-12-27T14:00:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La Russie vise l’industrie de défense européenne et l’aide militaire à l’Ukraine",
+"u": "https://legrandcontinent.eu/fr/2026/12/27/la-russie-vise-lindustrie-de-defense-europeenne-et-laide-militaire-a-lukraine/"
+},
+{
+"d": "2026-12-27T14:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+"u": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+},
+{
+"d": "2026-12-27T13:57:32Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -68,48 +90,169 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
-"d": "2026-12-27T05:30:00Z",
-"s": "Le Grand Continent",
+"d": "2026-12-27T13:48:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Ausstellung William Kentridge und Antike: Ob Eurydike aus der Unterwelt hätte zurückkommen wollen?",
+"u": "https://taz.de/Ausstellung-William-Kentridge-und-Antike/!6240351/"
+},
+{
+"d": "2026-12-27T13:00:00Z",
+"s": "Le Figaro",
 "l": "fr",
 "t": [
 "europa",
-"ideas"
+"letras"
 ],
-"h": "L’inflation Olivier : ce que le prix d’une salade révèle de l’économie de guerre russe",
-"u": "https://legrandcontinent.eu/fr/2026/12/27/linflation-olivier-ce-que-le-prix-dune-salade-revele-de-leconomie-de-guerre-russe/"
+"h": "Didier van Cauwelaert : «Je ne pense pas que le bien finira par l’emporter sur le mal, il l’a déjà emporté»",
+"u": "https://www.lefigaro.fr/livres/didier-van-cauwelaert-je-ne-pense-pas-que-le-bien-finira-par-l-emporter-sur-le-mal-il-l-a-deja-emporte-20261227"
 },
 {
-"d": "2026-12-27T05:00:23Z",
+"d": "2026-12-27T13:00:00Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "„Tatort“ aus Wien: Der Wahnsinn dreht sich weiter",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/letzter-tatort-mit-neuhauser-und-krassnitzer-aus-wien-ohne-leiche-201786773.html"
+},
+{
+"d": "2026-12-27T12:05:19Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
+"u": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html"
+},
+{
+"d": "2026-12-27T12:00:05Z",
 "s": "Le Monde des livres",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "Les romans préférés des lecteurs du « Monde » en 2026",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html"
+"h": "Avec « Les Surréelles », Jean-Luc Douin rend justice aux aventurières du surréalisme",
+"u": "https://www.lemonde.fr/livres/article/2026/12/27/avec-les-surreelles-jean-luc-douin-rend-justice-aux-aventurieres-du-surrealisme_6825874_3260.html"
 },
 {
-"d": "2026-12-27T05:00:00Z",
+"d": "2026-12-27T11:58:04Z",
 "s": "La Vanguardia",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "El arte con sauna entra",
-"u": "https://www.lavanguardia.com/cultura/20261227/11717351/arte-sauna-serlachius-finlandia-navidad.html"
+"h": "Cuarenta años de movida creativa",
+"u": "https://www.lavanguardia.com/cultura/20261227/11717262/cuarenta-anos-movida-creativa.html"
 },
 {
-"d": "2026-12-27T05:00:00Z",
+"d": "2026-12-27T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "What the Word of the Year Says About Us",
+"u": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us"
+},
+{
+"d": "2026-12-27T09:56:00Z",
 "s": "El Confidencial",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "Woody Allen, director de cine, y la carta que le envió a Jordi Mollá: \"Si no aceptas, tal vez en el futuro podamos trabajar juntos. Solo tengo 90 años\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-27/woody-allen-carta-jordi-molla-1qrt_4493093/"
+"h": "Steven Spielberg cumple 80 años sin haber probado jamás el café: \"Tengo cafeína de forma natural\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-27/steven-spielberg-80-anos-sin-cafe-1qrt_4491243/"
+},
+{
+"d": "2026-12-27T09:55:03Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "MELDUNGEN KULTUR - Letzte Ausgabe des «Sonntagsblick» ist erschienen",
+"u": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027"
+},
+{
+"d": "2026-12-27T09:26:19Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La maldición del Gólem. Mono no aware",
+"u": "https://www.jotdown.es/2026/12/la-maldicion-del-golem-mono-no-aware/"
+},
+{
+"d": "2026-12-27T09:11:01Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "27 de diciembre de 1936: Mola se hace eco de lo que pasa en Madrid",
+"u": "https://www.zendalibros.com/27-de-diciembre-de-1936-mola-se-hace-eco-de-lo-que-pasa-en-madrid/"
+},
+{
+"d": "2026-12-27T07:30:29Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los creadores de 'Murdle' y 'Murdoku' explican por qué triunfan también en Navidad",
+"u": "https://www.abc.es/cultura/creadores-murdle-murdoku-explican-triunfan-navidad-20261226010009-nt.html"
+},
+{
+"d": "2026-12-27T07:00:50Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "De la A a la Z",
+"u": "https://seul.ar/de-la-a-a-la-z/"
+},
+{
+"d": "2026-12-27T07:00:38Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Los límites de la paciencia",
+"u": "https://seul.ar/los-limites-de-la-paciencia/"
+},
+{
+"d": "2026-12-27T07:00:11Z",
+"s": "Seúl",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Una victoria invisible",
+"u": "https://seul.ar/una-victoria-invisible/"
 },
 {
 "d": "2026-12-27T04:30:01Z",
@@ -123,17 +266,6 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html"
 },
 {
-"d": "2026-12-27T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Beim «Tatort» Wien quittieren Harald Krassnitzer und Adele Neuhauser den Dienst – damit geht eine Ära zu Ende",
-"u": "https://www.nzz.ch/feuilleton/fernsehen/tatort/beim-tatort-wien-quittieren-harald-krassnitzer-und-adele-neuhauser-den-dienst-damit-geht-eine-aera-zu-ende-ld.10096583"
-},
-{
 "d": "2026-12-27T04:25:00Z",
 "s": "The Objective",
 "l": "es",
@@ -143,17 +275,6 @@ window.CALCO = {
 ],
 "h": "La verdadera historia de las 12 uvas de Nochevieja",
 "u": "https://theobjective.com/cultura/2026-12-27/historia-canalla-verdadera-historia-doce-uvas-nochevieja/"
-},
-{
-"d": "2026-12-27T04:00:52Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La semana en Zenda, en 10 tuits",
-"u": "https://www.zendalibros.com/la-semana-en-zenda-en-10-tuits-diciembre-2026-4/"
 },
 {
 "d": "2026-12-27T01:00:00Z",
@@ -167,17 +288,6 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/cine/20261227/escalones-memorias-sylvester-stallone-dura-forja-destino/1003744505769_0.html"
 },
 {
-"d": "2026-12-27T00:36:10Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Ara Malikian: «La música tiene que emocionar, transformar y sanar»",
-"u": "https://www.abc.es/cultura/musica/ara-malikian-musica-emocionar-transformar-sanar-20261226013522-nt.html"
-},
-{
 "d": "2026-12-26T23:04:05Z",
 "s": "il manifesto",
 "l": "it",
@@ -187,17 +297,6 @@ window.CALCO = {
 ],
 "h": "Addio alla “libreta”, il sogno egualitario lanciato da Fidel",
 "u": "https://ilmanifesto.it/addio-alla-libreta-il-sogno-egualitario-lanciato-da-fidel"
-},
-{
-"d": "2026-12-26T21:16:38Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Was kommt 2027: Klar und hell die eigenen Probleme durchbuchstabieren",
-"u": "https://www.faz.net/aktuell/feuilleton/wie-kann-man-kleist-250-jahre-nach-seiner-geburt-verstehen-accg-201799664.html"
 },
 {
 "d": "2026-12-26T19:46:44Z",
@@ -233,15 +332,15 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/toros/2026/12/26/6b300322fc6c8381698b4584.html"
 },
 {
-"d": "2026-12-26T16:10:38Z",
-"s": "Jacobin",
-"l": "en",
+"d": "2026-12-26T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"eeuu",
+"europa",
 "ideas"
 ],
-"h": "Solidarity Isn’t the Same as Being an “Ally”",
-"u": "https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship"
+"h": "X, la biographie",
+"u": "https://aoc.media/fiction/2026/12/26/x-la-biographie/"
 },
 {
 "d": "2026-12-26T15:35:00Z",
@@ -256,17 +355,6 @@ window.CALCO = {
 },
 {
 "d": "2026-12-26T13:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Robert Laffont publiera un roman conçu avec de l’IA : entre littérature et intelligence artificielle, les digues sont-elles en train de céder ?",
-"u": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226"
-},
-{
-"d": "2026-12-26T13:00:00Z",
 "s": "404 Media",
 "l": "en",
 "t": [
@@ -275,17 +363,6 @@ window.CALCO = {
 ],
 "h": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
 "u": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/"
-},
-{
-"d": "2026-12-26T13:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "One company says Congress just gave it a green light for deep-sea mining",
-"u": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
 },
 {
 "d": "2026-12-26T11:30:54Z",
@@ -297,28 +374,6 @@ window.CALCO = {
 ],
 "h": "Lit Hub Weekly: December 21 – 25, 2026",
 "u": "https://lithub.com/lit-hub-weekly-december-21-25-2026/"
-},
-{
-"d": "2026-12-26T11:00:20Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
-"u": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia"
-},
-{
-"d": "2026-12-26T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "How Julianne Moore Plays a Bad Actress",
-"u": "https://www.newyorker.com/culture/the-new-yorker-interview/how-julianne-moore-plays-a-bad-actress"
 },
 {
 "d": "2026-12-26T09:45:54Z",
@@ -505,39 +560,6 @@ window.CALCO = {
 ],
 "h": "danah boyd : « La démocratie est en danger lorsque nous la tenons pour acquise »",
 "u": "https://aoc.media/entretien/2026/12/25/danah-boyd-la-democratie-est-en-danger-lorsque-nous-la-tenons-pour-acquise-2/"
-},
-{
-"d": "2026-12-25T15:30:46Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "vlogmas 2026",
-"u": "https://embedded.substack.com/p/vlogmas-2026"
-},
-{
-"d": "2026-12-25T11:00:28Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-"u": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-},
-{
-"d": "2026-12-25T10:00:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Tiny trackers are unlocking the lives of insects",
-"u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
 }
 ]
 };
