@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-27T23:50:11Z",
+"updated": "2026-12-28T06:23:40Z",
 "tops": [
 {
-"d": "2026-12-27T23:03:00Z",
+"d": "2026-12-28T05:52:43Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,28 +12,225 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-27T23:00:50Z",
-"s": "En attendant Nadeau",
-"l": "fr",
+"d": "2026-12-28T04:30:00Z",
+"s": "Babelia",
+"l": "es",
 "t": [
-"europa",
+"es",
 "letras"
 ],
-"h": "Désillusions éperdues",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/28/desillusions-eperdues/"
+"h": "‘Munda’, Juan Cárdenas se descodifica y recodifica en una fabulosa novela",
+"u": "https://elpais.com/babelia/2026-12-28/munda-juan-cardenas-se-descodifica-y-reorganiza-en-una-fabulosa-novela.html"
 }
 ],
 "links": [
 {
-"d": "2026-12-27T23:41:34Z",
+"d": "2026-12-28T06:10:01Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "KI-Chips: Trump will Gesetz für Exportkontrollen von Chips nicht unterzeichnen",
-"u": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-usa-china-donald-trump-nvidia-jensen-huang"
+"h": "Rettungsarbeiten: Hauseinsturz: Zwei angrenzende Häuser evakuiert",
+"u": "https://www.zeit.de/news/2026-12/28/hauseinsturz-zwei-angrenzende-haeuser-evakuiert"
+},
+{
+"d": "2026-12-28T06:06:56Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Nach Kaulitz-Show: ZDF denkt über Fortsetzung von „Wetten, dass..?“ nach",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/zdf-denkt-ueber-fortsetzung-von-wetten-dass-nach-accg-201808655.html"
+},
+{
+"d": "2026-12-28T06:03:40Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Por qué la biografía de Vargas Llosa es el libro más polémico del año",
+"u": "https://www.abc.es/cultura/biografia-vargas-llosa-libro-polemico-ano-20261228020632-nt.html"
+},
+{
+"d": "2026-12-28T06:00:41Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "El camino del Señor",
+"u": "https://www.jotdown.es/2026/12/el-camino-del-senor/"
+},
+{
+"d": "2026-12-28T06:00:09Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Jean-Yves Masson, poète et traducteur : « A travers Rilke, c’est toute une idée de la poésie qui a été rejetée »",
+"u": "https://www.lemonde.fr/livres/article/2026/12/28/jean-yves-masson-poete-et-traducteur-a-travers-rilke-c-est-toute-une-idee-de-la-poesie-qui-a-ete-rejetee_6826033_3260.html"
+},
+{
+"d": "2026-12-28T05:52:43Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-28T05:33:30Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Picasso recibe a Munch en Málaga",
+"u": "https://theobjective.com/cultura/arte/2026-12-28/picasso-recibe-munch-malaga/"
+},
+{
+"d": "2026-12-28T05:30:08Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html"
+},
+{
+"d": "2026-12-28T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Une lecture à chaud des résultats du rapport secret de la RAND Corporation sur la guerre en Iran",
+"u": "https://legrandcontinent.eu/fr/2026/12/28/une-lecture-a-chaud-des-resultats-du-rapport-secret-de-la-rand-corporation-sur-la-guerre-en-iran/"
+},
+{
+"d": "2026-12-28T05:27:56Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Una de vampiros",
+"u": "https://www.zendalibros.com/una-de-vampiros/"
+},
+{
+"d": "2026-12-28T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Un árbol de Navidad en el Vaticano",
+"u": "https://www.lavanguardia.com/cultura/20261228/11717757/arbol-navidad-vaticano.html"
+},
+{
+"d": "2026-12-28T05:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Gaza’s bleak midwinter",
+"u": "https://www.newstatesman.com/world/middle-east/2026/12/gazas-bleak-midwinter"
+},
+{
+"d": "2026-12-28T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Una Navidad menos religiosa y más sofisticada: “Cada vez se parece menos a nuestra infancia y más a las películas”",
+"u": "https://elpais.com/cultura/2026-12-28/una-navidad-menos-religiosa-y-mas-sofisticada-cada-vez-se-parece-menos-a-nuestra-infancia-y-mas-a-las-peliculas.html"
+},
+{
+"d": "2026-12-28T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "INTERVIEW - «Siegen macht dumm. Das war in der Weltgeschichte schon immer so» – Philipp Blom erklärt, wie es zu den Krisen der Gegenwart kommen konnte",
+"u": "https://www.nzz.ch/feuilleton/siegen-macht-dumm-das-war-in-der-weltgeschichte-schon-immer-so-philipp-blom-erklaert-im-grossen-gespraech-wie-es-zu-den-krisen-der-gegenwart-kommen-konnte-ld.10100524"
+},
+{
+"d": "2026-12-28T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Vicenza: Goethe Canova Kiefer",
+"u": "https://www.doppiozero.com/vicenza-goethe-canova-kiefer"
+},
+{
+"d": "2026-12-28T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Italia senza canone",
+"u": "https://www.doppiozero.com/italia-senza-canone"
+},
+{
+"d": "2026-12-28T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Claudia Durastanti confusione rosa",
+"u": "https://www.doppiozero.com/claudia-durastanti-confusione-rosa"
+},
+{
+"d": "2026-12-28T01:07:49Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Victoria Ocampo, Soledad Ortega. Veinte años de cartas entre dos mujeres insólitas",
+"u": "https://www.elespanol.com/el-cultural/opinion/primera_palabra_luis_maria_anson/20261228/victoria-ocampo-soledad-ortega-veinte-anos-cartas-mujeres-insolitas/1003744492642_13.html"
+},
+{
+"d": "2026-12-28T00:15:05Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Should we bring back the woolly mammoth?",
+"u": "https://unherd.com/2026/12/should-we-bring-back-the-woolly-mammoth/?edition=us"
 },
 {
 "d": "2026-12-27T23:38:02Z",
@@ -47,58 +244,15 @@ window.CALCO = {
 "u": "https://www.newyorker.com/culture/on-television/who-is-hbos-harry-potter-reboot-for"
 },
 {
-"d": "2026-12-27T23:11:39Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "28 de diciembre de 1936: Muere John Cornford",
-"u": "https://www.zendalibros.com/28-de-diciembre-de-1936-muere-john-cornford/"
-},
-{
-"d": "2026-12-27T23:03:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2026-12-27T22:49:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Las excavaciones arqueológicas hallan en Granada los restos de un posible palacio nazarí",
-"u": "https://theobjective.com/cultura/2026-12-27/excavaciones-arqueologicas-granada-palacio-nazari/"
-},
-{
-"d": "2026-12-27T22:20:49Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La Maestranza se llena de familias para celebrar su festejo más navideño",
-"u": "https://www.abc.es/cultura/toros/sevilla/maestranza-llena-familias-celebrar-festejo-navideno-20261227152842-nts.html"
-},
-{
-"d": "2026-12-27T22:00:07Z",
-"s": "Le Monde des livres",
+"d": "2026-12-27T23:00:50Z",
+"s": "En attendant Nadeau",
 "l": "fr",
 "t": [
 "europa",
 "letras"
 ],
-"h": "Une sélection de livres de poche : Nathalie Azoulai, Albert Camus, Laurent Joly, Sabri Louatah, Stephan Zweig…",
-"u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/27/une-selection-de-livres-de-poche-nathalie-azoulai-albert-camus-laurent-joly-sabri-louatah-stephan-zweig_6825909_5473203.html"
+"h": "Désillusions éperdues",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/28/desillusions-eperdues/"
 },
 {
 "d": "2026-12-27T21:35:00Z",
@@ -110,28 +264,6 @@ window.CALCO = {
 ],
 "h": "Prosecutors are now taking another look at one of Italy’s most notorious cold cases",
 "u": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/"
-},
-{
-"d": "2026-12-27T20:56:06Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Cameron: “DiCaprio no quería hacer Titanic porque pensaba que no era lo bastante difícil”",
-"u": "https://www.lavanguardia.com/cultura/20261227/11717799/cameron-dicaprio-queria-titanic-pensaba-dificil.html"
-},
-{
-"d": "2026-12-27T20:50:08Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Was kommt 2027: Hermann Hesse lieben oder hassen?",
-"u": "https://www.faz.net/aktuell/feuilleton/150-jahre-hermann-hesse-kitsch-oder-kult-accg-201777259.html"
 },
 {
 "d": "2026-12-27T20:35:22Z",
@@ -176,28 +308,6 @@ window.CALCO = {
 ],
 "h": "L’ultimo giorno del più famoso centro commerciale di Parigi",
 "u": "https://www.ilpost.it/2026/12/27/bhv-chiusura-parigi/"
-},
-{
-"d": "2026-12-27T18:04:54Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "De quoi Bukele libère-t-il Haïti ?",
-"u": "https://legrandcontinent.eu/fr/2026/12/27/de-quoi-bukele-libere-t-il-haiti/"
-},
-{
-"d": "2026-12-27T17:00:05Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Il n’y a aucune raison de réserver à la langue arabe un régime particulier de suspicion »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/27/il-n-y-a-aucune-raison-de-reserver-a-la-langue-arabe-un-regime-particulier-de-suspicion_6825895_3232.html"
 },
 {
 "d": "2026-12-27T17:00:00Z",
@@ -277,28 +387,6 @@ window.CALCO = {
 "u": "https://www.elconfidencial.com/cultura/cine/2026-12-27/steven-spielberg-80-anos-sin-cafe-1qrt_4491243/"
 },
 {
-"d": "2026-12-27T09:55:03Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "MELDUNGEN KULTUR - Letzte Ausgabe des «Sonntagsblick» ist erschienen",
-"u": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027"
-},
-{
-"d": "2026-12-27T09:26:19Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La maldición del Gólem. Mono no aware",
-"u": "https://www.jotdown.es/2026/12/la-maldicion-del-golem-mono-no-aware/"
-},
-{
 "d": "2026-12-27T09:20:01Z",
 "s": "Kaminker",
 "l": "es",
@@ -343,28 +431,6 @@ window.CALCO = {
 "u": "https://seul.ar/una-victoria-invisible/"
 },
 {
-"d": "2026-12-27T04:30:01Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
-"u": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html"
-},
-{
-"d": "2026-12-27T01:00:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "'Los escalones', las memorias de Sylvester Stallone: la dura forja del destino",
-"u": "https://www.elespanol.com/el-cultural/cine/20261227/escalones-memorias-sylvester-stallone-dura-forja-destino/1003744505769_0.html"
-},
-{
 "d": "2026-12-26T23:04:05Z",
 "s": "il manifesto",
 "l": "it",
@@ -385,17 +451,6 @@ window.CALCO = {
 ],
 "h": "How I Fought the YouTube Algorithm (and Won)",
 "u": "https://www.honest-broker.com/p/how-i-fought-the-youtube-algorithm"
-},
-{
-"d": "2026-12-26T18:24:27Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Nobody needed a new Harry Potter",
-"u": "https://www.newstatesman.com/culture/tv/2026/12/nobody-needed-a-new-harry-potter"
 },
 {
 "d": "2026-12-26T13:00:00Z",
@@ -439,105 +494,6 @@ window.CALCO = {
 ],
 "h": "For SS27, iets frans... explores the creative lives of the surf community",
 "u": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community"
-},
-{
-"d": "2026-12-26T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Adiós al ‘Trampantojo’ de Max",
-"u": "https://elpais.com/babelia/2026-12-26/adios-al-trampantojo-de-max.html"
-},
-{
-"d": "2026-12-26T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Elmer Mendoza, escritor: “Yo siempre evito que la realidad me condicione”",
-"u": "https://elpais.com/babelia/2026-12-26/elmer-mendoza-escritor-yo-siempre-evito-que-la-realidad-me-condicione.html"
-},
-{
-"d": "2026-12-26T04:30:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Huellas de una provincia universal",
-"u": "https://elpais.com/babelia/2026-12-26/huellas-de-una-provincia-universal.html"
-},
-{
-"d": "2026-12-26T04:30:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Cascadas melódicas que detienen el tiempo",
-"u": "https://elpais.com/babelia/2026-12-26/cascadas-melodicas-que-detienen-el-tiempo.html"
-},
-{
-"d": "2026-12-26T04:30:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Feminismo gótico eres tú",
-"u": "https://elpais.com/babelia/2026-12-26/feminismo-gotico-eres-tu.html"
-},
-{
-"d": "2026-12-26T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Christian Lehnert: l'altra Germania",
-"u": "https://www.doppiozero.com/christian-lehnert-laltra-germania"
-},
-{
-"d": "2026-12-26T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Dress code 32. 100% vera pelle",
-"u": "https://www.doppiozero.com/dress-code-32-100-vera-pelle"
-},
-{
-"d": "2026-12-26T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Alain Urrutia e il Morandi strappato",
-"u": "https://www.doppiozero.com/alain-urrutia-e-il-morandi-strappato"
-},
-{
-"d": "2026-12-26T00:04:10Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "The old war films that expose Britain’s soul",
-"u": "https://unherd.com/2026/12/fifties-war-films-expose-britains-soul/?edition=us"
 }
 ]
 };
