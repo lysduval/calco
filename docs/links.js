@@ -1,18 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-29T01:51:53Z",
+"updated": "2026-12-29T09:31:13Z",
 "tops": [
 {
-"d": "2026-12-29T01:49:58Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "My Uncle From Burkina Faso",
-"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
-},
-{
-"d": "2026-12-29T00:25:40Z",
+"d": "2026-12-29T09:08:48Z",
 "s": "Letras Libres",
 "l": "es",
 "t": [
@@ -20,13 +10,56 @@ window.CALCO = {
 "latam",
 "ideas"
 ],
-"h": "Cuba, país borrado",
-"u": "https://letraslibres.com/politica/cuba-pais-borrado/28/12/2026/"
+"h": "Clint Eastwood. Los héroes no mueren",
+"u": "https://letraslibres.com/cine-tv/clint-eastwood-los-heroes-no-mueren/29/12/2026/"
+},
+{
+"d": "2026-12-29T08:59:16Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "My Uncle From Burkina Faso",
+"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 }
 ],
 "links": [
 {
-"d": "2026-12-29T01:49:58Z",
+"d": "2026-12-29T09:27:08Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Chronik der US-Präsidentschaft: Die wichtigsten Entscheidungen Donald Trumps im Überblick",
+"u": "https://www.zeit.de/politik/ausland/donald-trump-entscheidungen-dekrete-chronik"
+},
+{
+"d": "2026-12-29T09:00:44Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "The Phantom Mind by Baland Jalal review – the science of nightmares",
+"u": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares"
+},
+{
+"d": "2026-12-29T09:00:07Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
+"u": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html"
+},
+{
+"d": "2026-12-29T08:59:16Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -34,6 +67,247 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-29T08:43:47Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "De Valencia a Nimes: la gran temporada de Santiago Domecq en Toroslam",
+"u": "https://www.abc.es/cultura/toros/sevilla/valencia-nimes-gran-temporada-santiago-domecq-toroslam-20261229094346-nts.html"
+},
+{
+"d": "2026-12-29T08:27:39Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Rekord für Wham-Song: „Last Christmas“ an Heiligabend acht Millionen Mal gestreamt",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/last-christmas-zu-heiligabend-acht-millionen-mal-gestreamt-accg-201811919.html"
+},
+{
+"d": "2026-12-29T08:10:33Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La otra intemperie, odisea de la nieve, la esperanza y la muerte según Juan Antonio Bayona",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/29/6b32353021efa03b728b457f.html"
+},
+{
+"d": "2026-12-29T08:01:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Did the celebrity beauty brand bubble finally burst in 2026?",
+"u": "https://www.dazeddigital.com/beauty/article/71573/1/did-the-celebrity-beauty-brand-bubble-finally-burst-in-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=did-the-celebrity-beauty-brand-bubble-finally-burst-in-2026"
+},
+{
+"d": "2026-12-29T08:00:40Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "MELDUNGEN KULTUR - ZDF erwägt weitere Ausgabe von «Wetten, dass..?»",
+"u": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027"
+},
+{
+"d": "2026-12-29T07:23:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Domingo Contreras, el español que rodó con Clint Eastwood en 'El bueno, el feo y el malo': \"Su muerte me ha dejado helado\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-29/domingo-contreras-eastwood-bueno-feo-malo-1qrt_4495083/"
+},
+{
+"d": "2026-12-29T07:00:02Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "‘Ted Lasso’: psicología del maestro ignorante (2)",
+"u": "https://www.jotdown.es/2026/12/ted-lasso-psicologia-maestro-ignorante-2/"
+},
+{
+"d": "2026-12-29T07:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Cuba and the year of American berserk",
+"u": "https://www.newstatesman.com/world/americas/north-america/us/2026/12/cuba-and-the-year-of-american-berserk"
+},
+{
+"d": "2026-12-29T06:00:56Z",
+"s": "A*Desk",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Latencia",
+"u": "https://a-desk.org/magazine/latencia/"
+},
+{
+"d": "2026-12-29T06:00:00Z",
+"s": "La Marea",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Cuba y la alegría",
+"u": "https://www.lamarea.com/2026/12/29/cuba-y-la-alegria/"
+},
+{
+"d": "2026-12-29T05:50:34Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Felices fiestas, Llucia…",
+"u": "https://www.lavanguardia.com/cultura/20261229/11718551/felices-fiestas-llucia.html"
+},
+{
+"d": "2026-12-29T05:46:12Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Trump is bungling Cold War II",
+"u": "https://unherd.com/2026/12/trump-is-bungling-cold-war-ii/?edition=us"
+},
+{
+"d": "2026-12-29T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Pourquoi la politique est-elle malade du passé ?",
+"u": "https://legrandcontinent.eu/fr/2026/12/29/pourquoi-la-politique-est-elle-malade-du-passe/"
+},
+{
+"d": "2026-12-29T05:00:38Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "The most active acquirers of European startups in 2026",
+"u": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/"
+},
+{
+"d": "2026-12-29T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘¿Se dice así?’, una novela sobre el lenguaje, la escritura y el erotismo como forma de comunión",
+"u": "https://elpais.com/babelia/2026-12-29/se-dice-asi-una-novela-sobre-el-lenguaje-la-escritura-y-el-erotismo-como-forma-de-comunion.html"
+},
+{
+"d": "2026-12-29T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘Atenas y Esparta’, dos modelos intemporales",
+"u": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html"
+},
+{
+"d": "2026-12-29T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
+"u": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html"
+},
+{
+"d": "2026-12-29T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El zoológico personal de Millie Bobby Brown: 32 perros, animales de granja como ovejas o vacas y su oveja Norman, criada con biberón y pañales",
+"u": "https://theobjective.com/gente/2026-12-29/el-zoologico-personal-de-millie-bobby-brown-32-perros-animales-de-granja-como-ovejas-o-vacas-y-su-oveja-norman-criada-con-biberon-y-panales/"
+},
+{
+"d": "2026-12-29T04:00:45Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Dos amigos laureados: Puebla y Lago",
+"u": "https://www.zendalibros.com/dos-amigos-laureados-puebla-y-lago/"
+},
+{
+"d": "2026-12-29T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Rilke un secolo dopo",
+"u": "https://www.doppiozero.com/rilke-un-secolo-dopo"
+},
+{
+"d": "2026-12-29T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Michel Pastoureau. Dipingere il colore",
+"u": "https://www.doppiozero.com/michel-pastoureau-dipingere-il-colore"
+},
+{
+"d": "2026-12-29T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Blade Runner 2099, una sfera di empatia",
+"u": "https://www.doppiozero.com/blade-runner-2099-una-sfera-di-empatia"
 },
 {
 "d": "2026-12-29T01:00:00Z",
@@ -47,37 +321,16 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/arte/20261229/claude-monet-cien-anos-muerte-inventor-jardin-puentes-nenufares-impresionistas/1003744496051_0.html"
 },
 {
-"d": "2026-12-29T00:40:32Z",
-"s": "ABC Cultura",
+"d": "2026-12-29T00:25:40Z",
+"s": "Letras Libres",
 "l": "es",
 "t": [
 "es",
-"letras"
-],
-"h": "Por qué la biografía de Vargas Llosa es el libro más polémico del año",
-"u": "https://www.abc.es/cultura/biografia-vargas-llosa-libro-polemico-ano-20261228020632-nt.html"
-},
-{
-"d": "2026-12-29T00:02:07Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
+"latam",
 "ideas"
 ],
-"h": "Why film bros hate tech bros",
-"u": "https://unherd.com/2026/12/why-film-bros-hate-tech-bros/?edition=us"
-},
-{
-"d": "2026-12-29T00:01:10Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Verena Hubertz: Bauministerin Hubertz doch nicht prinzipiell gegen Vergesellschaftung",
-"u": "https://www.zeit.de/politik/deutschland/2026-12/verena-hubertz-spd-vergesellschaftung-investitionsschutzgesetz-wohnungskonzerne"
+"h": "Cuba, país borrado",
+"u": "https://letraslibres.com/politica/cuba-pais-borrado/28/12/2026/"
 },
 {
 "d": "2026-12-28T23:39:51Z",
@@ -114,17 +367,6 @@ window.CALCO = {
 "u": "https://www.newyorker.com/news/the-lede/the-day-after-trumps-attack-in-cuba"
 },
 {
-"d": "2026-12-28T23:11:12Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "29 de diciembre de 1936: La estrella de Largo Caballero",
-"u": "https://www.zendalibros.com/29-de-diciembre-de-1936-la-estrella-de-largo-caballero/"
-},
-{
 "d": "2026-12-28T23:07:43Z",
 "s": "il manifesto",
 "l": "it",
@@ -145,28 +387,6 @@ window.CALCO = {
 ],
 "h": "Cher Comité invisible",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/29/cher-comite-invisible/"
-},
-{
-"d": "2026-12-28T22:21:53Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Un viejo prisma",
-"u": "https://www.lavanguardia.com/cultura/20261228/11718545/viejo-prisma.html"
-},
-{
-"d": "2026-12-28T22:16:25Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "NEuer Rekord: „Harry Potter“-Serie hat weltweit knapp 47 Millionen Zuschauer",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/neue-harry-potter-serie-hat-weltweit-46-8-mio-zuschauer-201811269.html"
 },
 {
 "d": "2026-12-28T22:07:03Z",
@@ -191,28 +411,6 @@ window.CALCO = {
 "u": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-litterature-du-monde-des-livres-amandine-agic-wolfgang-borchert-sena-jeter-naslund-marie-petitcuenot-arthur-rimbaud-dominique-sigaud_6826095_3260.html"
 },
 {
-"d": "2026-12-28T21:24:15Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Après les frappes sur Cuba, les États-Unis de Trump se retrouvent presque seuls au monde",
-"u": "https://legrandcontinent.eu/fr/2026/12/28/apres-les-frappes-sur-cuba-les-etats-unis-de-trump-se-retrouvent-presque-seuls-au-monde/"
-},
-{
-"d": "2026-12-28T21:16:07Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Explosions in Beirut, a Romanian ‘bear’ and snow in Seoul: photos of the day – Monday",
-"u": "https://www.theguardian.com/news/gallery/2026/dec/28/explosions-in-beirut-a-romanian-bear-and-snow-in-seoul-photos-of-the-day-tuesday"
-},
-{
 "d": "2026-12-28T21:06:04Z",
 "s": "Ars Technica",
 "l": "en",
@@ -224,28 +422,6 @@ window.CALCO = {
 "u": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
 },
 {
-"d": "2026-12-28T20:32:59Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Harry Potter y la piedra de la transfobia",
-"u": "https://www.elmundo.es/cultura/2026/12/28/6b32a598e4d4d8ab058b458d.html"
-},
-{
-"d": "2026-12-28T20:30:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Michelle Yeoh, actriz, 64 años: \"La vida es como un latido del corazón: sube y baja constantemente\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-28/michelle-yeoh-reflexion-vida-latido-corazon-1qrt_4494966/"
-},
-{
 "d": "2026-12-28T20:29:26Z",
 "s": "Jacobin",
 "l": "en",
@@ -255,17 +431,6 @@ window.CALCO = {
 ],
 "h": "Trump Needed a Win, so He Bombed Cuba",
 "u": "https://jacobin.com/2026/12/cuba-war-trump-rubio-democrats"
-},
-{
-"d": "2026-12-28T19:05:43Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Falta la voz de los cubanos",
-"u": "https://elpais.com/opinion/2026-12-28/falta-la-voz-de-los-cubanos.html"
 },
 {
 "d": "2026-12-28T18:56:00Z",
@@ -345,39 +510,6 @@ window.CALCO = {
 "u": "https://brooklyn.news12.com/2026/12/23/brooklyn-dj-who-lost-equipment-in-flatbush-building-collapse-gets-new-sound-system/5Cn05C2T7AxnpUVyu7qOh9"
 },
 {
-"d": "2026-12-28T15:31:07Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "J. K. Rowling carga contra los actores de las películas de ‘Harry Potter’",
-"u": "https://theobjective.com/cultura/cine/2026-12-28/j-k-rowling-carga-actores-harry-potter/"
-},
-{
-"d": "2026-12-28T15:30:06Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Il importe, en tant qu’investisseur, de se questionner sur le rôle, la finalité et l’impact de notre investissement au sein de la société »",
-"u": "https://www.lemonde.fr/idees/article/2026/12/28/il-importe-en-tant-qu-investisseur-de-se-questionner-sur-le-role-la-finalite-et-l-impact-de-notre-investissement-au-sein-de-la-societe_6826066_3232.html"
-},
-{
-"d": "2026-12-28T14:31:02Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "You might just have to be bored",
-"u": "https://embedded.substack.com/p/you-might-just-have-to-be-bored-878"
-},
-{
 "d": "2026-12-28T14:00:00Z",
 "s": "404 Media",
 "l": "en",
@@ -411,29 +543,6 @@ window.CALCO = {
 "u": "https://www.ilpost.it/2026/12/28/jumanji-open-world/"
 },
 {
-"d": "2026-12-28T12:54:54Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Cuba is Trump’s vanity war",
-"u": "https://www.newstatesman.com/world/americas/north-america/us/2026/12/cuba-is-trumps-vanity-war"
-},
-{
-"d": "2026-12-28T12:18:00Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Heimat",
-"u": "https://letraslibres.com/revista/heimat/28/12/2026/"
-},
-{
 "d": "2026-12-28T11:00:06Z",
 "s": "Rest of World",
 "l": "en",
@@ -455,16 +564,6 @@ window.CALCO = {
 },
 {
 "d": "2026-12-28T10:00:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "The best nightlife photo stories of 2026",
-"u": "https://www.dazeddigital.com/art-photography/article/71519/1/nightlife-best-photo-stories-2026-clubbing-new-york-london-barcelona?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-best-nightlife-photo-stories-of-2026"
-},
-{
-"d": "2026-12-28T10:00:00Z",
 "s": "MIT Technology Review",
 "l": "en",
 "t": [
@@ -473,28 +572,6 @@ window.CALCO = {
 ],
 "h": "This invisible light could make indoor air safer",
 "u": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
-},
-{
-"d": "2026-12-28T09:21:34Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La materia oscura es el alma",
-"u": "https://www.jotdown.es/2026/12/la-materia-oscura-es-el-alma/"
-},
-{
-"d": "2026-12-28T09:06:35Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Estados Unidos ataca Cuba",
-"u": "https://www.lamarea.com/2026/12/28/eeuu-ataca-cuba/"
 },
 {
 "d": "2026-12-28T08:39:00Z",
@@ -541,50 +618,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2026-12-28/munda-juan-cardenas-se-descodifica-y-reorganiza-en-una-fabulosa-novela.html"
 },
 {
-"d": "2026-12-28T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "INTERVIEW - «Siegen macht dumm. Das war in der Weltgeschichte schon immer so» – Philipp Blom erklärt, wie es zu den Krisen der Gegenwart kommen konnte",
-"u": "https://www.nzz.ch/feuilleton/siegen-macht-dumm-das-war-in-der-weltgeschichte-schon-immer-so-philipp-blom-erklaert-im-grossen-gespraech-wie-es-zu-den-krisen-der-gegenwart-kommen-konnte-ld.10100524"
-},
-{
-"d": "2026-12-28T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Vicenza: Goethe Canova Kiefer",
-"u": "https://www.doppiozero.com/vicenza-goethe-canova-kiefer"
-},
-{
-"d": "2026-12-28T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Italia senza canone",
-"u": "https://www.doppiozero.com/italia-senza-canone"
-},
-{
-"d": "2026-12-28T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Claudia Durastanti confusione rosa",
-"u": "https://www.doppiozero.com/claudia-durastanti-confusione-rosa"
-},
-{
 "d": "2026-12-27T23:00:50Z",
 "s": "En attendant Nadeau",
 "l": "fr",
@@ -594,50 +627,6 @@ window.CALCO = {
 ],
 "h": "Désillusions éperdues",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/28/desillusions-eperdues/"
-},
-{
-"d": "2026-12-27T09:20:01Z",
-"s": "Kaminker",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Castillos (de arena) en el aire. Ni rastro de Arrakis en Dune: Parte Tres",
-"u": "https://kaminker.es/castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres/?utm_source=rss&utm_medium=rss&utm_campaign=castillos-de-arena-en-el-aire-ni-rastro-de-arrakis-en-dune-parte-tres"
-},
-{
-"d": "2026-12-27T07:00:50Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "De la A a la Z",
-"u": "https://seul.ar/de-la-a-a-la-z/"
-},
-{
-"d": "2026-12-27T07:00:38Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Los límites de la paciencia",
-"u": "https://seul.ar/los-limites-de-la-paciencia/"
-},
-{
-"d": "2026-12-27T07:00:11Z",
-"s": "Seúl",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Una victoria invisible",
-"u": "https://seul.ar/una-victoria-invisible/"
 }
 ]
 };
