@@ -1,6 +1,303 @@
 window.CALCO = {
-"updated": "2026-12-29T17:58:31Z",
+"updated": "2026-12-29T23:34:33Z",
 "tops": [
+{
+"d": "2026-12-29T23:02:59Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "My Uncle From Burkina Faso",
+"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
+},
+{
+"d": "2026-12-29T21:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Le roman comme acte",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/29/le-roman-comme-acte/"
+}
+],
+"links": [
+{
+"d": "2026-12-29T23:24:45Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+"u": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+},
+{
+"d": "2026-12-29T23:15:21Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Sicherheitsbedenken: US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
+"u": "https://www.zeit.de/news/2026-12/30/us-behoerde-weitet-untersuchung-von-teslas-tuerschloessern-aus"
+},
+{
+"d": "2026-12-29T23:11:05Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "30 de diciembre de 1936: Unamuno agoniza",
+"u": "https://www.zendalibros.com/30-de-diciembre-de-1936-unamuno-agoniza/"
+},
+{
+"d": "2026-12-29T23:06:28Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Meloni, una premier nel labirinto degli specchi",
+"u": "https://ilmanifesto.it/una-premier-nel-labirinto-degli-specchi"
+},
+{
+"d": "2026-12-29T23:02:59Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-29T21:06:29Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Los diez grandes fiascos del cine en 2026",
+"u": "https://www.lavanguardia.com/cultura/20261229/11719070/diez-grandes-fiascos-cine-2026.html"
+},
+{
+"d": "2026-12-29T21:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Denis Villeneuve, director de cine, 59 años: \"Robert Pattinson es un actor muy juguetón y no trabaja desde el miedo\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-29/denis-villeneuve-robert-pattinson-jugueton-1qrt_4495337/"
+},
+{
+"d": "2026-12-29T20:59:48Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Ovide à perpétuité",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/29/ovide-a-perpetuite/"
+},
+{
+"d": "2026-12-29T20:58:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Le regard de Lucrèce",
+"u": "https://www.en-attendant-nadeau.fr/2026/12/29/le-regard-de-lucrece/"
+},
+{
+"d": "2026-12-29T20:52:50Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Institute for Studies on Latin American Art Names 2026 Grant Winners",
+"u": "https://www.artforum.com/news/institute-for-studies-on-latin-american-art-2026-winners-1234766923/"
+},
+{
+"d": "2026-12-29T20:41:40Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Politics overrules personal experience: partisanship and antidepressants",
+"u": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+},
+{
+"d": "2026-12-29T20:24:40Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "The Lawlessness of Trump’s Attack on Cuba",
+"u": "https://www.newyorker.com/news/global-notes/the-lawlessness-of-trumps-attack-on-cuba"
+},
+{
+"d": "2026-12-29T20:24:35Z",
+"s": "Simon Willison",
+"l": "en",
+"t": [
+"tech"
+],
+"h": "Datasette video advent calendar retrospective",
+"u": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+},
+{
+"d": "2026-12-29T20:18:28Z",
+"s": "Letras Libres",
+"l": "es",
+"t": [
+"es",
+"latam",
+"ideas"
+],
+"h": "La búsqueda o el querer",
+"u": "https://letraslibres.com/revista/la-busqueda-o-el-querer/29/12/2026/"
+},
+{
+"d": "2026-12-29T19:25:21Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "ASTRID GONZÁLEZ: EL OCÉANO COMO CEMENTERIO Y ESCENARIO DE LIBERACIÓN",
+"u": "https://artishockrevista.com/2026/12/29/astrid-gonzalez-mamm/"
+},
+{
+"d": "2026-12-29T19:21:34Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/joachim-meyerhoff-erzaehlt-in-josse-sein-leben-fuer-kinder-accg-201798746.html"
+},
+{
+"d": "2026-12-29T19:01:50Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "The New York Times Wants You to Be Scared of Socialism",
+"u": "https://jacobin.com/2026/12/nytimes-op-ed-socialism-capitalism-liberty"
+},
+{
+"d": "2026-12-29T18:54:21Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Morante y Pablo Aguado, con Jandilla en la corrida del Corpus de Sevilla",
+"u": "https://www.abc.es/cultura/toros/sevilla/morante-pablo-aguado-jandilla-corrida-corpus-sevilla-20261229195203-nts.html"
+},
+{
+"d": "2026-12-29T18:49:38Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "The lessons of Gaza are shaping Burnham’s Cuba policy",
+"u": "https://www.newstatesman.com/international-politics/2026/12/the-lessons-of-gaza-are-shaping-burnhams-cuba-policy"
+},
+{
+"d": "2026-12-29T18:37:14Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El Bono Cultural tiene «deficiencias y debilidades», según el Tribunal de Cuentas",
+"u": "https://theobjective.com/cultura/2026-12-29/tribunal-cuentas-bono-cultural-deficiencias/"
+},
+{
+"d": "2026-12-29T18:34:23Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La nouvelle figure montante de la génération MAGA",
+"u": "https://legrandcontinent.eu/fr/2026/12/29/la-nouvelle-figure-montante-de-la-generation-maga/"
+},
+{
+"d": "2026-12-29T18:29:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Spielfilm „Coward“ im Kino: Safer Space im Schützengraben",
+"u": "https://taz.de/Spielfilm-Coward-im-Kino/!6240455/"
+},
+{
+"d": "2026-12-29T18:00:03Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "« 9 temples vers le ciel » : en Thaïlande, un voyage familial presque ordinaire au cœur du sacré",
+"u": "https://www.lemonde.fr/culture/article/2026/12/29/9-temples-vers-le-ciel-en-thailande-un-voyage-familial-presque-ordinaire-au-c-ur-du-sacre_6826291_3246.html"
+},
+{
+"d": "2026-12-29T17:46:45Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Micha Bar-Am obituary",
+"u": "https://www.theguardian.com/artanddesign/2026/dec/29/micha-bar-am-obituary"
+},
+{
+"d": "2026-12-29T17:23:47Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "La polémica marca el Concierto de Año Nuevo por el boicot ucraniano al maestro ruso Sójiev",
+"u": "https://www.elmundo.es/cultura/2026/12/29/6b33ec8ce9cf4af23f8b45a8.html"
+},
 {
 "d": "2026-12-29T17:14:28Z",
 "s": "Engelsberg Ideas",
@@ -11,72 +308,6 @@ window.CALCO = {
 ],
 "h": "The Cuba strike will test Trump’s imperial presidency",
 "u": "https://engelsbergideas.com/notebook/the-cuba-strike-will-test-trumps-imperial-presidency/"
-},
-{
-"d": "2026-12-29T17:06:36Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "My Uncle From Burkina Faso",
-"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
-}
-],
-"links": [
-{
-"d": "2026-12-29T17:52:28Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "USA und Kuba: US-Vertreter Waltz warnt vor Kubanern als »Huthis der Karibik«",
-"u": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
-},
-{
-"d": "2026-12-29T17:38:26Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Cura e progettazione sociale secondo Hilary Cottam",
-"u": "https://ilmanifesto.it/cura-e-progettazione-sociale-secondo-hilary-cottam"
-},
-{
-"d": "2026-12-29T17:30:00Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
-"u": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html"
-},
-{
-"d": "2026-12-29T17:07:07Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "AI Is an Object Lesson in Capitalist Domination",
-"u": "https://jacobin.com/2026/12/capitalism-market-domination-workplace-ai"
-},
-{
-"d": "2026-12-29T17:06:36Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
 "d": "2026-12-29T17:00:00Z",
@@ -112,50 +343,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/29/faire-parler-une-machine-sur-la-grande-interruption-de-sibylle-grimbert-2/"
 },
 {
-"d": "2026-12-29T16:59:17Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Giant Mosaic Discovered at “First” Ancient Greek University",
-"u": "https://www.artforum.com/news/giant-mosaic-discovered-at-ancient-greek-university-1234766885/"
-},
-{
-"d": "2026-12-29T16:57:56Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Pablo Aguado toreará cinco tardes en la Maestranza de Sevilla en 2027",
-"u": "https://www.abc.es/cultura/toros/sevilla/pablo-aguado-toreara-cinco-tardes-maestranza-sevilla-20261229172715-nts.html"
-},
-{
-"d": "2026-12-29T16:54:27Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Peter Gabriels „o\\i“: Aus der neuen Welt",
-"u": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/aus-der-neuen-welt-peter-gabriels-album-oi-201809187.html"
-},
-{
-"d": "2026-12-29T16:30:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-"u": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
-},
-{
 "d": "2026-12-29T16:15:00Z",
 "s": "Le Figaro",
 "l": "fr",
@@ -189,48 +376,15 @@ window.CALCO = {
 "u": "https://www.404media.co/sure-looks-like-insider-trading/"
 },
 {
-"d": "2026-12-29T15:21:35Z",
+"d": "2026-12-29T14:17:13Z",
 "s": "Il Post",
 "l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "La nuova serie su Harry Potter sta andando benissimo",
-"u": "https://www.ilpost.it/2026/12/29/successo-serie-harry-potter/"
-},
-{
-"d": "2026-12-29T14:48:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Mode-Ausstellung dissidente Weiblichkeit: Sie führte Männern Männer vor",
-"u": "https://taz.de/Mode-Ausstellung-dissidente-Weiblichkeit/!6239562/"
-},
-{
-"d": "2026-12-29T14:47:34Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Une majorité d’Américains s’oppose aux frappes de Trump contre Cuba",
-"u": "https://legrandcontinent.eu/fr/2026/12/29/une-majorite-damericains-soppose-aux-frappes-de-trump-contre-cuba/"
-},
-{
-"d": "2026-12-29T14:06:44Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Love of Lesbian, un punto y aparte astromántico",
-"u": "https://www.lavanguardia.com/cultura/20261229/11718916/punto-aparte-astromantico-love-of-lesbian-apolo-antes-paron-indefinido.html"
+"h": "Il disco che mostrò cosa si poteva fare con un campionatore",
+"u": "https://www.ilpost.it/2026/12/29/dj-shadow-endtroducing-30-anni/"
 },
 {
 "d": "2026-12-29T14:05:55Z",
@@ -244,17 +398,6 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-chaco-el-nino/"
 },
 {
-"d": "2026-12-29T14:00:55Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
-"u": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists"
-},
-{
 "d": "2026-12-29T14:00:02Z",
 "s": "The Point",
 "l": "en",
@@ -264,17 +407,6 @@ window.CALCO = {
 ],
 "h": "The Top Ten of 2026",
 "u": "https://thepointmag.com/general/the-top-ten-of-2026/"
-},
-{
-"d": "2026-12-29T13:14:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Hallan en Jerusalén un sistema hidráulico de hace 2.800 años que cambia lo que sabíamos de su urbanismo",
-"u": "https://www.elconfidencial.com/cultura/2026-12-29/el-sofisticado-acueducto-de-la-realeza-biblica_4494817/"
 },
 {
 "d": "2026-12-29T13:07:42Z",
@@ -297,17 +429,6 @@ window.CALCO = {
 ],
 "h": "Las mejores películas de 2026",
 "u": "https://kaminker.es/las-mejores-peliculas-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=las-mejores-peliculas-de-2026"
-},
-{
-"d": "2026-12-29T13:00:18Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-"u": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
 },
 {
 "d": "2026-12-29T12:59:00Z",
@@ -364,17 +485,6 @@ window.CALCO = {
 "u": "https://www.anothermag.com/design-living/17669/brilliant-things-to-eat-and-drink-this-january-2027"
 },
 {
-"d": "2026-12-29T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Daily Cartoon: Tuesday, December 29th",
-"u": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-29th-christmas-tree-removal"
-},
-{
 "d": "2026-12-29T10:45:06Z",
 "s": "El País",
 "l": "es",
@@ -419,17 +529,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/cine-tv/clint-eastwood-los-heroes-no-mueren/29/12/2026/"
 },
 {
-"d": "2026-12-29T08:10:33Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "La otra intemperie, odisea de la nieve, la esperanza y la muerte según Juan Antonio Bayona",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/29/6b32353021efa03b728b457f.html"
-},
-{
 "d": "2026-12-29T08:00:40Z",
 "s": "NZZ",
 "l": "de",
@@ -450,17 +549,6 @@ window.CALCO = {
 ],
 "h": "‘Ted Lasso’: psicología del maestro ignorante (2)",
 "u": "https://www.jotdown.es/2026/12/ted-lasso-psicologia-maestro-ignorante-2/"
-},
-{
-"d": "2026-12-29T07:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Cuba and the year of American berserk",
-"u": "https://www.newstatesman.com/world/americas/north-america/us/2026/12/cuba-and-the-year-of-american-berserk"
 },
 {
 "d": "2026-12-29T06:00:56Z",
@@ -516,28 +604,6 @@ window.CALCO = {
 ],
 "h": "‘Atenas y Esparta’, dos modelos intemporales",
 "u": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html"
-},
-{
-"d": "2026-12-29T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El zoológico personal de Millie Bobby Brown: 32 perros, animales de granja como ovejas o vacas y su oveja Norman, criada con biberón y pañales",
-"u": "https://theobjective.com/gente/2026-12-29/el-zoologico-personal-de-millie-bobby-brown-32-perros-animales-de-granja-como-ovejas-o-vacas-y-su-oveja-norman-criada-con-biberon-y-panales/"
-},
-{
-"d": "2026-12-29T04:00:45Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Dos amigos laureados: Puebla y Lago",
-"u": "https://www.zendalibros.com/dos-amigos-laureados-puebla-y-lago/"
 },
 {
 "d": "2026-12-29T02:10:00Z",
@@ -596,29 +662,6 @@ window.CALCO = {
 "u": "https://artishockrevista.com/2026/12/28/el-arte-que-desemboco-al-sur-de-venezuela/"
 },
 {
-"d": "2026-12-28T23:28:01Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "El momento de Cuba",
-"u": "https://letraslibres.com/politica/el-momento-de-cuba/28/12/2026/"
-},
-{
-"d": "2026-12-28T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Cher Comité invisible",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/29/cher-comite-invisible/"
-},
-{
 "d": "2026-12-28T22:00:10Z",
 "s": "Le Monde des livres",
 "l": "fr",
@@ -628,17 +671,6 @@ window.CALCO = {
 ],
 "h": "Les brèves critiques « littérature » du « Monde des livres » : Amandine Agic, Wolfgang Borchert, Sena Jeter Naslund, Marie Petitcuénot, Arthur Rimbaud, Dominique Sigaud…",
 "u": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-litterature-du-monde-des-livres-amandine-agic-wolfgang-borchert-sena-jeter-naslund-marie-petitcuenot-arthur-rimbaud-dominique-sigaud_6826095_3260.html"
-},
-{
-"d": "2026-12-28T14:31:02Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "You might just have to be bored",
-"u": "https://embedded.substack.com/p/you-might-just-have-to-be-bored-878"
 },
 {
 "d": "2026-12-28T13:52:00Z",
@@ -693,17 +725,6 @@ window.CALCO = {
 ],
 "h": "‘Munda’, Juan Cárdenas se descodifica y recodifica en una fabulosa novela",
 "u": "https://elpais.com/babelia/2026-12-28/munda-juan-cardenas-se-descodifica-y-reorganiza-en-una-fabulosa-novela.html"
-},
-{
-"d": "2026-12-27T23:00:50Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Désillusions éperdues",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/28/desillusions-eperdues/"
 }
 ]
 };
