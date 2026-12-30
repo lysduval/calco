@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-30T15:05:47Z",
+"updated": "2026-12-30T21:20:37Z",
 "tops": [
 {
-"d": "2026-12-30T14:16:25Z",
+"d": "2026-12-30T20:53:37Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,61 +12,314 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-30T13:56:35Z",
-"s": "Engelsberg Ideas",
-"l": "en",
+"d": "2026-12-30T20:27:49Z",
+"s": "Letras Libres",
+"l": "es",
 "t": [
-"europa",
+"es",
+"latam",
 "ideas"
 ],
-"h": "Harry Potter and the ghosts of the British novel",
-"u": "https://engelsbergideas.com/notebook/harry-potter-and-the-ghosts-of-the-british-novel/"
+"h": "El fail de Netflix",
+"u": "https://letraslibres.com/revista/el-fail-de-netflix/30/12/2026/"
 }
 ],
 "links": [
 {
-"d": "2026-12-30T15:03:16Z",
+"d": "2026-12-30T21:08:14Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Durchsuchung: Sprengstoff-Chemikalien bei 14-Jährigem entdeckt",
-"u": "https://www.zeit.de/news/2026-12/30/sprengstoff-chemikalien-bei-14-jaehrigem-entdeckt"
+"h": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+"u": "https://www.zeit.de/news/2026-12/28/fuenf-dinge-die-man-ueber-kuba-wissen-sollte"
 },
 {
-"d": "2026-12-30T15:00:07Z",
-"s": "Le Monde",
-"l": "fr",
+"d": "2026-12-30T21:07:58Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+"u": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+},
+{
+"d": "2026-12-30T21:07:35Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "South Korea’s National Museum of Modern and Contemporary Art Breaks Attendance Record",
+"u": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/"
+},
+{
+"d": "2026-12-30T21:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Jack Black, actor, 57 años, pide el Oscar para Inde Navarrette por 'Obsession': \"Ella es el motor de esa película\"",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-30/jack-black-oscar-inde-navarrette-1qrt_4496068/"
+},
+{
+"d": "2026-12-30T20:58:34Z",
+"s": "The Guardian",
+"l": "en",
 "t": [
 "europa",
 "arte"
 ],
-"h": "« L’Appel de la forêt » : la compagnie La Volige redonne toute sa sauvagerie au récit de Jack London",
-"u": "https://www.lemonde.fr/culture/article/2026/12/30/l-appel-de-la-foret-la-compagnie-la-volige-redonne-toute-sa-sauvagerie-au-recit-de-jack-london_6826602_3246.html"
+"h": "Strength, grace and rage: the best photos from the Guardian US in 2026",
+"u": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
 },
 {
-"d": "2026-12-30T14:54:05Z",
+"d": "2026-12-30T20:58:32Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Morante y la silla donde se sentó la historia",
+"u": "https://www.abc.es/cultura/toros/sevilla/morante-silla-sento-historia-20261231181025-nts.html"
+},
+{
+"d": "2026-12-30T20:53:37Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-30T19:49:29Z",
 "s": "Jacobin",
 "l": "en",
 "t": [
 "eeuu",
 "ideas"
 ],
-"h": "Werwulf Is Bleak, Brutal, and Beautiful",
-"u": "https://jacobin.com/2026/12/werwulf-eggers-bleak-film-review"
+"h": "In 2026, Socialists’ Keeping the Faith Paid Off",
+"u": "https://jacobin.com/2026/12/2026-socialist-left-elections-trumpism"
 },
 {
-"d": "2026-12-30T14:43:00Z",
+"d": "2026-12-30T19:45:56Z",
+"s": "The Honest Broker",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "The 15 Most Popular Articles on ‘The Honest Broker’ in 2026",
+"u": "https://www.honest-broker.com/p/the-15-most-popular-articles-on-the"
+},
+{
+"d": "2026-12-30T19:40:41Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Weltliterarische Vermessungen des schrecklichen 20. Jahrhunderts – der grosse serbische Schriftsteller Bora Ćosić ist gestorben",
+"u": "https://www.nzz.ch/feuilleton/weltliterarische-vermessungen-des-schrecklichen-20-jahrhunderts-der-grosse-serbische-schriftsteller-bora-osi-ist-gestorben-ld.10006973"
+},
+{
+"d": "2026-12-30T19:35:20Z",
+"s": "Nexos",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "¿Cuba libre?",
+"u": "https://www.nexos.com.mx/cuba-libre/"
+},
+{
+"d": "2026-12-30T19:02:54Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "'La bola negra' supera a 'Lo imposible' y ya es la segunda película española más taquillera de la historia",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/30/6b353d2821efa023508b4582.html"
+},
+{
+"d": "2026-12-30T18:53:34Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘La bola negra’ supera a ‘Lo imposible’ y ya es la segunda película española más taquillera",
+"u": "https://theobjective.com/cultura/cine/2026-12-30/bola-negra-segunda-pelicula-taquillera/"
+},
+{
+"d": "2026-12-30T18:25:25Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Trump signs ban on prediction market gambling involving war and death",
+"u": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+},
+{
+"d": "2026-12-30T18:04:37Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "„Eurotrash“: Der passende Film zum Jahresende",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/christian-krachts-eurotrash-im-kino-201815797.html"
+},
+{
+"d": "2026-12-30T17:32:48Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "How far will Trump go in Cuba?",
+"u": "https://engelsbergideas.com/notebook/how-far-will-trump-go-in-cuba/"
+},
+{
+"d": "2026-12-30T17:30:08Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
+"u": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html"
+},
+{
+"d": "2026-12-30T17:00:07Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Junts denuncia la inexistencia de expediente administrativo para otorgar la residencia literaria Narrar Barcelona",
+"u": "https://www.lavanguardia.com/cultura/20261230/11719747/junts-denuncia-inexistencia-expediente-administrativo-otorgar-beca-narrar-barcelona.html"
+},
+{
+"d": "2026-12-30T17:00:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "En Ukraine, les cessez-le-feu de fin d’année favorisent la Russie",
+"u": "https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie/"
+},
+{
+"d": "2026-12-30T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La longue éclipse de la gauche italienne",
+"u": "https://aoc.media/analyse/2026/12/30/la-longue-eclipse-de-la-gauche-italienne-2/"
+},
+{
+"d": "2026-12-30T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "L’enjeu de la présidentielle",
+"u": "https://aoc.media/opinion/2026/12/30/lenjeu-de-la-presidentielle-2/"
+},
+{
+"d": "2026-12-30T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Notre histoire – sur Retour au goudron du collectif Infernus Iohannes",
+"u": "https://aoc.media/critique/2026/12/30/notre-histoire-sur-retour-au-goudron-du-collectif-infernus-iohannes-2/"
+},
+{
+"d": "2026-12-30T16:00:21Z",
+"s": "Le Monde des livres",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "« Survivre », l’histoire humaine au prisme de la génétique",
+"u": "https://www.lemonde.fr/sciences/article/2026/12/30/survivre-l-histoire-humaine-au-prisme-de-la-genetique_6826612_1650684.html"
+},
+{
+"d": "2026-12-30T15:38:36Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Joyce Carol Oates vs. Seth Rogen",
+"u": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/"
+},
+{
+"d": "2026-12-30T15:27:58Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Comment le cheval a été converti au christianisme, le sujet passionnant étudié par Jean-Louis Gouraud",
+"u": "https://www.lefigaro.fr/livres/comment-le-cheval-a-ete-converti-au-christianisme-le-sujet-passionnant-etudie-par-jean-louis-gouraud-20261229"
+},
+{
+"d": "2026-12-30T15:21:00Z",
 "s": "taz",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Buch über russische Desinformation: Propaganda für die ganze Familie",
-"u": "https://taz.de/Buch-ueber-russische-Desinformation/!6238991/"
+"h": "Gesellschaft global: Zusammenhalten heißt Zukunft gestalten",
+"u": "https://taz.de/Gesellschaft-global/!6235408/"
+},
+{
+"d": "2026-12-30T15:10:52Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Nua, l’antico sposalizio del mare",
+"u": "https://ilmanifesto.it/nua-lantico-sposalizio-del-mare"
 },
 {
 "d": "2026-12-30T14:31:57Z",
@@ -80,49 +333,6 @@ window.CALCO = {
 "u": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html"
 },
 {
-"d": "2026-12-30T14:28:47Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Google’s Gemini AI code breach is being investigated by the FBI",
-"u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-},
-{
-"d": "2026-12-30T14:19:30Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Nach AfD-Interviews: „heute-show“-Reporter Köster bekommt Morddrohungen",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/zdf-heute-show-reporter-fabian-koester-erhaelt-morddrohungen-accg-201816077.html"
-},
-{
-"d": "2026-12-30T14:18:50Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Crítica de teatro 'L'estiueig' (****): Un Goldoni para ahora mismo",
-"u": "https://www.abc.es/cultura/teatros/critica-teatro-lestiueig-goldoni-20261230151849-nt.html"
-},
-{
-"d": "2026-12-30T14:16:25Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
 "d": "2026-12-30T14:00:00Z",
 "s": "404 Media",
 "l": "en",
@@ -134,6 +344,17 @@ window.CALCO = {
 "u": "https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/"
 },
 {
+"d": "2026-12-30T13:56:35Z",
+"s": "Engelsberg Ideas",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Harry Potter and the ghosts of the British novel",
+"u": "https://engelsbergideas.com/notebook/harry-potter-and-the-ghosts-of-the-british-novel/"
+},
+{
 "d": "2026-12-30T13:06:48Z",
 "s": "El Cultural",
 "l": "es",
@@ -143,39 +364,6 @@ window.CALCO = {
 ],
 "h": "De la madriguera al archivo: Alicia como espejo del siglo XXI en CaixaForum Sevilla",
 "u": "https://www.elespanol.com/el-cultural/arte/20261230/madriguera-archivo-alicia-espejo-siglo-xxi-caixaforum-sevilla/1003744510100_0.html"
-},
-{
-"d": "2026-12-30T13:00:27Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-"u": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
-},
-{
-"d": "2026-12-30T12:09:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "De Carmen Machi a Lorca: 9 obras de teatro imperdibles para el primer semestre de 2027 en Madrid",
-"u": "https://www.elconfidencial.com/cultura/2026-12-30/carmen-machi-lorca-teatro_4487655/"
-},
-{
-"d": "2026-12-30T12:00:05Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/les-bandes-dessinees-et-mangas-preferes-des-lecteurs-du-monde-en-2026_6826586_4355770.html"
 },
 {
 "d": "2026-12-30T12:00:00Z",
@@ -198,17 +386,6 @@ window.CALCO = {
 ],
 "h": "Nos tapa el agua",
 "u": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/"
-},
-{
-"d": "2026-12-30T11:51:23Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Patti Smith in trenta foto",
-"u": "https://www.ilpost.it/2026/12/30/patti-smith-in-trenta-foto/"
 },
 {
 "d": "2026-12-30T11:48:47Z",
@@ -243,28 +420,6 @@ window.CALCO = {
 "u": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
 },
 {
-"d": "2026-12-30T10:52:22Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Puente sinfónico alrededor de Lluís Llach (★★★✩✩)",
-"u": "https://www.lavanguardia.com/cultura/20261230/11719370/puente-sinfonico-alrededor-lluis-llach.html"
-},
-{
-"d": "2026-12-30T10:44:21Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Comment le cheval a été converti au christianisme, le sujet passionnant étudié par Jean-Louis Gouraud",
-"u": "https://www.lefigaro.fr/livres/comment-le-cheval-a-ete-converti-au-christianisme-le-sujet-passionnant-etudie-par-jean-louis-gouraud-20261229"
-},
-{
 "d": "2026-12-30T10:26:00Z",
 "s": "Dazed",
 "l": "en",
@@ -273,6 +428,17 @@ window.CALCO = {
 ],
 "h": "Here are your most loved photo stories of 2026",
 "u": "https://www.dazeddigital.com/art-photography/article/71576/1/most-loved-photo-stories-2026-nude-selfies-photography-youth-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=here-are-your-most-loved-photo-stories-of-2026"
+},
+{
+"d": "2026-12-30T10:25:54Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Anche la musica pop ha una sua “classe media”",
+"u": "https://www.ilpost.it/2026/12/30/classe-media-pop/"
 },
 {
 "d": "2026-12-30T10:00:00Z",
@@ -296,28 +462,6 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
 },
 {
-"d": "2026-12-30T09:40:58Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Simon Magus, prophet of the transgressive temperament",
-"u": "https://engelsbergideas.com/notebook/simon-magus-prophet-of-the-transgressive-temperament/"
-},
-{
-"d": "2026-12-30T09:36:38Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "MELDUNGEN KULTUR - Neue «Harry Potter»-Serie bricht Zuschauerrekord von HBO",
-"u": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027"
-},
-{
 "d": "2026-12-30T09:16:56Z",
 "s": "La Marea",
 "l": "es",
@@ -327,39 +471,6 @@ window.CALCO = {
 ],
 "h": "Yassin, otra víctima de los artífices de la Kitchen",
 "u": "https://www.lamarea.com/2026/12/30/yassin-victima-kitchen/"
-},
-{
-"d": "2026-12-30T09:00:17Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Death’s a Bitch by Eloise Rodger review – a deal with Death drives a darkly fun debut",
-"u": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut"
-},
-{
-"d": "2026-12-30T08:02:05Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Mi fiesta de fin de año en mi casa de campo",
-"u": "https://www.elmundo.es/cultura/2026/12/30/6b33f2e7e4d4d882318b4575.html"
-},
-{
-"d": "2026-12-30T08:00:00Z",
-"s": "Embedded",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Was 2026 Gen Z’s First Good Year?",
-"u": "https://embedded.substack.com/p/was-2026-gen-zs-first-good-year-930e1a9e"
 },
 {
 "d": "2026-12-30T07:00:00Z",
@@ -374,17 +485,6 @@ window.CALCO = {
 "u": "https://letraslibres.com/economia/la-rebelion-europea-contra-los-centros-de-datos/30/12/2026/"
 },
 {
-"d": "2026-12-30T06:30:31Z",
-"s": "Esteban Schmidt",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "La victoria pertenece a los más obstinados",
-"u": "https://estebanschmidt.substack.com/p/la-victoria-pertenece-a-los-mas-obstinados"
-},
-{
 "d": "2026-12-30T06:00:00Z",
 "s": "New Statesman",
 "l": "en",
@@ -394,17 +494,6 @@ window.CALCO = {
 ],
 "h": "Films of the year 2026",
 "u": "https://www.newstatesman.com/culture/film/2026/12/films-of-the-year-2026"
-},
-{
-"d": "2026-12-30T05:30:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "2026 : rétrospective d’une année géopolitique",
-"u": "https://legrandcontinent.eu/fr/2026/12/30/2026-retrospective-dune-annee-geopolitique/"
 },
 {
 "d": "2026-12-30T04:30:01Z",
@@ -427,17 +516,6 @@ window.CALCO = {
 ],
 "h": "Maria Guasch: “Adoro escuchar conversaciones ajenas en los restaurantes”",
 "u": "https://elpais.com/babelia/2026-12-30/maria-guasch-adoro-escuchar-conversaciones-ajenas-en-los-restaurantes.html"
-},
-{
-"d": "2026-12-30T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Los mejores libros de 2026, según Ricardo Dudda",
-"u": "https://theobjective.com/cultura/2026-12-30/mejores-libros-2026-ricardo-dudda/"
 },
 {
 "d": "2026-12-30T04:00:57Z",
@@ -484,17 +562,6 @@ window.CALCO = {
 "u": "https://www.doppiozero.com/polanski-di-me-e-di-mio-padre"
 },
 {
-"d": "2026-12-30T01:30:53Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "MTV Rewind fan site archives over 120,000 music videos across 120 channels",
-"u": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/"
-},
-{
 "d": "2026-12-30T00:15:08Z",
 "s": "UnHerd",
 "l": "en",
@@ -504,17 +571,6 @@ window.CALCO = {
 ],
 "h": "The permanent Kwanzaa government",
 "u": "https://unherd.com/2026/12/the-permanent-kwanzaa-government/?edition=us"
-},
-{
-"d": "2026-12-29T23:06:28Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Meloni, una premier nel labirinto degli specchi",
-"u": "https://ilmanifesto.it/una-premier-nel-labirinto-degli-specchi"
 },
 {
 "d": "2026-12-29T21:00:00Z",
@@ -550,17 +606,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2026/12/29/le-regard-de-lucrece/"
 },
 {
-"d": "2026-12-29T20:52:50Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "Institute for Studies on Latin American Art Names 2026 Grant Winners",
-"u": "https://www.artforum.com/news/institute-for-studies-on-latin-american-art-2026-winners-1234766923/"
-},
-{
 "d": "2026-12-29T20:24:35Z",
 "s": "Simon Willison",
 "l": "en",
@@ -592,39 +637,6 @@ window.CALCO = {
 ],
 "h": "ASTRID GONZÁLEZ: EL OCÉANO COMO CEMENTERIO Y ESCENARIO DE LIBERACIÓN",
 "u": "https://artishockrevista.com/2026/12/29/astrid-gonzalez-mamm/"
-},
-{
-"d": "2026-12-29T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Au Brésil, que deviendront les rues qui ont fait gagner Lula ?",
-"u": "https://aoc.media/analyse/2026/12/29/au-bresil-que-deviendront-les-rues-qui-ont-fait-gagner-lula-2/"
-},
-{
-"d": "2026-12-29T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Toi aussi, découvre l’écologie avec Bruno Retailleau",
-"u": "https://aoc.media/opinion/2026/12/29/toi-aussi-decouvre-lecologie-avec-bruno-retailleau-2/"
-},
-{
-"d": "2026-12-29T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Faire parler une machine – sur La Grande Interruption de Sibylle Grimbert",
-"u": "https://aoc.media/critique/2026/12/29/faire-parler-une-machine-sur-la-grande-interruption-de-sibylle-grimbert-2/"
 },
 {
 "d": "2026-12-29T14:06:00Z",
@@ -660,6 +672,17 @@ window.CALCO = {
 "u": "https://thepointmag.com/general/the-top-ten-of-2026/"
 },
 {
+"d": "2026-12-29T13:03:18Z",
+"s": "Kaminker",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Las mejores películas de 2026",
+"u": "https://kaminker.es/las-mejores-peliculas-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=las-mejores-peliculas-de-2026"
+},
+{
 "d": "2026-12-29T12:59:00Z",
 "s": "The Baffler",
 "l": "en",
@@ -680,18 +703,6 @@ window.CALCO = {
 ],
 "h": "Reportage : Cuba, année zéro",
 "u": "https://lundi.am/Reportage-Cuba-annee-zero-7989"
-},
-{
-"d": "2026-12-29T09:08:48Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Clint Eastwood. Los héroes no mueren",
-"u": "https://letraslibres.com/cine-tv/clint-eastwood-los-heroes-no-mueren/29/12/2026/"
 },
 {
 "d": "2026-12-29T06:00:56Z",
