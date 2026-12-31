@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-31T02:39:34Z",
+"updated": "2026-12-31T10:50:04Z",
 "tops": [
 {
-"d": "2026-12-31T02:09:47Z",
+"d": "2026-12-31T10:30:56Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -10,6 +10,247 @@ window.CALCO = {
 ],
 "h": "My Uncle From Burkina Faso",
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
+},
+{
+"d": "2026-12-31T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Mike Mandel: un extraño en el encuadre",
+"u": "https://elpais.com/babelia/2026-12-31/mike-mandel-un-extrano-en-el-encuadre.html"
+}
+],
+"links": [
+{
+"d": "2026-12-31T10:34:15Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kuba: US-Botschaft legt amerikanischen Staatsbürgern Ausreise aus Kuba nahe",
+"u": "https://www.zeit.de/politik/ausland/2026-12/us-botschaft-kuba-sicherheitswarnung-us-buerger-ausreise-gxe"
+},
+{
+"d": "2026-12-31T10:30:56Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-31T10:27:12Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Hermann Lübbe 100: Flughöhe der Aufklärung",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/hermann-luebbe-zum-hundertsten-geburtstag-accg-201816162.html"
+},
+{
+"d": "2026-12-31T10:14:15Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Avni Doshi: “La mediana edad parece estable pero una pequeña brisa echa todo a perder”",
+"u": "https://www.lavanguardia.com/cultura/20261231/11720136/avni-doshi-la-primera-casa-mediana-edad-divorcio.html"
+},
+{
+"d": "2026-12-31T10:14:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere Peter Walker, actor y uno de los primeros rostros del mítico 'hombre Marlboro', a los 99 años",
+"u": "https://www.elconfidencial.com/cultura/cine/2026-12-31/peter-walker-actor-mitico-hombre-malboro-99-anos_4496806/"
+},
+{
+"d": "2026-12-31T10:09:41Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Inocentes, bárbaros y monos con pistolas",
+"u": "https://www.jotdown.es/2026/12/inocentes-barbaros-y-monos-con-pistolas/"
+},
+{
+"d": "2026-12-31T10:00:02Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "IA : les sociétés modernes jouent aux « somnambules », comme à l’aube de la première guerre mondiale",
+"u": "https://www.lemonde.fr/idees/article/2026/12/31/ia-les-societes-modernes-jouent-aux-somnambules-comme-a-l-aube-de-la-premiere-guerre-mondiale_6826967_3232.html"
+},
+{
+"d": "2026-12-31T10:00:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "How Hollywood mythologised the tech bro",
+"u": "https://www.dazeddigital.com/film-tv/article/71590/1/tech-bro-cinema-film-tv-technocrat-social-reckoning-nathan-fielder-artificial?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hollywood-mythologised-the-tech-bro"
+},
+{
+"d": "2026-12-31T10:00:00Z",
+"s": "MIT Technology Review",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "How Copenhagen charts a path forward for clean shipping",
+"u": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+},
+{
+"d": "2026-12-31T09:36:27Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "China permite el estreno de ‘Dune: Parte tres’ pese a las críticas",
+"u": "https://elpais.com/cultura/2026-12-31/china-permite-el-estreno-de-dune-parte-tres-pese-a-las-criticas.html"
+},
+{
+"d": "2026-12-31T09:00:47Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Books to look out for in 2027 – fiction",
+"u": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction"
+},
+{
+"d": "2026-12-31T09:00:00Z",
+"s": "AnOther",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "The Best Photos of 2026: Women-Led Projects",
+"u": "https://www.anothermag.com/art-photography/17705/the-best-photos-series-2026-women-led-projects-harley-weir-petra-collins"
+},
+{
+"d": "2026-12-31T08:59:49Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Los aspirantes al trono de Roca Rey en Toroslam tras su retirada",
+"u": "https://www.abc.es/cultura/toros/sevilla/aspirantes-trono-roca-rey-toroslam-tras-retirada-20261231095927-nts.html"
+},
+{
+"d": "2026-12-31T08:41:54Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Desvelan la causa de la muerte de Clint Eastwood, según su certificado de defunción",
+"u": "https://www.elmundo.es/cultura/cine/2026/12/31/6b36135bfdddffca538b4580.html"
+},
+{
+"d": "2026-12-31T05:30:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "IA : les prévisions manquées de 2026",
+"u": "https://legrandcontinent.eu/fr/2026/12/31/ia-les-previsions-manquees-de-2026/"
+},
+{
+"d": "2026-12-31T05:00:52Z",
+"s": "Sifted",
+"l": "en",
+"t": [
+"europa",
+"tech"
+],
+"h": "The funding records broken by European startups in 2026",
+"u": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/"
+},
+{
+"d": "2026-12-31T04:30:01Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Veronica Raimo, escritora: “Siempre he percibido cierta violencia en el hecho de tener que decir la verdad”",
+"u": "https://elpais.com/babelia/2026-12-31/veronica-raimo-escritora-siempre-he-percibido-cierta-violencia-en-el-hecho-de-tener-que-decir-la-verdad.html"
+},
+{
+"d": "2026-12-31T04:30:00Z",
+"s": "NZZ",
+"l": "de",
+"t": [
+"europa",
+"ideas"
+],
+"h": "«Wie eine Verhöhnung der Opfer»: Kurz vor dem Wiener Neujahrskonzert sorgt der russische Dirigent für diplomatischen Streit",
+"u": "https://www.nzz.ch/feuilleton/ein-russe-dirigiert-das-wiener-neujahrskonzert-das-war-schon-lange-bekannt-zum-streit-kommt-es-erst-jetzt-ld.10104486"
+},
+{
+"d": "2026-12-31T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Alauda Ruiz de Azúa, la directora que conquistó el cine español con un tema incómodo",
+"u": "https://theobjective.com/cultura/2026-12-31/alauda-ruiz-azua-directora-cine-espanol/"
+},
+{
+"d": "2026-12-31T04:06:59Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Es para su comodidad, imbécil",
+"u": "https://www.zendalibros.com/perez-reverte-es-para-su-comodidad-imbecil/"
+},
+{
+"d": "2026-12-31T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il cane del Papa",
+"u": "https://www.doppiozero.com/il-cane-del-papa"
 },
 {
 "d": "2026-12-31T02:05:00Z",
@@ -21,29 +262,6 @@ window.CALCO = {
 ],
 "h": "Fjord: interrogare il disagio",
 "u": "https://www.doppiozero.com/fjord-interrogare-il-disagio"
-}
-],
-"links": [
-{
-"d": "2026-12-31T02:30:07Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Brandkatastrophe in einer Bar: Ein Jahr nach Crans-Montana: Wie Rheinland-Pfalz Opfern half",
-"u": "https://www.zeit.de/news/2026-12/31/ein-jahr-nach-crans-montana-wie-rheinland-pfalz-opfern-half"
-},
-{
-"d": "2026-12-31T02:09:47Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
 "d": "2026-12-31T02:00:56Z",
@@ -55,17 +273,6 @@ window.CALCO = {
 ],
 "h": "TV shows of the year",
 "u": "https://www.newstatesman.com/culture/tv/2026/12/tv-shows-of-the-year"
-},
-{
-"d": "2026-12-31T02:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Quentin Tarantino, director de cine, 63 años, sobre su cinta de animación favorita: \"Es una película casi perfecta\"",
-"u": "https://www.elconfidencial.com/cultura/cine/2026-12-31/quentin-tarantino-pelicula-animacion-favorita-1qrt_4495543/"
 },
 {
 "d": "2026-12-31T02:00:00Z",
@@ -101,50 +308,6 @@ window.CALCO = {
 "u": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/?edition=us"
 },
 {
-"d": "2026-12-30T23:48:58Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El Concierto de Año Nuevo homenajea a la «empresa Strauss» y aguanta la polémica rusa",
-"u": "https://www.abc.es/cultura/concierto-ano-nuevo-homenajea-empresa-strauss-aguanta-20261230004735-nt.html"
-},
-{
-"d": "2026-12-30T23:30:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Cinco domingos en diez días sin pegar ni sello",
-"u": "https://www.lavanguardia.com/cultura/20261231/11718398/navidades-cinco-domingos-diez-dias.html"
-},
-{
-"d": "2026-12-30T23:12:55Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Philomena Lee, militante pour les droits des victimes d’adoptions forcées en Irlande, est morte",
-"u": "https://www.lemonde.fr/international/article/2026/12/31/philomena-lee-militante-pour-les-droits-des-victimes-d-adoptions-forcees-en-irlande-est-morte-a-l-age-de-93-ans_6826647_3210.html"
-},
-{
-"d": "2026-12-30T23:11:31Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "31 de diciembre de 1936: Las doce uvas de Pestaña",
-"u": "https://www.zendalibros.com/31-de-diciembre-de-1936-las-doce-uvas-de-pestana/"
-},
-{
 "d": "2026-12-30T23:08:54Z",
 "s": "il manifesto",
 "l": "it",
@@ -178,18 +341,7 @@ window.CALCO = {
 "u": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
 },
 {
-"d": "2026-12-30T22:47:06Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Quiero una primera cita sin saberlo todo de antemano",
-"u": "https://www.elmundo.es/cultura/2026/12/30/6b351bb1fc6c8376508b459b.html"
-},
-{
-"d": "2026-12-30T22:42:55Z",
+"d": "2026-12-30T22:42:52Z",
 "s": "Le Monde des livres",
 "l": "fr",
 "t": [
@@ -198,17 +350,6 @@ window.CALCO = {
 ],
 "h": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
 "u": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
-},
-{
-"d": "2026-12-30T22:41:47Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Im Alter von 90 Jahren: Schauspielerin Gudrun Ritter ist gestorben",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/schauspielerin-gudrun-ritter-mit-90-jahren-gestorben-201816939.html"
 },
 {
 "d": "2026-12-30T21:24:33Z",
@@ -244,17 +385,6 @@ window.CALCO = {
 "u": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/"
 },
 {
-"d": "2026-12-30T20:58:34Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Strength, grace and rage: the best photos from the Guardian US in 2026",
-"u": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
-},
-{
 "d": "2026-12-30T19:49:29Z",
 "s": "Jacobin",
 "l": "en",
@@ -277,17 +407,6 @@ window.CALCO = {
 "u": "https://www.honest-broker.com/p/the-15-most-popular-articles-on-the"
 },
 {
-"d": "2026-12-30T19:40:41Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Weltliterarische Vermessungen des schrecklichen 20. Jahrhunderts – der grosse serbische Schriftsteller Bora Ćosić ist gestorben",
-"u": "https://www.nzz.ch/feuilleton/weltliterarische-vermessungen-des-schrecklichen-20-jahrhunderts-der-grosse-serbische-schriftsteller-bora-osi-ist-gestorben-ld.10006973"
-},
-{
 "d": "2026-12-30T19:35:20Z",
 "s": "Nexos",
 "l": "es",
@@ -299,17 +418,6 @@ window.CALCO = {
 "u": "https://www.nexos.com.mx/cuba-libre/"
 },
 {
-"d": "2026-12-30T18:53:34Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘La bola negra’ supera a ‘Lo imposible’ y ya es la segunda película española más taquillera",
-"u": "https://theobjective.com/cultura/cine/2026-12-30/bola-negra-segunda-pelicula-taquillera/"
-},
-{
 "d": "2026-12-30T17:32:48Z",
 "s": "Engelsberg Ideas",
 "l": "en",
@@ -319,17 +427,6 @@ window.CALCO = {
 ],
 "h": "How far will Trump go in Cuba?",
 "u": "https://engelsbergideas.com/notebook/how-far-will-trump-go-in-cuba/"
-},
-{
-"d": "2026-12-30T17:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "En Ukraine, les cessez-le-feu de fin d’année favorisent la Russie",
-"u": "https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie/"
 },
 {
 "d": "2026-12-30T17:00:00Z",
@@ -365,6 +462,17 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/30/notre-histoire-sur-retour-au-goudron-du-collectif-infernus-iohannes-2/"
 },
 {
+"d": "2026-12-30T16:15:47Z",
+"s": "Il Post",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il finale alternativo di “8½”",
+"u": "https://www.ilpost.it/2026/12/30/finale-alternativo-otto-e-mezzo/"
+},
+{
 "d": "2026-12-30T15:38:36Z",
 "s": "Clone",
 "l": "en",
@@ -396,17 +504,6 @@ window.CALCO = {
 ],
 "h": "Gesellschaft global: Zusammenhalten heißt Zukunft gestalten",
 "u": "https://taz.de/Gesellschaft-global/!6235408/"
-},
-{
-"d": "2026-12-30T14:31:57Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "‘La bola negra’ supera a ‘Lo imposible’ como segunda película española más taquillera de la historia",
-"u": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html"
 },
 {
 "d": "2026-12-30T14:00:00Z",
@@ -442,17 +539,6 @@ window.CALCO = {
 "u": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/"
 },
 {
-"d": "2026-12-30T11:48:47Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Tradiciones rancias (I): el Concierto de Año Nuevo de Viena",
-"u": "https://www.jotdown.es/2026/12/tradiciones-rancias-i-el-concierto-de-ano-nuevo-de-viena/"
-},
-{
 "d": "2026-12-30T11:36:15Z",
 "s": "Engelsberg Ideas",
 "l": "en",
@@ -472,48 +558,6 @@ window.CALCO = {
 ],
 "h": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
 "u": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-30T10:26:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "Here are your most loved photo stories of 2026",
-"u": "https://www.dazeddigital.com/art-photography/article/71576/1/most-loved-photo-stories-2026-nude-selfies-photography-youth-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=here-are-your-most-loved-photo-stories-of-2026"
-},
-{
-"d": "2026-12-30T10:25:54Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Anche la musica pop ha una sua “classe media”",
-"u": "https://www.ilpost.it/2026/12/30/classe-media-pop/"
-},
-{
-"d": "2026-12-30T10:00:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "In Coward, Lukas Dhont Offers a Queer Reimagining of the War Film",
-"u": "https://www.anothermag.com/design-living/17699/coward-lukas-dhont-queer-war-film-interview"
-},
-{
-"d": "2026-12-30T10:00:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Job titles of the future: Neural implant trainer",
-"u": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
 },
 {
 "d": "2026-12-30T09:16:56Z",
@@ -559,17 +603,6 @@ window.CALCO = {
 ],
 "h": "Maria Guasch: “Adoro escuchar conversaciones ajenas en los restaurantes”",
 "u": "https://elpais.com/babelia/2026-12-30/maria-guasch-adoro-escuchar-conversaciones-ajenas-en-los-restaurantes.html"
-},
-{
-"d": "2026-12-30T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Nel labirinto del capitalismo",
-"u": "https://www.doppiozero.com/nel-labirinto-del-capitalismo"
 },
 {
 "d": "2026-12-29T21:00:00Z",
@@ -679,62 +712,6 @@ window.CALCO = {
 ],
 "h": "Reportage : Cuba, année zéro",
 "u": "https://lundi.am/Reportage-Cuba-annee-zero-7989"
-},
-{
-"d": "2026-12-29T09:08:48Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "Clint Eastwood. Los héroes no mueren",
-"u": "https://letraslibres.com/cine-tv/clint-eastwood-los-heroes-no-mueren/29/12/2026/"
-},
-{
-"d": "2026-12-29T06:00:56Z",
-"s": "A*Desk",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Latencia",
-"u": "https://a-desk.org/magazine/latencia/"
-},
-{
-"d": "2026-12-29T05:00:38Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "The most active acquirers of European startups in 2026",
-"u": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/"
-},
-{
-"d": "2026-12-29T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘¿Se dice así?’, una novela sobre el lenguaje, la escritura y el erotismo como forma de comunión",
-"u": "https://elpais.com/babelia/2026-12-29/se-dice-asi-una-novela-sobre-el-lenguaje-la-escritura-y-el-erotismo-como-forma-de-comunion.html"
-},
-{
-"d": "2026-12-29T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "‘Atenas y Esparta’, dos modelos intemporales",
-"u": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html"
 }
 ]
 };
