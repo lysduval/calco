@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2027-01-01T00:31:24Z",
+"updated": "2027-01-01T08:15:21Z",
 "tops": [
 {
-"d": "2027-01-01T00:14:45Z",
+"d": "2027-01-01T07:20:23Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,28 +12,257 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-31T23:00:38Z",
-"s": "En attendant Nadeau",
-"l": "fr",
+"d": "2027-01-01T04:30:00Z",
+"s": "Babelia",
+"l": "es",
 "t": [
-"europa",
+"es",
 "letras"
 ],
-"h": "Un mouvement musical pour apprendre à lutter",
-"u": "https://www.en-attendant-nadeau.fr/2027/01/01/les-riot-grrrls-le-mouvement-musical-pour-apprendre-a-lutter/"
+"h": "Weimar, a escena",
+"u": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html"
 }
 ],
 "links": [
 {
-"d": "2027-01-01T00:23:55Z",
+"d": "2027-01-01T08:04:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Zum Gedenken an Townes Van Zandt: Hart und süß wie ein Bonbon",
+"u": "https://taz.de/Zum-Gedenken-an-Townes-Van-Zandt/!6238634/"
+},
+{
+"d": "2027-01-01T08:00:53Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Silvesternacht: Berliner Feuerwehr: Früherer Supermarkt in Brand",
-"u": "https://www.zeit.de/news/2027-01/01/berliner-feuerwehr-frueherer-supermarkt-in-brand"
+"h": "Brände: Balkonbrand im 17. Stock - 100 Bewohner betroffen",
+"u": "https://www.zeit.de/news/2027-01/01/balkonbrand-im-17-stock-100-bewohner-betroffen"
+},
+{
+"d": "2027-01-01T08:00:10Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Clever-Hans-Effekt: Das Pferd, das scheinbar rechnen konnte",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ki-und-der-clever-hans-effekt-das-pferd-das-rechnen-konnte-accg-201259420.html"
+},
+{
+"d": "2027-01-01T08:00:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "11 novels that everyone will be reading in 2027",
+"u": "https://www.dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=11-novels-that-everyone-will-be-reading-in-2027"
+},
+{
+"d": "2027-01-01T07:41:42Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Las aceitunas",
+"u": "https://www.zendalibros.com/las-aceitunas/"
+},
+{
+"d": "2027-01-01T07:29:51Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Otro hermano por Navidad",
+"u": "https://www.elmundo.es/cultura/literatura/2027/01/01/6b354271e9cf4ab2208b4578.html"
+},
+{
+"d": "2027-01-01T07:20:23Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2027-01-01T07:06:03Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Concierto de Año Nuevo de Viena 2027: horario y dónde ver gratis en televisión y online hoy",
+"u": "https://www.abc.es/cultura/musica/concierto-ano-nuevo-viena-2027-horario-ver-20270101051500-nt.html"
+},
+{
+"d": "2027-01-01T07:01:05Z",
+"s": "Nexos",
+"l": "es",
+"t": [
+"latam",
+"ideas"
+],
+"h": "Camdelafu",
+"u": "https://www.nexos.com.mx/camdelafu/"
+},
+{
+"d": "2027-01-01T07:00:50Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "La monja que Diderot tuvo que matar",
+"u": "https://www.jotdown.es/2027/01/diderot-monja/"
+},
+{
+"d": "2027-01-01T07:00:12Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
+"u": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html"
+},
+{
+"d": "2027-01-01T07:00:12Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+"u": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection"
+},
+{
+"d": "2027-01-01T05:00:00Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Queridos Reyes Magos",
+"u": "https://www.lavanguardia.com/cultura/20270101/11720241/queridos-reyes-magos.html"
+},
+{
+"d": "2027-01-01T05:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Zack Polanski’s performance anxiety",
+"u": "https://www.newstatesman.com/politics/greens/2027/01/zack-polanskis-performance-issues"
+},
+{
+"d": "2027-01-01T05:00:00Z",
+"s": "Artforum",
+"l": "en",
+"t": [
+"eeuu",
+"arte"
+],
+"h": "Internet Cinema’s Infinite Scroll",
+"u": "https://www.artforum.com/features/dana-dawud-internet-cinema-1234767134/"
+},
+{
+"d": "2027-01-01T04:30:01Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El centenario de la Generación del 27: más de 600 actividades para “saldar una deuda histórica”",
+"u": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html"
+},
+{
+"d": "2027-01-01T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Gran floración de libros europeístas",
+"u": "https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html"
+},
+{
+"d": "2027-01-01T04:25:00Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "De Mario Casas a Carmen Machi: las cuatro películas españolas que Netflix estrenó en 2026 y que merecen un hueco en Año Nuevo",
+"u": "https://theobjective.com/cultura/cine/2027-01-01/de-mario-casas-a-carmen-machi-las-4-peliculas-espanolas-que-netflix-estreno-en-2026-y-que-merecen-un-hueco-en-ano-nuevo/"
+},
+{
+"d": "2027-01-01T04:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Cien adolescentes al borde de un ataque de nervios (y un resfriado) en el Mundial de piano que cumple un siglo",
+"u": "https://www.elconfidencial.com/cultura/2027-01-01/concurso-piano-chopin-varsovia-1hms_4490626/"
+},
+{
+"d": "2027-01-01T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Global Antiquity. L’anno del Buddo e dello zero",
+"u": "https://www.doppiozero.com/global-antiquity-lanno-del-buddo-e-dello-zero"
+},
+{
+"d": "2027-01-01T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Sperare o di-sperare?",
+"u": "https://www.doppiozero.com/sperare-o-di-sperare"
+},
+{
+"d": "2027-01-01T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Il libro perduto di Antonin Artaud",
+"u": "https://www.doppiozero.com/il-libro-perduto-di-antonin-artaud"
 },
 {
 "d": "2027-01-01T00:15:12Z",
@@ -47,27 +276,6 @@ window.CALCO = {
 "u": "https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us"
 },
 {
-"d": "2027-01-01T00:14:45Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2026-12-31T23:47:15Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "'Rosalía, universo creador', anatomía de la artista más grande de la historia de España",
-"u": "https://www.abc.es/cultura/musica/rosalia-universo-creador-anatomia-artista-grande-historia-20261120004715-nt.html"
-},
-{
 "d": "2026-12-31T23:33:36Z",
 "s": "Simon Willison",
 "l": "en",
@@ -78,15 +286,15 @@ window.CALCO = {
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
 },
 {
-"d": "2026-12-31T23:11:40Z",
-"s": "Zenda",
-"l": "es",
+"d": "2026-12-31T23:00:38Z",
+"s": "En attendant Nadeau",
+"l": "fr",
 "t": [
-"es",
+"europa",
 "letras"
 ],
-"h": "Series 2026: 20 recomendaciones",
-"u": "https://www.zendalibros.com/series-2026-20-recomendaciones/"
+"h": "Un mouvement musical pour apprendre à lutter",
+"u": "https://www.en-attendant-nadeau.fr/2027/01/01/les-riot-grrrls-le-mouvement-musical-pour-apprendre-a-lutter/"
 },
 {
 "d": "2026-12-31T23:00:30Z",
@@ -144,28 +352,6 @@ window.CALCO = {
 "u": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/"
 },
 {
-"d": "2026-12-31T18:31:18Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Streamer und Sender: Diese Serien starten im Januar",
-"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html"
-},
-{
-"d": "2026-12-31T18:14:45Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere a los 83 años Manuel Cano ‘El Pireo’, referente del toreo cordobés de los años sesenta",
-"u": "https://elpais.com/cultura/2026-12-31/muere-a-los-83-anos-manuel-cano-el-pireo-referente-del-toreo-cordobes-de-los-anos-sesenta.html"
-},
-{
 "d": "2026-12-31T17:20:39Z",
 "s": "Le Grand Continent",
 "l": "fr",
@@ -175,50 +361,6 @@ window.CALCO = {
 ],
 "h": "L’ère de la singularité logicielle est arrivée",
 "u": "https://legrandcontinent.eu/fr/2026/12/31/lere-de-la-singularite-logicielle-est-arrivee/"
-},
-{
-"d": "2026-12-31T17:04:32Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "Deltha cierra su primer trimestre con grandes expectativas y la convicción de que otro internet es posible.",
-"u": "https://www.jotdown.es/2026/12/deltha-cierra-su-primer-trimestre-con-grandes-expectativas-y-la-conviccion-de-que-otro-internet-es-posible/"
-},
-{
-"d": "2026-12-31T17:00:10Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-"u": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html"
-},
-{
-"d": "2026-12-31T17:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Jaime Lorente, actor de 'La casa de papel': \"A nivel laboral me siento una persona exitosa, a nivel personal me siento un fracasado\"",
-"u": "https://www.elconfidencial.com/cultura/2026-12-31/jaime-lorente-crisis-personal-fama-1hms_4493004/"
-},
-{
-"d": "2026-12-31T16:15:00Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-"u": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable"
 },
 {
 "d": "2026-12-31T16:00:58Z",
@@ -254,15 +396,15 @@ window.CALCO = {
 "u": "https://artishockrevista.com/2026/12/31/carolina-caycedo-la-mirada-del-lugar/"
 },
 {
-"d": "2026-12-31T13:47:20Z",
-"s": "La Vanguardia",
-"l": "es",
+"d": "2026-12-31T15:20:09Z",
+"s": "Il Post",
+"l": "it",
 "t": [
-"es",
+"europa",
 "arte"
 ],
-"h": "Ignacio Sánchez Mejías, el torero mecenas y clave de la Generación del 27",
-"u": "https://www.lavanguardia.com/cultura/20261231/11720300/ignacio-sanchez-mejias-toreo-mecenas-clave-generacion-27.html"
+"h": "Cosa c’entra Capodanno con San Silvestro?",
+"u": "https://www.ilpost.it/2026/12/31/san-silvestro-capodanno/"
 },
 {
 "d": "2026-12-31T13:12:35Z",
@@ -364,27 +506,6 @@ window.CALCO = {
 "u": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-31st-cabin-contagion"
 },
 {
-"d": "2026-12-31T10:49:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Trump trifft Brecht: Der aufhaltsame Aufstieg",
-"u": "https://taz.de/Trump-trifft-Brecht/!6241922/"
-},
-{
-"d": "2026-12-31T10:00:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "How Hollywood mythologised the tech bro",
-"u": "https://www.dazeddigital.com/film-tv/article/71590/1/tech-bro-cinema-film-tv-technocrat-social-reckoning-nathan-fielder-artificial?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hollywood-mythologised-the-tech-bro"
-},
-{
 "d": "2026-12-31T10:00:00Z",
 "s": "MIT Technology Review",
 "l": "en",
@@ -394,17 +515,6 @@ window.CALCO = {
 ],
 "h": "How Copenhagen charts a path forward for clean shipping",
 "u": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
-},
-{
-"d": "2026-12-31T08:41:54Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Desvelan la causa de la muerte de Clint Eastwood, según su certificado de defunción",
-"u": "https://www.elmundo.es/cultura/cine/2026/12/31/6b36135bfdddffca538b4580.html"
 },
 {
 "d": "2026-12-31T05:00:52Z",
@@ -451,61 +561,6 @@ window.CALCO = {
 "u": "https://www.nzz.ch/feuilleton/ein-russe-dirigiert-das-wiener-neujahrskonzert-das-war-schon-lange-bekannt-zum-streit-kommt-es-erst-jetzt-ld.10104486"
 },
 {
-"d": "2026-12-31T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Alauda Ruiz de Azúa, la directora que conquistó el cine español con un tema incómodo",
-"u": "https://theobjective.com/cultura/2026-12-31/alauda-ruiz-azua-directora-cine-espanol/"
-},
-{
-"d": "2026-12-31T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il cane del Papa",
-"u": "https://www.doppiozero.com/il-cane-del-papa"
-},
-{
-"d": "2026-12-31T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Fjord: interrogare il disagio",
-"u": "https://www.doppiozero.com/fjord-interrogare-il-disagio"
-},
-{
-"d": "2026-12-31T02:00:56Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "TV shows of the year",
-"u": "https://www.newstatesman.com/culture/tv/2026/12/tv-shows-of-the-year"
-},
-{
-"d": "2026-12-31T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il Gatto Selvatico 10. La mia Sardegna",
-"u": "https://www.doppiozero.com/il-gatto-selvatico-10-la-mia-sardegna"
-},
-{
 "d": "2026-12-31T00:00:00Z",
 "s": "Equator",
 "l": "en",
@@ -549,17 +604,6 @@ window.CALCO = {
 "u": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
 },
 {
-"d": "2026-12-30T21:07:35Z",
-"s": "Artforum",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "South Korea’s National Museum of Modern and Contemporary Art Breaks Attendance Record",
-"u": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/"
-},
-{
 "d": "2026-12-30T19:45:56Z",
 "s": "The Honest Broker",
 "l": "en",
@@ -569,17 +613,6 @@ window.CALCO = {
 ],
 "h": "The 15 Most Popular Articles on ‘The Honest Broker’ in 2026",
 "u": "https://www.honest-broker.com/p/the-15-most-popular-articles-on-the"
-},
-{
-"d": "2026-12-30T19:35:20Z",
-"s": "Nexos",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "¿Cuba libre?",
-"u": "https://www.nexos.com.mx/cuba-libre/"
 },
 {
 "d": "2026-12-30T17:00:00Z",
@@ -615,17 +648,6 @@ window.CALCO = {
 "u": "https://aoc.media/critique/2026/12/30/notre-histoire-sur-retour-au-goudron-du-collectif-infernus-iohannes-2/"
 },
 {
-"d": "2026-12-30T16:15:47Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il finale alternativo di “8½”",
-"u": "https://www.ilpost.it/2026/12/30/finale-alternativo-otto-e-mezzo/"
-},
-{
 "d": "2026-12-30T15:27:58Z",
 "s": "Le Figaro",
 "l": "fr",
@@ -656,40 +678,6 @@ window.CALCO = {
 ],
 "h": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
 "u": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-},
-{
-"d": "2026-12-30T07:00:00Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "La rebelión europea contra los centros de datos",
-"u": "https://letraslibres.com/economia/la-rebelion-europea-contra-los-centros-de-datos/30/12/2026/"
-},
-{
-"d": "2026-12-30T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La entrevista es del entrevistado",
-"u": "https://elpais.com/babelia/2026-12-30/la-entrevista-es-del-entrevistado.html"
-},
-{
-"d": "2026-12-30T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Maria Guasch: “Adoro escuchar conversaciones ajenas en los restaurantes”",
-"u": "https://elpais.com/babelia/2026-12-30/maria-guasch-adoro-escuchar-conversaciones-ajenas-en-los-restaurantes.html"
 }
 ]
 };
