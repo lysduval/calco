@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2027-01-01T16:43:59Z",
+"updated": "2027-01-01T22:44:25Z",
 "tops": [
 {
-"d": "2027-01-01T16:09:06Z",
+"d": "2027-01-01T22:21:42Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,64 +12,42 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2027-01-01T09:05:00Z",
+"d": "2027-01-01T17:00:00Z",
 "s": "AOC",
 "l": "fr",
 "t": [
 "europa",
 "ideas"
 ],
-"h": "Annexer Cuba : la longue histoire d’une convoitise états-unienne",
-"u": "https://aoc.media/analyse/2027/01/01/annexer-cuba-la-longue-histoire-dune-convoitise-etats-unienne-2/"
+"h": "Stan Douglas : « La photographie permet de travailler avec des concepts »",
+"u": "https://aoc.media/entretien/2027/01/01/stan-douglas-la-photographie-permet-de-travailler-avec-des-concepts-2/"
 }
 ],
 "links": [
 {
-"d": "2027-01-01T16:34:47Z",
+"d": "2027-01-01T22:36:56Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Vierschanzentournee: Gregor Deschwanden aus der Schweiz gewinnt Neujahrsspringen",
-"u": "https://www.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger"
+"h": "Witterung: Schneefall führt zu Unfällen - Hochwassergefahr an Flüssen",
+"u": "https://www.zeit.de/news/2027-01/01/schneefall-fuehrt-zu-unfaellen-hochwassergefahr-an-fluessen"
 },
 {
-"d": "2027-01-01T16:31:14Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Les échecs du double quinquennat d’Emmanuel Macron",
-"u": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html"
-},
-{
-"d": "2027-01-01T16:21:15Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Meet the NSA's top secret hidden figures: the Queens of Code",
-"u": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
-},
-{
-"d": "2027-01-01T16:20:34Z",
-"s": "La Vanguardia",
+"d": "2027-01-01T22:33:10Z",
+"s": "Zenda",
 "l": "es",
 "t": [
 "es",
-"arte"
+"letras"
 ],
-"h": "'Verborrea' (★★★✩✩), historias de Cuelgamuros",
-"u": "https://www.lavanguardia.com/cultura/20270101/11720574/verborrea-cuelgamuros-javier-camara-pablo-remon-israel-elejalde-critica-teatro-nueva-comedia-madrilena.html"
+"h": "Por qué escribir un libro y un libro sobre jardines hoy en día",
+"u": "https://www.zendalibros.com/por-que-escribir-un-libro-y-un-libro-sobre-jardines-hoy-en-dia/"
 },
 {
-"d": "2027-01-01T16:09:06Z",
+"d": "2027-01-01T22:21:42Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -79,7 +57,139 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
-"d": "2027-01-01T16:06:09Z",
+"d": "2027-01-01T21:36:24Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "‘Ses matances’ en el Texas",
+"u": "https://www.lavanguardia.com/cultura/20270101/11720762/ses-matances-texas.html"
+},
+{
+"d": "2027-01-01T21:33:36Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Suspendida la venta de entradas del Centro Dramático Nacional por un ciberataque",
+"u": "https://theobjective.com/cultura/2027-01-01/suspende-venta-de-entradas-teatro-ciberseguridad/"
+},
+{
+"d": "2027-01-01T21:08:31Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Plaud says a hacker may have accessed your private recordings and conversations",
+"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+},
+{
+"d": "2027-01-01T20:35:02Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"arte"
+],
+"h": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+"u": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html"
+},
+{
+"d": "2027-01-01T20:29:32Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Ha llegado el 'despoiler'",
+"u": "https://www.elmundo.es/cultura/2027/01/01/6b378df1e4d4d82f178b4579.html"
+},
+{
+"d": "2027-01-01T19:58:29Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Luciana Arrighi obituary",
+"u": "https://www.theguardian.com/film/2027/jan/01/luciana-arrighi-obituary"
+},
+{
+"d": "2027-01-01T19:28:38Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Stendhal-Syndrom: Im Museum gewesen, in Tränen ausgebrochen",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/kunstbetrachter-werden-ohnmaechtig-bernd-stiegler-ueber-das-stendhal-syndrom-accg-201698036.html"
+},
+{
+"d": "2027-01-01T19:01:50Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Exotic quantum vortexes can be modeled with soap bubbles",
+"u": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+},
+{
+"d": "2027-01-01T18:33:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Sechs Rückblicke aufs Theaterjahr 2026: Alle lieben Else",
+"u": "https://taz.de/Sechs-Rueckblicke-aufs-Theaterjahr-2026/!6235849/"
+},
+{
+"d": "2027-01-01T18:03:54Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "‘Sus señorías (III)’",
+"u": "https://elpais.com/opinion/2027-01-01/sus-senorias-iii.html"
+},
+{
+"d": "2027-01-01T18:00:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Luis Zahera, actor (60 años): \"Siempre tenemos la paranoia de que vamos a acabar debajo de un puente\"",
+"u": "https://www.elconfidencial.com/cultura/2027-01-01/luis-zahera-paranoia-puente-goya_4493075/"
+},
+{
+"d": "2027-01-01T18:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Box truck explodes on East Village street, injuring 7 as nearby buildings are checked for stability",
+"u": "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/"
+},
+{
+"d": "2027-01-01T17:00:27Z",
 "s": "ABC Cultura",
 "l": "es",
 "t": [
@@ -88,28 +198,6 @@ window.CALCO = {
 ],
 "h": "Tugán Sokhiev triunfa en el Concierto de Año Nuevo de Viena entre el vals y el silencio",
 "u": "https://www.abc.es/cultura/tugan-sokhiev-triunfa-concierto-ano-nuevo-viena-20270101170106-nt.html"
-},
-{
-"d": "2027-01-01T16:00:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Earth’s rotation is becoming more unstable…me too",
-"u": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/"
-},
-{
-"d": "2027-01-01T15:43:39Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Russlands Armee: „Niemand glaubt an den Heldentod fürs Vaterland, alle wissen, dass Menschen für Geld sterben“",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/wladislaw-inosemzew-zu-russlands-soldaten-niemand-glaubt-an-den-heldentod-accg-201763154.html"
 },
 {
 "d": "2027-01-01T15:08:11Z",
@@ -134,28 +222,6 @@ window.CALCO = {
 "u": "https://legrandcontinent.eu/fr/2027/01/01/en-2027-plus-dun-electeur-europeen-sur-deux-est-appele-aux-urnes/"
 },
 {
-"d": "2027-01-01T14:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-"u": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
-},
-{
-"d": "2027-01-01T13:42:27Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "El ruso Tugán Sójiev amplía el Concierto de Año Nuevo pese al boicot de Ucrania y las repúblicas bálticas",
-"u": "https://www.elmundo.es/cultura/musica/2027/01/01/6b37ab84e85ecef3388b459a.html"
-},
-{
 "d": "2027-01-01T13:16:37Z",
 "s": "Jacobin",
 "l": "en",
@@ -167,17 +233,6 @@ window.CALCO = {
 "u": "https://jacobin.com/2027/01/anti-racism-garvey-randolph-democratic-socialism"
 },
 {
-"d": "2027-01-01T13:12:20Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
-"u": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html"
-},
-{
 "d": "2027-01-01T13:00:00Z",
 "s": "404 Media",
 "l": "en",
@@ -187,17 +242,6 @@ window.CALCO = {
 ],
 "h": "Our favorite moments of 2026",
 "u": "https://www.404media.co/our-favorite-moments-of-2026/"
-},
-{
-"d": "2027-01-01T12:04:54Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Coffin prayers and snow cricket: photos of the day – Friday",
-"u": "https://www.theguardian.com/news/gallery/2027/jan/01/coffin-prayers-and-snow-cricket-photos-of-the-day-friday"
 },
 {
 "d": "2027-01-01T12:00:00Z",
@@ -253,15 +297,15 @@ window.CALCO = {
 "u": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
 },
 {
-"d": "2027-01-01T09:39:00Z",
-"s": "El Confidencial",
-"l": "es",
+"d": "2027-01-01T09:05:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"es",
-"arte"
+"europa",
+"ideas"
 ],
-"h": "Quién es Tugán Sójiev, el director ruso premiado por Putin que debuta en el Año Nuevo de Viena pese al boicot ucraniano",
-"u": "https://www.elconfidencial.com/cultura/2027-01-01/tugan-sojiev-concierto-viena-ucrania_4496993/"
+"h": "Annexer Cuba : la longue histoire d’une convoitise états-unienne",
+"u": "https://aoc.media/analyse/2027/01/01/annexer-cuba-la-longue-histoire-dune-convoitise-etats-unienne-2/"
 },
 {
 "d": "2027-01-01T09:05:00Z",
@@ -273,39 +317,6 @@ window.CALCO = {
 ],
 "h": "Zidane, démons et merveilles",
 "u": "https://aoc.media/opinion/2027/01/01/zidane-demons-et-merveilles-2/"
-},
-{
-"d": "2027-01-01T09:05:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Incroyable road trip – sur Septentrionale de Karim Kattan",
-"u": "https://aoc.media/critique/2027/01/01/incroyable-road-trip-sur-septentrionale-de-karim-kattan-2/"
-},
-{
-"d": "2027-01-01T08:04:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Zum Gedenken an Townes Van Zandt: Hart und süß wie ein Bonbon",
-"u": "https://taz.de/Zum-Gedenken-an-Townes-Van-Zandt/!6238634/"
-},
-{
-"d": "2027-01-01T07:41:42Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Las aceitunas",
-"u": "https://www.zendalibros.com/las-aceitunas/"
 },
 {
 "d": "2027-01-01T07:01:05Z",
@@ -372,17 +383,6 @@ window.CALCO = {
 ],
 "h": "Gran floración de libros europeístas",
 "u": "https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html"
-},
-{
-"d": "2027-01-01T04:25:00Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "De Mario Casas a Carmen Machi: las cuatro películas españolas que Netflix estrenó en 2026 y que merecen un hueco en Año Nuevo",
-"u": "https://theobjective.com/cultura/cine/2027-01-01/de-mario-casas-a-carmen-machi-las-4-peliculas-espanolas-que-netflix-estreno-en-2026-y-que-merecen-un-hueco-en-ano-nuevo/"
 },
 {
 "d": "2027-01-01T02:10:00Z",
@@ -470,17 +470,6 @@ window.CALCO = {
 ],
 "h": "A New Year Letter",
 "u": "https://www.commonreader.co.uk/p/a-new-year-letter"
-},
-{
-"d": "2026-12-31T16:00:58Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "El año en Otra Parte",
-"u": "https://www.revistaotraparte.com/especial/el-ano-en-otra-parte-10/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-en-otra-parte-10"
 },
 {
 "d": "2026-12-31T15:34:43Z",
@@ -635,28 +624,6 @@ window.CALCO = {
 ],
 "h": "Les images fixes de Janet Malcolm",
 "u": "https://www.en-attendant-nadeau.fr/2026/12/31/les-images-fixes-de-janet-malcolm/"
-},
-{
-"d": "2026-12-30T22:42:52Z",
-"s": "Le Monde des livres",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
-"u": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
-},
-{
-"d": "2026-12-30T19:45:56Z",
-"s": "The Honest Broker",
-"l": "en",
-"t": [
-"eeuu",
-"arte"
-],
-"h": "The 15 Most Popular Articles on ‘The Honest Broker’ in 2026",
-"u": "https://www.honest-broker.com/p/the-15-most-popular-articles-on-the"
 }
 ]
 };
