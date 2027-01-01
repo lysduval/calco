@@ -34,9 +34,9 @@
  {
   "n": "Kaminker",
   "u": "https://kaminker.es/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 16,
   "recientes": 0
  },
  {
@@ -50,9 +50,9 @@
  {
   "n": "Caimán Cuadernos de Cine",
   "u": "https://www.caimanediciones.es/feed/",
-  "ok": false,
-  "error": "URLError: <urlopen error timed out>",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 2,
   "recientes": 0
  },
  {
@@ -85,7 +85,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 6
+  "recientes": 5
  },
  {
   "n": "The Objective",
@@ -101,7 +101,7 @@
   "ok": true,
   "error": null,
   "entradas": 25,
-  "recientes": 25
+  "recientes": 21
  },
  {
   "n": "El Mundo",
@@ -109,7 +109,7 @@
   "ok": true,
   "error": null,
   "entradas": 57,
-  "recientes": 15
+  "recientes": 12
  },
  {
   "n": "El Cultural",
@@ -125,7 +125,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "Público",
@@ -141,7 +141,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 21
+  "recientes": 24
  },
  {
   "n": "El Confidencial",
@@ -173,7 +173,7 @@
   "ok": true,
   "error": null,
   "entradas": 16,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "Revista Crisis",
@@ -234,9 +234,9 @@
  {
   "n": "Esteban Schmidt",
   "u": "https://estebanschmidt.substack.com/feed",
-  "ok": true,
-  "error": null,
-  "entradas": 20,
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -245,7 +245,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 7
+  "recientes": 8
  },
  {
   "n": "AOC",
@@ -253,7 +253,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 3
+  "recientes": 6
  },
  {
   "n": "En attendant Nadeau",
@@ -285,7 +285,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 3
+  "recientes": 1
  },
  {
   "n": "Le Monde",
@@ -301,7 +301,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 18
+  "recientes": 13
  },
  {
   "n": "Le Figaro",
@@ -325,7 +325,7 @@
   "ok": true,
   "error": null,
   "entradas": 47,
-  "recientes": 22
+  "recientes": 25
  },
  {
   "n": "NZZ",
@@ -333,7 +333,7 @@
   "ok": true,
   "error": null,
   "entradas": 59,
-  "recientes": 10
+  "recientes": 8
  },
  {
   "n": "Die Zeit",
@@ -349,7 +349,7 @@
   "ok": true,
   "error": null,
   "entradas": 49,
-  "recientes": 9
+  "recientes": 3
  },
  {
   "n": "Il Post",
@@ -357,7 +357,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 8
+  "recientes": 3
  },
  {
   "n": "Doppiozero",
@@ -381,7 +381,7 @@
   "ok": true,
   "error": null,
   "entradas": 50,
-  "recientes": 48
+  "recientes": 47
  },
  {
   "n": "London Review of Books",
@@ -404,7 +404,7 @@
   "u": "https://www.theguardian.com/books/rss",
   "ok": true,
   "error": null,
-  "entradas": 27,
+  "entradas": 26,
   "recientes": 7
  },
  {
@@ -413,7 +413,7 @@
   "ok": true,
   "error": null,
   "entradas": 23,
-  "recientes": 6
+  "recientes": 5
  },
  {
   "n": "New Statesman",
@@ -453,7 +453,7 @@
   "ok": true,
   "error": null,
   "entradas": 100,
-  "recientes": 7
+  "recientes": 4
  },
  {
   "n": "UnHerd",
@@ -525,7 +525,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 11
+  "recientes": 10
  },
  {
   "n": "032c",
@@ -546,9 +546,9 @@
  {
   "n": "n+1",
   "u": "https://www.nplusonemag.com/feed/",
-  "ok": false,
-  "error": "sin entradas",
-  "entradas": 0,
+  "ok": true,
+  "error": null,
+  "entradas": 200,
   "recientes": 0
  },
  {
@@ -621,7 +621,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 9
+  "recientes": 10
  },
  {
   "n": "Hyperallergic",
@@ -637,7 +637,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 9
+  "recientes": 8
  },
  {
   "n": "Literary Hub",
@@ -698,17 +698,17 @@
  {
   "n": "Counter Craft",
   "u": "https://countercraft.substack.com/feed",
-  "ok": true,
-  "error": null,
-  "entradas": 20,
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "entradas": 0,
   "recientes": 0
  },
  {
   "n": "Embedded",
   "u": "https://embedded.substack.com/feed",
-  "ok": true,
-  "error": null,
-  "entradas": 20,
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "entradas": 0,
   "recientes": 0
  },
  {
@@ -725,7 +725,7 @@
   "ok": true,
   "error": null,
   "entradas": 20,
-  "recientes": 5
+  "recientes": 7
  },
  {
   "n": "404 Media",
@@ -733,7 +733,7 @@
   "ok": true,
   "error": null,
   "entradas": 15,
-  "recientes": 2
+  "recientes": 1
  },
  {
   "n": "Rest of World",
@@ -741,7 +741,7 @@
   "ok": true,
   "error": null,
   "entradas": 12,
-  "recientes": 1
+  "recientes": 0
  },
  {
   "n": "MIT Technology Review",
@@ -749,7 +749,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 4
+  "recientes": 2
  },
  {
   "n": "Simon Willison",
@@ -781,7 +781,7 @@
   "ok": true,
   "error": null,
   "entradas": 10,
-  "recientes": 10
+  "recientes": 9
  },
  {
   "n": "Sifted",

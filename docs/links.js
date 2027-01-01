@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2027-01-01T08:15:21Z",
+"updated": "2027-01-01T16:43:59Z",
 "tops": [
 {
-"d": "2027-01-01T07:20:23Z",
+"d": "2027-01-01T16:09:06Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,18 +12,279 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2027-01-01T04:30:00Z",
-"s": "Babelia",
+"d": "2027-01-01T09:05:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Annexer Cuba : la longue histoire d’une convoitise états-unienne",
+"u": "https://aoc.media/analyse/2027/01/01/annexer-cuba-la-longue-histoire-dune-convoitise-etats-unienne-2/"
+}
+],
+"links": [
+{
+"d": "2027-01-01T16:34:47Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Vierschanzentournee: Gregor Deschwanden aus der Schweiz gewinnt Neujahrsspringen",
+"u": "https://www.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger"
+},
+{
+"d": "2027-01-01T16:31:14Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Les échecs du double quinquennat d’Emmanuel Macron",
+"u": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html"
+},
+{
+"d": "2027-01-01T16:21:15Z",
+"s": "Ars Technica",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Meet the NSA's top secret hidden figures: the Queens of Code",
+"u": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+},
+{
+"d": "2027-01-01T16:20:34Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "'Verborrea' (★★★✩✩), historias de Cuelgamuros",
+"u": "https://www.lavanguardia.com/cultura/20270101/11720574/verborrea-cuelgamuros-javier-camara-pablo-remon-israel-elejalde-critica-teatro-nueva-comedia-madrilena.html"
+},
+{
+"d": "2027-01-01T16:09:06Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2027-01-01T16:06:09Z",
+"s": "ABC Cultura",
 "l": "es",
 "t": [
 "es",
 "letras"
 ],
-"h": "Weimar, a escena",
-"u": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html"
-}
+"h": "Tugán Sokhiev triunfa en el Concierto de Año Nuevo de Viena entre el vals y el silencio",
+"u": "https://www.abc.es/cultura/tugan-sokhiev-triunfa-concierto-ano-nuevo-viena-20270101170106-nt.html"
+},
+{
+"d": "2027-01-01T16:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
 ],
-"links": [
+"h": "Earth’s rotation is becoming more unstable…me too",
+"u": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/"
+},
+{
+"d": "2027-01-01T15:43:39Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Russlands Armee: „Niemand glaubt an den Heldentod fürs Vaterland, alle wissen, dass Menschen für Geld sterben“",
+"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/wladislaw-inosemzew-zu-russlands-soldaten-niemand-glaubt-an-den-heldentod-accg-201763154.html"
+},
+{
+"d": "2027-01-01T15:08:11Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "El brillo de Sójiev y el Coro de Niñas de Viena coronan un Concierto de Año Nuevo entre la tradición y la sorpresa",
+"u": "https://www.elespanol.com/el-cultural/escenarios/musica/20270101/brillo-sojiev-coro-ninas-viena-coronan-concierto-ano-nuevo-tradicion-sorpresa/1003744513530_0.html"
+},
+{
+"d": "2027-01-01T14:00:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "En 2027, plus d’un électeur européen sur deux est appelé aux urnes",
+"u": "https://legrandcontinent.eu/fr/2027/01/01/en-2027-plus-dun-electeur-europeen-sur-deux-est-appele-aux-urnes/"
+},
+{
+"d": "2027-01-01T14:00:00Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+"u": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+},
+{
+"d": "2027-01-01T13:42:27Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "El ruso Tugán Sójiev amplía el Concierto de Año Nuevo pese al boicot de Ucrania y las repúblicas bálticas",
+"u": "https://www.elmundo.es/cultura/musica/2027/01/01/6b37ab84e85ecef3388b459a.html"
+},
+{
+"d": "2027-01-01T13:16:37Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Anti-Racism Needs Working-Class Politics",
+"u": "https://jacobin.com/2027/01/anti-racism-garvey-randolph-democratic-socialism"
+},
+{
+"d": "2027-01-01T13:12:20Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+"u": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html"
+},
+{
+"d": "2027-01-01T13:00:00Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Our favorite moments of 2026",
+"u": "https://www.404media.co/our-favorite-moments-of-2026/"
+},
+{
+"d": "2027-01-01T12:04:54Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Coffin prayers and snow cricket: photos of the day – Friday",
+"u": "https://www.theguardian.com/news/gallery/2027/jan/01/coffin-prayers-and-snow-cricket-photos-of-the-day-friday"
+},
+{
+"d": "2027-01-01T12:00:00Z",
+"s": "AnOther",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "Adam Driver on Escaping His Ivory Tower",
+"u": "https://www.anothermag.com/design-living/17649/adam-driver-paper-tiger-interview-james-gray"
+},
+{
+"d": "2027-01-01T11:00:00Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "De Montesquieu à Houellebecq, les 22 romans qu’il faut impérativement avoir lus avant d’aller voter en 2027",
+"u": "https://www.lefigaro.fr/livres/de-montesquieu-a-houellebecq-les-22-romans-qu-il-faut-imperativement-avoir-lus-avant-d-aller-voter-en-2027-20270101"
+},
+{
+"d": "2027-01-01T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Daily Cartoon: Friday, January 1st",
+"u": "https://www.newyorker.com/cartoons/daily-cartoon/friday-january-1st-frostbite-fashion"
+},
+{
+"d": "2027-01-01T10:01:00Z",
+"s": "Dazed",
+"l": "en",
+"t": [
+"moda"
+],
+"h": "‘It’s mercilessly grim’: Werwulf is Robert Eggers’ darkest film yet",
+"u": "https://www.dazeddigital.com/film-tv/article/71585/1/werwulf-robert-eggers-willem-dafoe-film-new-interview-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=it-s-mercilessly-grim-werwulf-is-robert-eggers-darkest-film-yet"
+},
+{
+"d": "2027-01-01T10:00:00Z",
+"s": "MIT Technology Review",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Until breathing feels good",
+"u": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+},
+{
+"d": "2027-01-01T09:39:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Quién es Tugán Sójiev, el director ruso premiado por Putin que debuta en el Año Nuevo de Viena pese al boicot ucraniano",
+"u": "https://www.elconfidencial.com/cultura/2027-01-01/tugan-sojiev-concierto-viena-ucrania_4496993/"
+},
+{
+"d": "2027-01-01T09:05:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Zidane, démons et merveilles",
+"u": "https://aoc.media/opinion/2027/01/01/zidane-demons-et-merveilles-2/"
+},
+{
+"d": "2027-01-01T09:05:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Incroyable road trip – sur Septentrionale de Karim Kattan",
+"u": "https://aoc.media/critique/2027/01/01/incroyable-road-trip-sur-septentrionale-de-karim-kattan-2/"
+},
 {
 "d": "2027-01-01T08:04:00Z",
 "s": "taz",
@@ -36,38 +297,6 @@ window.CALCO = {
 "u": "https://taz.de/Zum-Gedenken-an-Townes-Van-Zandt/!6238634/"
 },
 {
-"d": "2027-01-01T08:00:53Z",
-"s": "Die Zeit",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Brände: Balkonbrand im 17. Stock - 100 Bewohner betroffen",
-"u": "https://www.zeit.de/news/2027-01/01/balkonbrand-im-17-stock-100-bewohner-betroffen"
-},
-{
-"d": "2027-01-01T08:00:10Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Clever-Hans-Effekt: Das Pferd, das scheinbar rechnen konnte",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ki-und-der-clever-hans-effekt-das-pferd-das-rechnen-konnte-accg-201259420.html"
-},
-{
-"d": "2027-01-01T08:00:00Z",
-"s": "Dazed",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "11 novels that everyone will be reading in 2027",
-"u": "https://www.dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=11-novels-that-everyone-will-be-reading-in-2027"
-},
-{
 "d": "2027-01-01T07:41:42Z",
 "s": "Zenda",
 "l": "es",
@@ -77,38 +306,6 @@ window.CALCO = {
 ],
 "h": "Las aceitunas",
 "u": "https://www.zendalibros.com/las-aceitunas/"
-},
-{
-"d": "2027-01-01T07:29:51Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Otro hermano por Navidad",
-"u": "https://www.elmundo.es/cultura/literatura/2027/01/01/6b354271e9cf4ab2208b4578.html"
-},
-{
-"d": "2027-01-01T07:20:23Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
-},
-{
-"d": "2027-01-01T07:06:03Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Concierto de Año Nuevo de Viena 2027: horario y dónde ver gratis en televisión y online hoy",
-"u": "https://www.abc.es/cultura/musica/concierto-ano-nuevo-viena-2027-horario-ver-20270101051500-nt.html"
 },
 {
 "d": "2027-01-01T07:01:05Z",
@@ -133,39 +330,6 @@ window.CALCO = {
 "u": "https://www.jotdown.es/2027/01/diderot-monja/"
 },
 {
-"d": "2027-01-01T07:00:12Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
-"u": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html"
-},
-{
-"d": "2027-01-01T07:00:12Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"letras"
-],
-"h": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
-"u": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection"
-},
-{
-"d": "2027-01-01T05:00:00Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Queridos Reyes Magos",
-"u": "https://www.lavanguardia.com/cultura/20270101/11720241/queridos-reyes-magos.html"
-},
-{
 "d": "2027-01-01T05:00:00Z",
 "s": "New Statesman",
 "l": "en",
@@ -188,15 +352,15 @@ window.CALCO = {
 "u": "https://www.artforum.com/features/dana-dawud-internet-cinema-1234767134/"
 },
 {
-"d": "2027-01-01T04:30:01Z",
-"s": "El País",
+"d": "2027-01-01T04:30:00Z",
+"s": "Babelia",
 "l": "es",
 "t": [
 "es",
-"arte"
+"letras"
 ],
-"h": "El centenario de la Generación del 27: más de 600 actividades para “saldar una deuda histórica”",
-"u": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html"
+"h": "Weimar, a escena",
+"u": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html"
 },
 {
 "d": "2027-01-01T04:30:00Z",
@@ -219,17 +383,6 @@ window.CALCO = {
 ],
 "h": "De Mario Casas a Carmen Machi: las cuatro películas españolas que Netflix estrenó en 2026 y que merecen un hueco en Año Nuevo",
 "u": "https://theobjective.com/cultura/cine/2027-01-01/de-mario-casas-a-carmen-machi-las-4-peliculas-espanolas-que-netflix-estreno-en-2026-y-que-merecen-un-hueco-en-ano-nuevo/"
-},
-{
-"d": "2027-01-01T04:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Cien adolescentes al borde de un ataque de nervios (y un resfriado) en el Mundial de piano que cumple un siglo",
-"u": "https://www.elconfidencial.com/cultura/2027-01-01/concurso-piano-chopin-varsovia-1hms_4490626/"
 },
 {
 "d": "2027-01-01T02:10:00Z",
@@ -319,50 +472,6 @@ window.CALCO = {
 "u": "https://www.commonreader.co.uk/p/a-new-year-letter"
 },
 {
-"d": "2026-12-31T19:24:54Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "What made California storms bad enough to postpone the Rose Parade",
-"u": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
-},
-{
-"d": "2026-12-31T19:24:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Genes y palimpsestos: la evolución de las especies según el biólogo Richard Dawkins",
-"u": "https://www.elespanol.com/el-cultural/ciencia/entre_2_aguas/20261231/genes-palimpsestos-evolucion-especies-biologo-richard-dawkins/1003744508904_12.html"
-},
-{
-"d": "2026-12-31T18:32:35Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Lana Del Rey announces double album ‘Stove’ and ‘You’ve Got a Friend’",
-"u": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/"
-},
-{
-"d": "2026-12-31T17:20:39Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "L’ère de la singularité logicielle est arrivée",
-"u": "https://legrandcontinent.eu/fr/2026/12/31/lere-de-la-singularite-logicielle-est-arrivee/"
-},
-{
 "d": "2026-12-31T16:00:58Z",
 "s": "Otra Parte",
 "l": "es",
@@ -372,17 +481,6 @@ window.CALCO = {
 ],
 "h": "El año en Otra Parte",
 "u": "https://www.revistaotraparte.com/especial/el-ano-en-otra-parte-10/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-en-otra-parte-10"
-},
-{
-"d": "2026-12-31T15:43:29Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Capital Is a Political Idea",
-"u": "https://jacobin.com/2026/12/political-theory-economic-science-capital"
 },
 {
 "d": "2026-12-31T15:34:43Z",
@@ -441,38 +539,6 @@ window.CALCO = {
 "u": "https://engelsbergideas.com/essays/modern-america-made-in-austria-hungary/"
 },
 {
-"d": "2026-12-31T12:00:03Z",
-"s": "Ars Technica",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "The best cars Ars Technica drove in 2026",
-"u": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
-},
-{
-"d": "2026-12-31T12:00:00Z",
-"s": "AnOther",
-"l": "en",
-"t": [
-"moda"
-],
-"h": "AnOther Loves: Julie Kegels’ Shape-Shifting Silhouettes",
-"u": "https://www.anothermag.com/fashion-beauty/17708/another-loves-julie-kegels-lvmh-prize-nominee"
-},
-{
-"d": "2026-12-31T12:00:00Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Earth’s Rotation is Becoming More Unstable, Scientists Discover",
-"u": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/"
-},
-{
 "d": "2026-12-31T11:48:02Z",
 "s": "Engelsberg Ideas",
 "l": "en",
@@ -493,28 +559,6 @@ window.CALCO = {
 ],
 "h": "La sociedad de la imagen no tiene tiempo para la fotografía",
 "u": "https://www.lamarea.com/2026/12/31/sociedad-imagen-fotografia/"
-},
-{
-"d": "2026-12-31T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Daily Cartoon: Thursday, December 31st",
-"u": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-31st-cabin-contagion"
-},
-{
-"d": "2026-12-31T10:00:00Z",
-"s": "MIT Technology Review",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "How Copenhagen charts a path forward for clean shipping",
-"u": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
 },
 {
 "d": "2026-12-31T05:00:52Z",
@@ -613,71 +657,6 @@ window.CALCO = {
 ],
 "h": "The 15 Most Popular Articles on ‘The Honest Broker’ in 2026",
 "u": "https://www.honest-broker.com/p/the-15-most-popular-articles-on-the"
-},
-{
-"d": "2026-12-30T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La longue éclipse de la gauche italienne",
-"u": "https://aoc.media/analyse/2026/12/30/la-longue-eclipse-de-la-gauche-italienne-2/"
-},
-{
-"d": "2026-12-30T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "L’enjeu de la présidentielle",
-"u": "https://aoc.media/opinion/2026/12/30/lenjeu-de-la-presidentielle-2/"
-},
-{
-"d": "2026-12-30T17:00:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Notre histoire – sur Retour au goudron du collectif Infernus Iohannes",
-"u": "https://aoc.media/critique/2026/12/30/notre-histoire-sur-retour-au-goudron-du-collectif-infernus-iohannes-2/"
-},
-{
-"d": "2026-12-30T15:27:58Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Comment le cheval a été converti au christianisme, le sujet passionnant étudié par Jean-Louis Gouraud",
-"u": "https://www.lefigaro.fr/livres/comment-le-cheval-a-ete-converti-au-christianisme-le-sujet-passionnant-etudie-par-jean-louis-gouraud-20261229"
-},
-{
-"d": "2026-12-30T11:55:47Z",
-"s": "Revista Anfibia",
-"l": "es",
-"t": [
-"latam",
-"ideas"
-],
-"h": "Nos tapa el agua",
-"u": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/"
-},
-{
-"d": "2026-12-30T11:00:00Z",
-"s": "Rest of World",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
-"u": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
 }
 ]
 };
