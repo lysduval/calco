@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2026-12-31T18:43:11Z",
+"updated": "2027-01-01T00:31:24Z",
 "tops": [
 {
-"d": "2026-12-31T18:19:00Z",
+"d": "2027-01-01T00:14:45Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,31 +12,42 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2026-12-31T16:00:58Z",
-"s": "Otra Parte",
-"l": "es",
+"d": "2026-12-31T23:00:38Z",
+"s": "En attendant Nadeau",
+"l": "fr",
 "t": [
-"latam",
+"europa",
 "letras"
 ],
-"h": "El año en Otra Parte",
-"u": "https://www.revistaotraparte.com/especial/el-ano-en-otra-parte-10/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-en-otra-parte-10"
+"h": "Un mouvement musical pour apprendre à lutter",
+"u": "https://www.en-attendant-nadeau.fr/2027/01/01/les-riot-grrrls-le-mouvement-musical-pour-apprendre-a-lutter/"
 }
 ],
 "links": [
 {
-"d": "2026-12-31T18:37:54Z",
+"d": "2027-01-01T00:23:55Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Cybersicherheit: Brandenburger Landtag wurde mutmaßlich Ziel eines Cyberangriffs",
-"u": "https://www.zeit.de/digital/2026-12/cyberangriff-brandenburger-landtag-glomas-cybersicherheit"
+"h": "Silvesternacht: Berliner Feuerwehr: Früherer Supermarkt in Brand",
+"u": "https://www.zeit.de/news/2027-01/01/berliner-feuerwehr-frueherer-supermarkt-in-brand"
 },
 {
-"d": "2026-12-31T18:19:00Z",
+"d": "2027-01-01T00:15:12Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Inside a ‘rape’ kangaroo court at Cornell",
+"u": "https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us"
+},
+{
+"d": "2027-01-01T00:14:45Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -44,6 +55,104 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2026-12-31T23:47:15Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "'Rosalía, universo creador', anatomía de la artista más grande de la historia de España",
+"u": "https://www.abc.es/cultura/musica/rosalia-universo-creador-anatomia-artista-grande-historia-20261120004715-nt.html"
+},
+{
+"d": "2026-12-31T23:33:36Z",
+"s": "Simon Willison",
+"l": "en",
+"t": [
+"tech"
+],
+"h": "Grok 5 and River-1-Base",
+"u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+},
+{
+"d": "2026-12-31T23:11:40Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Series 2026: 20 recomendaciones",
+"u": "https://www.zendalibros.com/series-2026-20-recomendaciones/"
+},
+{
+"d": "2026-12-31T23:00:30Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "« Une culture politique de la sobriété »",
+"u": "https://www.en-attendant-nadeau.fr/2027/01/01/une-culture-politique-de-la-sobriete/"
+},
+{
+"d": "2026-12-31T21:26:54Z",
+"s": "The Common Reader",
+"l": "en",
+"t": [
+"europa",
+"letras"
+],
+"h": "A New Year Letter",
+"u": "https://www.commonreader.co.uk/p/a-new-year-letter"
+},
+{
+"d": "2026-12-31T19:24:54Z",
+"s": "The Verge",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "What made California storms bad enough to postpone the Rose Parade",
+"u": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+},
+{
+"d": "2026-12-31T19:24:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Genes y palimpsestos: la evolución de las especies según el biólogo Richard Dawkins",
+"u": "https://www.elespanol.com/el-cultural/ciencia/entre_2_aguas/20261231/genes-palimpsestos-evolucion-especies-biologo-richard-dawkins/1003744508904_12.html"
+},
+{
+"d": "2026-12-31T18:32:35Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Lana Del Rey announces double album ‘Stove’ and ‘You’ve Got a Friend’",
+"u": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/"
+},
+{
+"d": "2026-12-31T18:31:18Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Streamer und Sender: Diese Serien starten im Januar",
+"u": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html"
 },
 {
 "d": "2026-12-31T18:14:45Z",
@@ -55,17 +164,6 @@ window.CALCO = {
 ],
 "h": "Muere a los 83 años Manuel Cano ‘El Pireo’, referente del toreo cordobés de los años sesenta",
 "u": "https://elpais.com/cultura/2026-12-31/muere-a-los-83-anos-manuel-cano-el-pireo-referente-del-toreo-cordobes-de-los-anos-sesenta.html"
-},
-{
-"d": "2026-12-31T17:27:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "9,502 programming languages in one self-reproducing loop",
-"u": "https://ghuntley.com/quine/"
 },
 {
 "d": "2026-12-31T17:20:39Z",
@@ -112,17 +210,6 @@ window.CALCO = {
 "u": "https://www.elconfidencial.com/cultura/2026-12-31/jaime-lorente-crisis-personal-fama-1hms_4493004/"
 },
 {
-"d": "2026-12-31T16:50:18Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Was kommt 2027: Volle Fahrt voraus?",
-"u": "https://www.faz.net/aktuell/feuilleton/debatten/volle-fahrt-voraus-ein-ausblick-auf-die-fuehrerscheinreform-accg-201774005.html"
-},
-{
 "d": "2026-12-31T16:15:00Z",
 "s": "The Guardian",
 "l": "en",
@@ -134,15 +221,15 @@ window.CALCO = {
 "u": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable"
 },
 {
-"d": "2026-12-31T15:50:29Z",
-"s": "ABC Cultura",
+"d": "2026-12-31T16:00:58Z",
+"s": "Otra Parte",
 "l": "es",
 "t": [
-"es",
+"latam",
 "letras"
 ],
-"h": "Seis nuevas ganaderías confirmadas para 2027 en la Maestranza",
-"u": "https://www.abc.es/cultura/toros/sevilla/seis-nuevas-ganaderias-confirmadas-2027-maestranza-20261231165028-nts.html"
+"h": "El año en Otra Parte",
+"u": "https://www.revistaotraparte.com/especial/el-ano-en-otra-parte-10/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-en-otra-parte-10"
 },
 {
 "d": "2026-12-31T15:43:29Z",
@@ -199,17 +286,6 @@ window.CALCO = {
 ],
 "h": "El último día de Unamuno",
 "u": "https://letraslibres.com/historia/el-ultimo-dia-de-unamuno/31/12/2026/"
-},
-{
-"d": "2026-12-31T13:00:00Z",
-"s": "The Verge",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "2026: a year in art on The Verge",
-"u": "https://www.theverge.com/tech/1063368/art-2026-best"
 },
 {
 "d": "2026-12-31T12:44:32Z",
@@ -386,17 +462,6 @@ window.CALCO = {
 "u": "https://theobjective.com/cultura/2026-12-31/alauda-ruiz-azua-directora-cine-espanol/"
 },
 {
-"d": "2026-12-31T04:06:59Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Es para su comodidad, imbécil",
-"u": "https://www.zendalibros.com/perez-reverte-es-para-su-comodidad-imbecil/"
-},
-{
 "d": "2026-12-31T02:10:00Z",
 "s": "Doppiozero",
 "l": "it",
@@ -439,28 +504,6 @@ window.CALCO = {
 ],
 "h": "Il Gatto Selvatico 10. La mia Sardegna",
 "u": "https://www.doppiozero.com/il-gatto-selvatico-10-la-mia-sardegna"
-},
-{
-"d": "2026-12-31T01:14:14Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "'El maestro del amor': Mauricio Wiesenthal combate los fanatismos religiosos con una fábula oriental",
-"u": "https://www.elespanol.com/el-cultural/letras/20261231/maestro-amor-mauricio-wiesenthal-combate-fanatismos-religiosos-fabula-oriental/1003744508757_0.html"
-},
-{
-"d": "2026-12-31T00:04:25Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "2027: the year AI takes over",
-"u": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/?edition=us"
 },
 {
 "d": "2026-12-31T00:00:00Z",
@@ -647,49 +690,6 @@ window.CALCO = {
 ],
 "h": "Maria Guasch: “Adoro escuchar conversaciones ajenas en los restaurantes”",
 "u": "https://elpais.com/babelia/2026-12-30/maria-guasch-adoro-escuchar-conversaciones-ajenas-en-los-restaurantes.html"
-},
-{
-"d": "2026-12-29T21:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Le roman comme acte",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/29/le-roman-comme-acte/"
-},
-{
-"d": "2026-12-29T20:59:48Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Ovide à perpétuité",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/29/ovide-a-perpetuite/"
-},
-{
-"d": "2026-12-29T20:24:35Z",
-"s": "Simon Willison",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "Datasette video advent calendar retrospective",
-"u": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
-},
-{
-"d": "2026-12-29T19:25:21Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "ASTRID GONZÁLEZ: EL OCÉANO COMO CEMENTERIO Y ESCENARIO DE LIBERACIÓN",
-"u": "https://artishockrevista.com/2026/12/29/astrid-gonzalez-mamm/"
 }
 ]
 };
