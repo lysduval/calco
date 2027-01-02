@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2027-01-01T22:44:25Z",
+"updated": "2027-01-02T03:27:50Z",
 "tops": [
 {
-"d": "2027-01-01T22:21:42Z",
+"d": "2027-01-02T03:21:35Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,28 +12,169 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2027-01-01T17:00:00Z",
-"s": "AOC",
-"l": "fr",
+"d": "2027-01-02T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
 "t": [
 "europa",
-"ideas"
+"arte"
 ],
-"h": "Stan Douglas : « La photographie permet de travailler avec des concepts »",
-"u": "https://aoc.media/entretien/2027/01/01/stan-douglas-la-photographie-permet-de-travailler-avec-des-concepts-2/"
+"h": "Orgoglio e Pregiudizio: Mr. Darcy e Mr. Big",
+"u": "https://www.doppiozero.com/orgoglio-e-pregiudizio-mr-darcy-e-mr-big"
 }
 ],
 "links": [
 {
-"d": "2027-01-01T22:36:56Z",
+"d": "2027-01-02T03:21:35Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "Secondhand Time",
+"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2027-01-02T03:20:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+"u": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+},
+{
+"d": "2027-01-02T03:10:04Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Witterung: Schneefall führt zu Unfällen - Hochwassergefahr an Flüssen",
-"u": "https://www.zeit.de/news/2027-01/01/schneefall-fuehrt-zu-unfaellen-hochwassergefahr-an-fluessen"
+"h": "Konzerthaus an der Elbe: Intendant: Aufregung um 300-Euro-Klobürsten war amüsant",
+"u": "https://www.zeit.de/news/2027-01/02/intendant-aufregung-um-300-euro-klobuersten-war-amuesant"
+},
+{
+"d": "2027-01-02T02:28:08Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La libertad según Carlos Franco",
+"u": "https://www.abc.es/cultura/cultural/libertad-segun-carlos-franco-20261230170432-nt.html"
+},
+{
+"d": "2027-01-02T02:05:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Anna Jermolaewa: l'oggetto come prisma",
+"u": "https://www.doppiozero.com/anna-jermolaewa-loggetto-come-prisma"
+},
+{
+"d": "2027-01-02T02:00:00Z",
+"s": "Doppiozero",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Krasznahorkai, un dittico",
+"u": "https://www.doppiozero.com/krasznahorkai-un-dittico"
+},
+{
+"d": "2027-01-02T01:00:00Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "De 'Kennedy' a 'The Studio': las diez series que no te puedes perder en 2027",
+"u": "https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20270102/kennedy-the-studio-series-no-puedes-perder/1003744511888_12.html"
+},
+{
+"d": "2027-01-02T00:10:33Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
+"u": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures"
+},
+{
+"d": "2027-01-02T00:03:55Z",
+"s": "UnHerd",
+"l": "en",
+"t": [
+"europa",
+"ideas"
+],
+"h": "A modest proposal for a united Ireland",
+"u": "https://unherd.com/2027/01/a-modest-proposal-for-a-united-ireland/?edition=us"
+},
+{
+"d": "2027-01-01T23:58:18Z",
+"s": "Simon Willison",
+"l": "en",
+"t": [
+"tech"
+],
+"h": "2026 in LLMs: The year of tools in a loop",
+"u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+},
+{
+"d": "2027-01-01T23:06:42Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "Luca Guadagnino, i sogni infranti dell’umanità",
+"u": "https://ilmanifesto.it/luca-guadagnino-i-sogni-infranti-dellumanita"
+},
+{
+"d": "2027-01-01T23:00:45Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Penser l’invention de la nature",
+"u": "https://www.en-attendant-nadeau.fr/2027/01/02/penser-invention-de-la-nature-valentin-denis/"
+},
+{
+"d": "2027-01-01T23:00:22Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Quand nous (ne) dormons (pas)",
+"u": "https://www.en-attendant-nadeau.fr/2027/01/02/quand-nous-ne-dormons-pas/"
+},
+{
+"d": "2027-01-01T23:00:00Z",
+"s": "En attendant Nadeau",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Rentrée littéraire de janvier 2027 : combats et consolations",
+"u": "https://www.en-attendant-nadeau.fr/2027/01/02/rentree-litteraire-hiver-2027/"
 },
 {
 "d": "2027-01-01T22:33:10Z",
@@ -45,16 +186,6 @@ window.CALCO = {
 ],
 "h": "Por qué escribir un libro y un libro sobre jardines hoy en día",
 "u": "https://www.zendalibros.com/por-que-escribir-un-libro-y-un-libro-sobre-jardines-hoy-en-dia/"
-},
-{
-"d": "2027-01-01T22:21:42Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "Secondhand Time",
-"u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
 "d": "2027-01-01T21:36:24Z",
@@ -112,17 +243,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/2027/01/01/6b378df1e4d4d82f178b4579.html"
 },
 {
-"d": "2027-01-01T19:58:29Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Luciana Arrighi obituary",
-"u": "https://www.theguardian.com/film/2027/jan/01/luciana-arrighi-obituary"
-},
-{
 "d": "2027-01-01T19:28:38Z",
 "s": "FAZ",
 "l": "de",
@@ -178,37 +298,15 @@ window.CALCO = {
 "u": "https://www.elconfidencial.com/cultura/2027-01-01/luis-zahera-paranoia-puente-goya_4493075/"
 },
 {
-"d": "2027-01-01T18:00:00Z",
-"s": "Clone",
-"l": "en",
+"d": "2027-01-01T17:00:00Z",
+"s": "AOC",
+"l": "fr",
 "t": [
-"eeuu",
-"tech"
+"europa",
+"ideas"
 ],
-"h": "Box truck explodes on East Village street, injuring 7 as nearby buildings are checked for stability",
-"u": "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/"
-},
-{
-"d": "2027-01-01T17:00:27Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Tugán Sokhiev triunfa en el Concierto de Año Nuevo de Viena entre el vals y el silencio",
-"u": "https://www.abc.es/cultura/tugan-sokhiev-triunfa-concierto-ano-nuevo-viena-20270101170106-nt.html"
-},
-{
-"d": "2027-01-01T15:08:11Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "El brillo de Sójiev y el Coro de Niñas de Viena coronan un Concierto de Año Nuevo entre la tradición y la sorpresa",
-"u": "https://www.elespanol.com/el-cultural/escenarios/musica/20270101/brillo-sojiev-coro-ninas-viena-coronan-concierto-ano-nuevo-tradicion-sorpresa/1003744513530_0.html"
+"h": "Stan Douglas : « La photographie permet de travailler avec des concepts »",
+"u": "https://aoc.media/entretien/2027/01/01/stan-douglas-la-photographie-permet-de-travailler-avec-des-concepts-2/"
 },
 {
 "d": "2027-01-01T14:00:00Z",
@@ -385,82 +483,6 @@ window.CALCO = {
 "u": "https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html"
 },
 {
-"d": "2027-01-01T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Global Antiquity. L’anno del Buddo e dello zero",
-"u": "https://www.doppiozero.com/global-antiquity-lanno-del-buddo-e-dello-zero"
-},
-{
-"d": "2027-01-01T02:05:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Sperare o di-sperare?",
-"u": "https://www.doppiozero.com/sperare-o-di-sperare"
-},
-{
-"d": "2027-01-01T02:00:00Z",
-"s": "Doppiozero",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Il libro perduto di Antonin Artaud",
-"u": "https://www.doppiozero.com/il-libro-perduto-di-antonin-artaud"
-},
-{
-"d": "2027-01-01T00:15:12Z",
-"s": "UnHerd",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Inside a ‘rape’ kangaroo court at Cornell",
-"u": "https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us"
-},
-{
-"d": "2026-12-31T23:33:36Z",
-"s": "Simon Willison",
-"l": "en",
-"t": [
-"tech"
-],
-"h": "Grok 5 and River-1-Base",
-"u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
-},
-{
-"d": "2026-12-31T23:00:38Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Un mouvement musical pour apprendre à lutter",
-"u": "https://www.en-attendant-nadeau.fr/2027/01/01/les-riot-grrrls-le-mouvement-musical-pour-apprendre-a-lutter/"
-},
-{
-"d": "2026-12-31T23:00:30Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "« Une culture politique de la sobriété »",
-"u": "https://www.en-attendant-nadeau.fr/2027/01/01/une-culture-politique-de-la-sobriete/"
-},
-{
 "d": "2026-12-31T21:26:54Z",
 "s": "The Common Reader",
 "l": "en",
@@ -470,6 +492,17 @@ window.CALCO = {
 ],
 "h": "A New Year Letter",
 "u": "https://www.commonreader.co.uk/p/a-new-year-letter"
+},
+{
+"d": "2026-12-31T16:00:58Z",
+"s": "Otra Parte",
+"l": "es",
+"t": [
+"latam",
+"letras"
+],
+"h": "El año en Otra Parte",
+"u": "https://www.revistaotraparte.com/especial/el-ano-en-otra-parte-10/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-en-otra-parte-10"
 },
 {
 "d": "2026-12-31T15:34:43Z",
@@ -592,38 +625,6 @@ window.CALCO = {
 ],
 "h": "«Wie eine Verhöhnung der Opfer»: Kurz vor dem Wiener Neujahrskonzert sorgt der russische Dirigent für diplomatischen Streit",
 "u": "https://www.nzz.ch/feuilleton/ein-russe-dirigiert-das-wiener-neujahrskonzert-das-war-schon-lange-bekannt-zum-streit-kommt-es-erst-jetzt-ld.10104486"
-},
-{
-"d": "2026-12-31T00:00:00Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "The Conditions for Life",
-"u": "https://www.equator.org/articles/the-conditions-for-life"
-},
-{
-"d": "2026-12-30T23:08:54Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Brasile, la questione indigena in Amazzonia tra deforestazione e risorse naturali depredate",
-"u": "https://ilmanifesto.it/brasile-la-questione-indigena-in-amazzonia-tra-deforestazione-e-risorse-naturali-depredate"
-},
-{
-"d": "2026-12-30T23:00:00Z",
-"s": "En attendant Nadeau",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "Les images fixes de Janet Malcolm",
-"u": "https://www.en-attendant-nadeau.fr/2026/12/31/les-images-fixes-de-janet-malcolm/"
 }
 ]
 };
