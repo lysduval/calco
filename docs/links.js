@@ -1,8 +1,8 @@
 window.CALCO = {
-"updated": "2027-01-02T03:27:50Z",
+"updated": "2027-01-02T11:27:36Z",
 "tops": [
 {
-"d": "2027-01-02T03:21:35Z",
+"d": "2027-01-02T11:23:50Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -12,20 +12,32 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 },
 {
-"d": "2027-01-02T02:10:00Z",
-"s": "Doppiozero",
-"l": "it",
+"d": "2027-01-02T11:01:22Z",
+"s": "Letras Libres",
+"l": "es",
 "t": [
-"europa",
-"arte"
+"es",
+"latam",
+"ideas"
 ],
-"h": "Orgoglio e Pregiudizio: Mr. Darcy e Mr. Big",
-"u": "https://www.doppiozero.com/orgoglio-e-pregiudizio-mr-darcy-e-mr-big"
+"h": "Fósiles de historia",
+"u": "https://letraslibres.com/ciencia-y-tecnologia/fosiles-de-historia-2/02/01/2027/"
 }
 ],
 "links": [
 {
-"d": "2027-01-02T03:21:35Z",
+"d": "2027-01-02T11:24:07Z",
+"s": "Die Zeit",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Frauen in Dax-Vorständen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+"u": "https://www.zeit.de/wirtschaft/2027-01/frauen-dax-vorstaende-mdax-quote-ceo-karin-radstroem-bettina-orlopp-gxe"
+},
+{
+"d": "2027-01-02T11:23:50Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -33,6 +45,237 @@ window.CALCO = {
 ],
 "h": "Secondhand Time",
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
+},
+{
+"d": "2027-01-02T11:05:28Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Muere Raúl Cimas, uno de los pioneros del ‘stand-up comedy’ español, a los 50 años",
+"u": "https://theobjective.com/cultura/cine/2027-01-02/muere-actor-humorista-raul-cimas/"
+},
+{
+"d": "2027-01-02T11:03:00Z",
+"s": "El Confidencial",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Fallece a los 50 años Raúl Cimas, uno de los grandes nombres de la comedia en España",
+"u": "https://www.elconfidencial.com/cultura/2027-01-02/fallece-a-los-50-anos-raul-cimas-uno-de-los-grandes-nombres-de-la-comedia-en-espana_4497208/"
+},
+{
+"d": "2027-01-02T11:00:46Z",
+"s": "The Guardian",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Three little birds, three sisters who seldom see each other: Susan Fowler’s best phone picture",
+"u": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters"
+},
+{
+"d": "2027-01-02T11:00:00Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "The Lonely Bureaucrat",
+"u": "https://www.newyorker.com/culture/photo-booth/the-lonely-bureaucrat"
+},
+{
+"d": "2027-01-02T10:58:32Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Muere Raúl Cimas, cómico y actor, repentinamente a los 50 años",
+"u": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html"
+},
+{
+"d": "2027-01-02T10:50:56Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Dover, el gran «milagro» del 'indie' español",
+"u": "https://www.abc.es/cultura/cultural/dover-historia-rock-musica-ingles-espana-20270102014642-nt.html"
+},
+{
+"d": "2027-01-02T10:42:05Z",
+"s": "FAZ",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Rabbinische politische Ethik: Wenn die Gerechten schweigen",
+"u": "https://www.faz.net/aktuell/feuilleton/debatten/das-unrecht-der-maechtigen-als-thema-der-rabbinischen-tradition-accg-201765347.html"
+},
+{
+"d": "2027-01-02T10:30:03Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
+"u": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html"
+},
+{
+"d": "2027-01-02T09:49:18Z",
+"s": "Le Figaro",
+"l": "fr",
+"t": [
+"europa",
+"letras"
+],
+"h": "Boualem Sansal : « Je veux rentrer en Algérie, je l’ai répété mille fois à Macron. Si je ne rentre pas, j’attaque Tebboune en justice »",
+"u": "https://www.lefigaro.fr/livres/boualem-sansal-je-veux-rentrer-en-algerie-je-l-ai-repete-mille-fois-a-macron-si-je-ne-rentre-pas-j-attaque-tebboune-en-justice-20270102"
+},
+{
+"d": "2027-01-02T09:32:53Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Un activista arroja pintura roja sobre 'La noche estrellada' de Van Gogh en el MoMA",
+"u": "https://www.lavanguardia.com/cultura/20270102/11720854/activista-arroja-pintura-roja-sobre-noche-estrellada-gogh-moma.html"
+},
+{
+"d": "2027-01-02T09:24:36Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "La décapitation du régime iranien suffira-t-elle cette fois à le faire tomber ?",
+"u": "https://legrandcontinent.eu/fr/2027/01/02/la-decapitation-du-regime-iranien-suffira-t-elle-cette-fois-a-le-faire-tomber/"
+},
+{
+"d": "2027-01-02T08:29:14Z",
+"s": "il manifesto",
+"l": "it",
+"t": [
+"europa",
+"arte"
+],
+"h": "La veglia e l’umanità violata",
+"u": "https://ilmanifesto.it/la-veglia-e-lumanita-violata"
+},
+{
+"d": "2027-01-02T08:27:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick",
+"u": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/"
+},
+{
+"d": "2027-01-02T07:00:15Z",
+"s": "Jot Down",
+"l": "es",
+"t": [
+"es",
+"ideas"
+],
+"h": "Adoración de Philip Glass",
+"u": "https://www.jotdown.es/2027/01/adoracion-de-philip-glass/"
+},
+{
+"d": "2027-01-02T05:00:00Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "This year, artificial intelligence is coming for you",
+"u": "https://www.newstatesman.com/ideas/2027/01/this-year-artificial-intelligence-is-coming-for-you"
+},
+{
+"d": "2027-01-02T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Jane Austen no necesita que la expliquen",
+"u": "https://elpais.com/babelia/2027-01-02/jane-austen-no-necesita-que-la-expliquen.html"
+},
+{
+"d": "2027-01-02T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘Me gusta ser una zorra’: las tácticas de siempre para desestabilizar orquestadas por la derecha",
+"u": "https://elpais.com/babelia/2027-01-02/me-gusta-ser-una-zorra-las-tacticas-de-siempre-para-desestabilizar-orquestadas-por-la-derecha.html"
+},
+{
+"d": "2027-01-02T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "La revolución del 27: La galaxia cultural que reconectó a España con la modernidad",
+"u": "https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html"
+},
+{
+"d": "2027-01-02T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "‘Sinfonía Goya’, un mapa sinfónico de notas y silencios",
+"u": "https://elpais.com/babelia/2027-01-02/sinfonia-goya-un-mapa-sinfonico-de-notas-y-silencios.html"
+},
+{
+"d": "2027-01-02T04:30:00Z",
+"s": "Babelia",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Lorca y la Generación del 27: el teatro del futuro lo soñaron los poetas",
+"u": "https://elpais.com/babelia/2027-01-02/lorca-y-la-generacion-del-27-el-teatro-del-futuro-lo-sonaron-los-poetas.html"
+},
+{
+"d": "2027-01-02T04:03:26Z",
+"s": "Zenda",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Te rogamos Señor que el libro contenga literatura",
+"u": "https://www.zendalibros.com/te-rogamos-senor-que-el-libro-contenga-literatura/"
 },
 {
 "d": "2027-01-02T03:20:00Z",
@@ -46,26 +289,15 @@ window.CALCO = {
 "u": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
 },
 {
-"d": "2027-01-02T03:10:04Z",
-"s": "Die Zeit",
-"l": "de",
+"d": "2027-01-02T02:10:00Z",
+"s": "Doppiozero",
+"l": "it",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Konzerthaus an der Elbe: Intendant: Aufregung um 300-Euro-Klobürsten war amüsant",
-"u": "https://www.zeit.de/news/2027-01/02/intendant-aufregung-um-300-euro-klobuersten-war-amuesant"
-},
-{
-"d": "2027-01-02T02:28:08Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "La libertad según Carlos Franco",
-"u": "https://www.abc.es/cultura/cultural/libertad-segun-carlos-franco-20261230170432-nt.html"
+"h": "Orgoglio e Pregiudizio: Mr. Darcy e Mr. Big",
+"u": "https://www.doppiozero.com/orgoglio-e-pregiudizio-mr-darcy-e-mr-big"
 },
 {
 "d": "2027-01-02T02:05:00Z",
@@ -101,17 +333,6 @@ window.CALCO = {
 "u": "https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20270102/kennedy-the-studio-series-no-puedes-perder/1003744511888_12.html"
 },
 {
-"d": "2027-01-02T00:10:33Z",
-"s": "The Guardian",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
-"u": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures"
-},
-{
 "d": "2027-01-02T00:03:55Z",
 "s": "UnHerd",
 "l": "en",
@@ -131,17 +352,6 @@ window.CALCO = {
 ],
 "h": "2026 in LLMs: The year of tools in a loop",
 "u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-},
-{
-"d": "2027-01-01T23:06:42Z",
-"s": "il manifesto",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Luca Guadagnino, i sogni infranti dell’umanità",
-"u": "https://ilmanifesto.it/luca-guadagnino-i-sogni-infranti-dellumanita"
 },
 {
 "d": "2027-01-01T23:00:45Z",
@@ -177,39 +387,6 @@ window.CALCO = {
 "u": "https://www.en-attendant-nadeau.fr/2027/01/02/rentree-litteraire-hiver-2027/"
 },
 {
-"d": "2027-01-01T22:33:10Z",
-"s": "Zenda",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Por qué escribir un libro y un libro sobre jardines hoy en día",
-"u": "https://www.zendalibros.com/por-que-escribir-un-libro-y-un-libro-sobre-jardines-hoy-en-dia/"
-},
-{
-"d": "2027-01-01T21:36:24Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "‘Ses matances’ en el Texas",
-"u": "https://www.lavanguardia.com/cultura/20270101/11720762/ses-matances-texas.html"
-},
-{
-"d": "2027-01-01T21:33:36Z",
-"s": "The Objective",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Suspendida la venta de entradas del Centro Dramático Nacional por un ciberataque",
-"u": "https://theobjective.com/cultura/2027-01-01/suspende-venta-de-entradas-teatro-ciberseguridad/"
-},
-{
 "d": "2027-01-01T21:08:31Z",
 "s": "The Verge",
 "l": "en",
@@ -219,17 +396,6 @@ window.CALCO = {
 ],
 "h": "Plaud says a hacker may have accessed your private recordings and conversations",
 "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
-},
-{
-"d": "2027-01-01T20:35:02Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"arte"
-],
-"h": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
-"u": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html"
 },
 {
 "d": "2027-01-01T20:29:32Z",
@@ -243,17 +409,6 @@ window.CALCO = {
 "u": "https://www.elmundo.es/cultura/2027/01/01/6b378df1e4d4d82f178b4579.html"
 },
 {
-"d": "2027-01-01T19:28:38Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Stendhal-Syndrom: Im Museum gewesen, in Tränen ausgebrochen",
-"u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/kunstbetrachter-werden-ohnmaechtig-bernd-stiegler-ueber-das-stendhal-syndrom-accg-201698036.html"
-},
-{
 "d": "2027-01-01T19:01:50Z",
 "s": "Ars Technica",
 "l": "en",
@@ -263,39 +418,6 @@ window.CALCO = {
 ],
 "h": "Exotic quantum vortexes can be modeled with soap bubbles",
 "u": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
-},
-{
-"d": "2027-01-01T18:33:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Sechs Rückblicke aufs Theaterjahr 2026: Alle lieben Else",
-"u": "https://taz.de/Sechs-Rueckblicke-aufs-Theaterjahr-2026/!6235849/"
-},
-{
-"d": "2027-01-01T18:03:54Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "‘Sus señorías (III)’",
-"u": "https://elpais.com/opinion/2027-01-01/sus-senorias-iii.html"
-},
-{
-"d": "2027-01-01T18:00:00Z",
-"s": "El Confidencial",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Luis Zahera, actor (60 años): \"Siempre tenemos la paranoia de que vamos a acabar debajo de un puente\"",
-"u": "https://www.elconfidencial.com/cultura/2027-01-01/luis-zahera-paranoia-puente-goya_4493075/"
 },
 {
 "d": "2027-01-01T17:00:00Z",
@@ -309,15 +431,15 @@ window.CALCO = {
 "u": "https://aoc.media/entretien/2027/01/01/stan-douglas-la-photographie-permet-de-travailler-avec-des-concepts-2/"
 },
 {
-"d": "2027-01-01T14:00:00Z",
-"s": "Le Grand Continent",
-"l": "fr",
+"d": "2027-01-01T13:54:16Z",
+"s": "Il Post",
+"l": "it",
 "t": [
 "europa",
-"ideas"
+"arte"
 ],
-"h": "En 2027, plus d’un électeur européen sur deux est appelé aux urnes",
-"u": "https://legrandcontinent.eu/fr/2027/01/01/en-2027-plus-dun-electeur-europeen-sur-deux-est-appele-aux-urnes/"
+"h": "Ivan Graziani faceva a modo suo",
+"u": "https://www.ilpost.it/2027/01/01/ivan-graziani-30-anni/"
 },
 {
 "d": "2027-01-01T13:16:37Z",
@@ -350,28 +472,6 @@ window.CALCO = {
 ],
 "h": "Adam Driver on Escaping His Ivory Tower",
 "u": "https://www.anothermag.com/design-living/17649/adam-driver-paper-tiger-interview-james-gray"
-},
-{
-"d": "2027-01-01T11:00:00Z",
-"s": "Le Figaro",
-"l": "fr",
-"t": [
-"europa",
-"letras"
-],
-"h": "De Montesquieu à Houellebecq, les 22 romans qu’il faut impérativement avoir lus avant d’aller voter en 2027",
-"u": "https://www.lefigaro.fr/livres/de-montesquieu-a-houellebecq-les-22-romans-qu-il-faut-imperativement-avoir-lus-avant-d-aller-voter-en-2027-20270101"
-},
-{
-"d": "2027-01-01T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "Daily Cartoon: Friday, January 1st",
-"u": "https://www.newyorker.com/cartoons/daily-cartoon/friday-january-1st-frostbite-fashion"
 },
 {
 "d": "2027-01-01T10:01:00Z",
@@ -428,28 +528,6 @@ window.CALCO = {
 "u": "https://www.nexos.com.mx/camdelafu/"
 },
 {
-"d": "2027-01-01T07:00:50Z",
-"s": "Jot Down",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La monja que Diderot tuvo que matar",
-"u": "https://www.jotdown.es/2027/01/diderot-monja/"
-},
-{
-"d": "2027-01-01T05:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "Zack Polanski’s performance anxiety",
-"u": "https://www.newstatesman.com/politics/greens/2027/01/zack-polanskis-performance-issues"
-},
-{
 "d": "2027-01-01T05:00:00Z",
 "s": "Artforum",
 "l": "en",
@@ -459,28 +537,6 @@ window.CALCO = {
 ],
 "h": "Internet Cinema’s Infinite Scroll",
 "u": "https://www.artforum.com/features/dana-dawud-internet-cinema-1234767134/"
-},
-{
-"d": "2027-01-01T04:30:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Weimar, a escena",
-"u": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html"
-},
-{
-"d": "2027-01-01T04:30:00Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Gran floración de libros europeístas",
-"u": "https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html"
 },
 {
 "d": "2026-12-31T21:26:54Z",
@@ -514,17 +570,6 @@ window.CALCO = {
 ],
 "h": "CAROLINA CAYCEDO: LA MIRADA DEL «LUGAR»",
 "u": "https://artishockrevista.com/2026/12/31/carolina-caycedo-la-mirada-del-lugar/"
-},
-{
-"d": "2026-12-31T15:20:09Z",
-"s": "Il Post",
-"l": "it",
-"t": [
-"europa",
-"arte"
-],
-"h": "Cosa c’entra Capodanno con San Silvestro?",
-"u": "https://www.ilpost.it/2026/12/31/san-silvestro-capodanno/"
 },
 {
 "d": "2026-12-31T13:12:35Z",
@@ -570,61 +615,6 @@ window.CALCO = {
 ],
 "h": "Turkey’s 150-year struggle for constitutional order",
 "u": "https://engelsbergideas.com/essays/turkeys-150-year-struggle-for-constitutional-order/"
-},
-{
-"d": "2026-12-31T11:06:56Z",
-"s": "La Marea",
-"l": "es",
-"t": [
-"es",
-"ideas"
-],
-"h": "La sociedad de la imagen no tiene tiempo para la fotografía",
-"u": "https://www.lamarea.com/2026/12/31/sociedad-imagen-fotografia/"
-},
-{
-"d": "2026-12-31T05:00:52Z",
-"s": "Sifted",
-"l": "en",
-"t": [
-"europa",
-"tech"
-],
-"h": "The funding records broken by European startups in 2026",
-"u": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/"
-},
-{
-"d": "2026-12-31T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Mike Mandel: un extraño en el encuadre",
-"u": "https://elpais.com/babelia/2026-12-31/mike-mandel-un-extrano-en-el-encuadre.html"
-},
-{
-"d": "2026-12-31T04:30:01Z",
-"s": "Babelia",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Veronica Raimo, escritora: “Siempre he percibido cierta violencia en el hecho de tener que decir la verdad”",
-"u": "https://elpais.com/babelia/2026-12-31/veronica-raimo-escritora-siempre-he-percibido-cierta-violencia-en-el-hecho-de-tener-que-decir-la-verdad.html"
-},
-{
-"d": "2026-12-31T04:30:00Z",
-"s": "NZZ",
-"l": "de",
-"t": [
-"europa",
-"ideas"
-],
-"h": "«Wie eine Verhöhnung der Opfer»: Kurz vor dem Wiener Neujahrskonzert sorgt der russische Dirigent für diplomatischen Streit",
-"u": "https://www.nzz.ch/feuilleton/ein-russe-dirigiert-das-wiener-neujahrskonzert-das-war-schon-lange-bekannt-zum-streit-kommt-es-erst-jetzt-ld.10104486"
 }
 ]
 };
