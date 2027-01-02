@@ -1,18 +1,8 @@
 window.CALCO = {
-"updated": "2027-01-02T11:27:36Z",
+"updated": "2027-01-02T18:21:42Z",
 "tops": [
 {
-"d": "2027-01-02T11:23:50Z",
-"s": "Equator",
-"l": "en",
-"t": [
-"ideas"
-],
-"h": "My Uncle From Burkina Faso",
-"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
-},
-{
-"d": "2027-01-02T11:01:22Z",
+"d": "2027-01-02T17:27:11Z",
 "s": "Letras Libres",
 "l": "es",
 "t": [
@@ -20,24 +10,67 @@ window.CALCO = {
 "latam",
 "ideas"
 ],
-"h": "Fósiles de historia",
-"u": "https://letraslibres.com/ciencia-y-tecnologia/fosiles-de-historia-2/02/01/2027/"
+"h": "El misterioso caso de algunos pronombres españoles",
+"u": "https://letraslibres.com/ciencia-y-tecnologia/el-misterioso-caso-de-algunos-pronombres-espanoles/02/01/2027/"
+},
+{
+"d": "2027-01-02T17:23:59Z",
+"s": "Equator",
+"l": "en",
+"t": [
+"ideas"
+],
+"h": "My Uncle From Burkina Faso",
+"u": "https://www.equator.org/articles/my-uncle-from-burkina-faso-mario-medeiros-fiction"
 }
 ],
 "links": [
 {
-"d": "2027-01-02T11:24:07Z",
+"d": "2027-01-02T18:12:25Z",
 "s": "Die Zeit",
 "l": "de",
 "t": [
 "europa",
 "arte"
 ],
-"h": "Frauen in Dax-Vorständen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
-"u": "https://www.zeit.de/wirtschaft/2027-01/frauen-dax-vorstaende-mdax-quote-ceo-karin-radstroem-bettina-orlopp-gxe"
+"h": "Irankrieg: Irans oberster Führer Modschtaba Chamenei ist laut Donald Trump tot",
+"u": "https://www.zeit.de/politik/ausland/2027-01/modschtaba-chamenei-iran-oberster-fuehrer-tod-donald-trump"
 },
 {
-"d": "2027-01-02T11:23:50Z",
+"d": "2027-01-02T17:50:58Z",
+"s": "The New Yorker",
+"l": "en",
+"t": [
+"eeuu",
+"letras"
+],
+"h": "Donald Trump Bombs Iran and Calls the Democrats Tehran’s “Best Weapon”",
+"u": "https://www.newyorker.com/news/the-lede/donald-trump-bombs-iran-and-calls-the-democrats-tehrans-best-weapon"
+},
+{
+"d": "2027-01-02T17:43:17Z",
+"s": "El Cultural",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Un joven activista arroja pintura roja sobre 'La noche estrellada' de Van Gogh en el MoMA",
+"u": "https://www.elespanol.com/el-cultural/arte/20270102/joven-activista-arroja-pintura-roja-noche-estrellada-van-gogh-moma/1003744514053_0.html"
+},
+{
+"d": "2027-01-02T17:39:00Z",
+"s": "Le Grand Continent",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Selon Donald Trump, le guide suprême Mojtaba Khamenei est mort",
+"u": "https://legrandcontinent.eu/fr/2027/01/02/selon-donald-trump-le-guide-supreme-mojtaba-khamenei-est-mort/"
+},
+{
+"d": "2027-01-02T17:23:59Z",
 "s": "Equator",
 "l": "en",
 "t": [
@@ -47,26 +80,169 @@ window.CALCO = {
 "u": "https://www.equator.org/articles/secondhand-time-china-photo-essay"
 },
 {
-"d": "2027-01-02T11:05:28Z",
-"s": "The Objective",
-"l": "es",
+"d": "2027-01-02T17:21:32Z",
+"s": "FAZ",
+"l": "de",
 "t": [
-"es",
-"letras"
+"europa",
+"arte"
 ],
-"h": "Muere Raúl Cimas, uno de los pioneros del ‘stand-up comedy’ español, a los 50 años",
-"u": "https://theobjective.com/cultura/cine/2027-01-02/muere-actor-humorista-raul-cimas/"
+"h": "Protest im MoMA: Mann wirft rote Farbe auf Van Goghs „Sternennacht“",
+"u": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/farbattacke-auf-van-goghs-sternennacht-accg-201821555.html"
 },
 {
-"d": "2027-01-02T11:03:00Z",
+"d": "2027-01-02T17:13:22Z",
+"s": "Jacobin",
+"l": "en",
+"t": [
+"eeuu",
+"ideas"
+],
+"h": "Cuba’s Wealth Is Rooted in Its Soil",
+"u": "https://jacobin.com/2027/01/agriculture-trade-cuba-us-imperialism"
+},
+{
+"d": "2027-01-02T17:00:00Z",
+"s": "AOC",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Ellen Babić",
+"u": "https://aoc.media/fiction/2027/01/02/ellen-babic/"
+},
+{
+"d": "2027-01-02T16:48:00Z",
 "s": "El Confidencial",
 "l": "es",
 "t": [
 "es",
 "arte"
 ],
-"h": "Fallece a los 50 años Raúl Cimas, uno de los grandes nombres de la comedia en España",
-"u": "https://www.elconfidencial.com/cultura/2027-01-02/fallece-a-los-50-anos-raul-cimas-uno-de-los-grandes-nombres-de-la-comedia-en-espana_4497208/"
+"h": "Por qué elogiar a un niño por ser inteligente puede no ser tan buena idea como crees",
+"u": "https://www.elconfidencial.com/cultura/2027-01-02/elogiar-a-un-nino-por-ser-inteliogente-no-es-buena-idea_4486992/"
+},
+{
+"d": "2027-01-02T16:39:35Z",
+"s": "New Statesman",
+"l": "en",
+"t": [
+"europa",
+"arte"
+],
+"h": "Trump’s economic gambit",
+"u": "https://www.newstatesman.com/international-politics/2027/01/trump-iran-strait-hormuz-economic-gambit"
+},
+{
+"d": "2027-01-02T16:35:34Z",
+"s": "El País",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Raúl Cimas, un oso en el bosque de la Alcarria",
+"u": "https://elpais.com/cultura/2027-01-02/raul-cimas-un-oso-en-el-bosque-de-la-alcarria.html"
+},
+{
+"d": "2027-01-02T16:31:45Z",
+"s": "La Vanguardia",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Cima del humor",
+"u": "https://www.lavanguardia.com/cultura/20270102/11721025/cima-humor.html"
+},
+{
+"d": "2027-01-02T16:23:42Z",
+"s": "Artishock",
+"l": "es",
+"t": [
+"latam",
+"arte"
+],
+"h": "LA OBSOLESCENCIA DEL ARTE",
+"u": "https://artishockrevista.com/2027/01/02/la-obsolescencia-del-arte/"
+},
+{
+"d": "2027-01-02T16:18:49Z",
+"s": "El Mundo",
+"l": "es",
+"t": [
+"es",
+"arte"
+],
+"h": "Amigos, instituciones y Pedro Sánchez despiden a Raul Cimas: \"Gracias por tantos personajes inolvidables y momentos de risas que se quedan para siempre\"\"",
+"u": "https://www.elmundo.es/cultura/2027/01/02/6b38e5d2e9cf4ace5d8b4579.html"
+},
+{
+"d": "2027-01-02T16:00:00Z",
+"s": "Clone",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Toronto Subway (typeface)",
+"u": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)"
+},
+{
+"d": "2027-01-02T14:41:00Z",
+"s": "taz",
+"l": "de",
+"t": [
+"europa",
+"arte"
+],
+"h": "Kostendruck in der Therapie: Der Therapieplatz als Krisensymptom",
+"u": "https://taz.de/Kostendruck-in-der-Therapie/!6239139/"
+},
+{
+"d": "2027-01-02T14:00:03Z",
+"s": "Le Monde",
+"l": "fr",
+"t": [
+"europa",
+"ideas"
+],
+"h": "Virginie Tournay, politiste : « Faire vivre l’idéal républicain suppose d’apprendre à se servir de l’IA tout en préservant la formation de l’esprit critique »",
+"u": "https://www.lemonde.fr/idees/article/2027/01/02/virginie-tournay-politiste-faire-vivre-l-ideal-republicain-suppose-d-apprendre-a-se-servir-de-l-ia-tout-en-preservant-la-formation-de-l-esprit-critique_6827486_3232.html"
+},
+{
+"d": "2027-01-02T13:28:42Z",
+"s": "ABC Cultura",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Vandalizan en el MoMA uno de sus tesoros, 'La noche estrellada' de Van Gogh",
+"u": "https://www.abc.es/cultura/arte/vandalizan-moma-tesoros-noche-estrellada-van-gogh-20270102131609-nt.html"
+},
+{
+"d": "2027-01-02T12:00:00Z",
+"s": "404 Media",
+"l": "en",
+"t": [
+"eeuu",
+"tech"
+],
+"h": "Here’s All the Best Undersung Science from 2026",
+"u": "https://www.404media.co/heres-all-the-best-undersung-science-from-2026/"
+},
+{
+"d": "2027-01-02T11:32:48Z",
+"s": "The Objective",
+"l": "es",
+"t": [
+"es",
+"letras"
+],
+"h": "Amigos, cómicos y políticos lamentan la muerte de Raúl Cimas a los 50 años de un infarto",
+"u": "https://theobjective.com/gente/2027-01-02/condolencias-muerte-raul-cimas/"
 },
 {
 "d": "2027-01-02T11:00:46Z",
@@ -80,61 +256,6 @@ window.CALCO = {
 "u": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters"
 },
 {
-"d": "2027-01-02T11:00:00Z",
-"s": "The New Yorker",
-"l": "en",
-"t": [
-"eeuu",
-"letras"
-],
-"h": "The Lonely Bureaucrat",
-"u": "https://www.newyorker.com/culture/photo-booth/the-lonely-bureaucrat"
-},
-{
-"d": "2027-01-02T10:58:32Z",
-"s": "El País",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Muere Raúl Cimas, cómico y actor, repentinamente a los 50 años",
-"u": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html"
-},
-{
-"d": "2027-01-02T10:50:56Z",
-"s": "ABC Cultura",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "Dover, el gran «milagro» del 'indie' español",
-"u": "https://www.abc.es/cultura/cultural/dover-historia-rock-musica-ingles-espana-20270102014642-nt.html"
-},
-{
-"d": "2027-01-02T10:42:05Z",
-"s": "FAZ",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Rabbinische politische Ethik: Wenn die Gerechten schweigen",
-"u": "https://www.faz.net/aktuell/feuilleton/debatten/das-unrecht-der-maechtigen-als-thema-der-rabbinischen-tradition-accg-201765347.html"
-},
-{
-"d": "2027-01-02T10:30:03Z",
-"s": "Le Monde",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
-"u": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html"
-},
-{
 "d": "2027-01-02T09:49:18Z",
 "s": "Le Figaro",
 "l": "fr",
@@ -144,28 +265,6 @@ window.CALCO = {
 ],
 "h": "Boualem Sansal : « Je veux rentrer en Algérie, je l’ai répété mille fois à Macron. Si je ne rentre pas, j’attaque Tebboune en justice »",
 "u": "https://www.lefigaro.fr/livres/boualem-sansal-je-veux-rentrer-en-algerie-je-l-ai-repete-mille-fois-a-macron-si-je-ne-rentre-pas-j-attaque-tebboune-en-justice-20270102"
-},
-{
-"d": "2027-01-02T09:32:53Z",
-"s": "La Vanguardia",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Un activista arroja pintura roja sobre 'La noche estrellada' de Van Gogh en el MoMA",
-"u": "https://www.lavanguardia.com/cultura/20270102/11720854/activista-arroja-pintura-roja-sobre-noche-estrellada-gogh-moma.html"
-},
-{
-"d": "2027-01-02T09:24:36Z",
-"s": "Le Grand Continent",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "La décapitation du régime iranien suffira-t-elle cette fois à le faire tomber ?",
-"u": "https://legrandcontinent.eu/fr/2027/01/02/la-decapitation-du-regime-iranien-suffira-t-elle-cette-fois-a-le-faire-tomber/"
 },
 {
 "d": "2027-01-02T08:29:14Z",
@@ -179,17 +278,6 @@ window.CALCO = {
 "u": "https://ilmanifesto.it/la-veglia-e-lumanita-violata"
 },
 {
-"d": "2027-01-02T08:27:00Z",
-"s": "taz",
-"l": "de",
-"t": [
-"europa",
-"arte"
-],
-"h": "Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick",
-"u": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/"
-},
-{
 "d": "2027-01-02T07:00:15Z",
 "s": "Jot Down",
 "l": "es",
@@ -199,17 +287,6 @@ window.CALCO = {
 ],
 "h": "Adoración de Philip Glass",
 "u": "https://www.jotdown.es/2027/01/adoracion-de-philip-glass/"
-},
-{
-"d": "2027-01-02T05:00:00Z",
-"s": "New Statesman",
-"l": "en",
-"t": [
-"europa",
-"arte"
-],
-"h": "This year, artificial intelligence is coming for you",
-"u": "https://www.newstatesman.com/ideas/2027/01/this-year-artificial-intelligence-is-coming-for-you"
 },
 {
 "d": "2027-01-02T04:30:00Z",
@@ -278,17 +355,6 @@ window.CALCO = {
 "u": "https://www.zendalibros.com/te-rogamos-senor-que-el-libro-contenga-literatura/"
 },
 {
-"d": "2027-01-02T03:20:00Z",
-"s": "Clone",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
-"u": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
-},
-{
 "d": "2027-01-02T02:10:00Z",
 "s": "Doppiozero",
 "l": "it",
@@ -320,17 +386,6 @@ window.CALCO = {
 ],
 "h": "Krasznahorkai, un dittico",
 "u": "https://www.doppiozero.com/krasznahorkai-un-dittico"
-},
-{
-"d": "2027-01-02T01:00:00Z",
-"s": "El Cultural",
-"l": "es",
-"t": [
-"es",
-"letras"
-],
-"h": "De 'Kennedy' a 'The Studio': las diez series que no te puedes perder en 2027",
-"u": "https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20270102/kennedy-the-studio-series-no-puedes-perder/1003744511888_12.html"
 },
 {
 "d": "2027-01-02T00:03:55Z",
@@ -398,17 +453,6 @@ window.CALCO = {
 "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
 },
 {
-"d": "2027-01-01T20:29:32Z",
-"s": "El Mundo",
-"l": "es",
-"t": [
-"es",
-"arte"
-],
-"h": "Ha llegado el 'despoiler'",
-"u": "https://www.elmundo.es/cultura/2027/01/01/6b378df1e4d4d82f178b4579.html"
-},
-{
 "d": "2027-01-01T19:01:50Z",
 "s": "Ars Technica",
 "l": "en",
@@ -440,28 +484,6 @@ window.CALCO = {
 ],
 "h": "Ivan Graziani faceva a modo suo",
 "u": "https://www.ilpost.it/2027/01/01/ivan-graziani-30-anni/"
-},
-{
-"d": "2027-01-01T13:16:37Z",
-"s": "Jacobin",
-"l": "en",
-"t": [
-"eeuu",
-"ideas"
-],
-"h": "Anti-Racism Needs Working-Class Politics",
-"u": "https://jacobin.com/2027/01/anti-racism-garvey-randolph-democratic-socialism"
-},
-{
-"d": "2027-01-01T13:00:00Z",
-"s": "404 Media",
-"l": "en",
-"t": [
-"eeuu",
-"tech"
-],
-"h": "Our favorite moments of 2026",
-"u": "https://www.404media.co/our-favorite-moments-of-2026/"
 },
 {
 "d": "2027-01-01T12:00:00Z",
@@ -506,17 +528,6 @@ window.CALCO = {
 "u": "https://aoc.media/analyse/2027/01/01/annexer-cuba-la-longue-histoire-dune-convoitise-etats-unienne-2/"
 },
 {
-"d": "2027-01-01T09:05:00Z",
-"s": "AOC",
-"l": "fr",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Zidane, démons et merveilles",
-"u": "https://aoc.media/opinion/2027/01/01/zidane-demons-et-merveilles-2/"
-},
-{
 "d": "2027-01-01T07:01:05Z",
 "s": "Nexos",
 "l": "es",
@@ -548,73 +559,6 @@ window.CALCO = {
 ],
 "h": "A New Year Letter",
 "u": "https://www.commonreader.co.uk/p/a-new-year-letter"
-},
-{
-"d": "2026-12-31T16:00:58Z",
-"s": "Otra Parte",
-"l": "es",
-"t": [
-"latam",
-"letras"
-],
-"h": "El año en Otra Parte",
-"u": "https://www.revistaotraparte.com/especial/el-ano-en-otra-parte-10/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-en-otra-parte-10"
-},
-{
-"d": "2026-12-31T15:34:43Z",
-"s": "Artishock",
-"l": "es",
-"t": [
-"latam",
-"arte"
-],
-"h": "CAROLINA CAYCEDO: LA MIRADA DEL «LUGAR»",
-"u": "https://artishockrevista.com/2026/12/31/carolina-caycedo-la-mirada-del-lugar/"
-},
-{
-"d": "2026-12-31T13:12:35Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Highlights of Engelsberg Ideas in 2026",
-"u": "https://engelsbergideas.com/essays/highlights-of-engelsberg-ideas-in-2026/"
-},
-{
-"d": "2026-12-31T13:01:11Z",
-"s": "Letras Libres",
-"l": "es",
-"t": [
-"es",
-"latam",
-"ideas"
-],
-"h": "El último día de Unamuno",
-"u": "https://letraslibres.com/historia/el-ultimo-dia-de-unamuno/31/12/2026/"
-},
-{
-"d": "2026-12-31T12:44:32Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Modern America: made in Austria-Hungary",
-"u": "https://engelsbergideas.com/essays/modern-america-made-in-austria-hungary/"
-},
-{
-"d": "2026-12-31T11:48:02Z",
-"s": "Engelsberg Ideas",
-"l": "en",
-"t": [
-"europa",
-"ideas"
-],
-"h": "Turkey’s 150-year struggle for constitutional order",
-"u": "https://engelsbergideas.com/essays/turkeys-150-year-struggle-for-constitutional-order/"
 }
 ]
 };
